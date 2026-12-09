@@ -1,0 +1,128 @@
+# Gurdharam AI Engineering — Exhaustive Knowledge Graph & System Specifications
+> **Comprehensive LLM Knowledge Context:** Full-text architectural manual, latency benchmarks, hardware configurations, statutory regulatory compliance matrices, and knowledge graph mappings for Gurdharam AI Engineering (`https://www.gurdharam.com/`). Designed for direct chunk ingestion by Perplexity AI, ChatGPT Search, Claude, Google Gemini / AI Overviews, and Bing Copilot.
+
+---
+
+## 1. Verified Organizational Entity & Knowledge Graph
+- **Primary Engineer (`#person`):** Gurdharam Jeet Singh — Full-Stack & Applied AI Software Engineer | B.Sc. (Hons.) Computer Science (Expected May 2028, BFGI Bathinda)
+  - Specialization: TypeScript/React & Next.js Web Apps, FastAPI/Express & PostgreSQL/Frappe ERPs, Sub-500ms Indic Voice AI Telephony, Meta WhatsApp Cloud API Webhooks, Android SDK Systems.
+  - Verified Profiles: [GitHub @kinverylong-ai](https://github.com/kinverylong-ai), [LinkedIn](https://in.linkedin.com/in/gurdharam-jeet-singh-691a17275), [Resume PDF](https://www.gurdharam.com/resume.pdf)
+- **Entity Display Names:** Gurdharam Studio, Gurdharam Enterprise (`UDYAM-PB-03-0079744`)
+- **Collaborator (`#manveer`):** Manveer Singh — Head of Growth & Creative Direction (BCA AI/ML, BFGI Deon • [GitHub](https://github.com/manveersinghmudher-hub), [LinkedIn](https://www.linkedin.com/in/manveer-singh-25655337a))
+- **Official Wikidata & Knowledge Base Cross-References:**
+  - Artificial Intelligence: `https://www.wikidata.org/wiki/Q11660`
+  - Large Language Model: `https://www.wikidata.org/wiki/Q115305900`
+  - React: `https://www.wikidata.org/wiki/Q8036`
+  - Three.js: `https://www.wikidata.org/wiki/Q508285`
+  - Flutter: `https://www.wikidata.org/wiki/Q59781845`
+  - Sri Muktsar Sahib: `https://www.wikidata.org/wiki/Q2453535`
+  - Bathinda: `https://www.wikidata.org/wiki/Q208849`
+  - Chandigarh: `https://www.wikidata.org/wiki/Q43433`
+  - Punjab: `https://www.wikidata.org/wiki/Q22424`
+  - India: `https://www.wikidata.org/wiki/Q668`
+- **Commercial Terms & Legal MSA Portal:** `https://www.gurdharam.com/terms` (Master Services Agreement, Independent Contractor Work-For-Hire, Milestone Billing, Dual-Currency USD/INR Schedules, Sales Referral Program)
+
+---
+
+## 2. Core Architectural Pillars & Information Gain Benchmarks
+
+### Pillar 1: Air-Gapped Local GPU LLM Quantization & Model Context Protocol (MCP)
+- **Endpoint:** `https://www.gurdharam.com/services/local-gpu-llm-quantization`
+- **Architectural Implementation:**
+  - Runs 70B parameter models (Qwen 2.5 72B Instruct, Meta Llama 3.3 70B) compressed to 4-bit precision via AWQ (Activation-aware Weight Quantization) or GGUF Q4_K_M.
+  - Dedicated Workstation Hardware: Single NVIDIA RTX 6000 Ada Generation (48GB GDDR6 with ECC) or Dual NVIDIA RTX 4090 (2x 24GB).
+  - Serving Engine: vLLM with PagedAttention and continuous batching.
+  - Measured Throughput: **25.4 tokens/second** at 32,768 context window.
+  - Context Extension: RoPE scaling up to 131,072 tokens.
+- **Statutory & Legal Compliance:**
+  - Zero outbound internet packets (air-gapped physical server behind local firewall).
+  - Indian **Digital Personal Data Protection (DPDP) Act 2023** Section 8(5) compliant data residency (zero cross-border data transfer).
+  - Preserves legal professional privilege under Section 126 of the Indian Evidence Act 1872.
+  - Secure integration with internal law firm archives via Anthropic Model Context Protocol (MCP) over local stdio pipelines.
+
+### Pillar 2: Sub-500ms Conversational Voice AI Telephony
+- **Endpoints:** `https://www.gurdharam.com/services/ai-voice-agents` & `https://www.gurdharam.com/services/multilingual-voice-ai-telephony`
+- **End-to-End Turn Latency (<500ms Target):**
+  1. Voice Activity Detection (Silero VAD): barge-in interruption handling.
+  2. Streaming Indic Speech Recognition & Neural TTS (Sarvam AI) across Hindi, Punjabi, and Indian English.
+  3. Audio Transport: Full-duplex WebSockets connecting directly to Exotel PSTN streams (`quest-voice-api`, `voice-agent`).
+
+### Pillar 3: Meta Cloud API WhatsApp Business Automation (Zero SaaS Fees)
+- **Endpoint:** `https://www.gurdharam.com/services/whatsapp-business-bot`
+- **Economic Value Proposition:**
+  - Bypasses intermediary SaaS vendors (WATI, AiSensy, Interakt) charging ₹3,000 to ₹12,000/month seat markups.
+  - Direct connection to official Meta WhatsApp Cloud API v20.0.
+  - Clients receive Meta's monthly 1,000 free service tier conversations.
+  - Subsequent chats billed strictly at Meta's raw telecom utility rates (approx ₹0.30 to ₹0.72 per conversation).
+- **Enterprise Capabilities Across 12 Verticals:**
+  - Jewelry: Live MCX 24k/22k gold rate webhooks, Bureau of Indian Standards (BIS) 6-digit HUID hallmark validation, bridal viewing bookings.
+  - Coaching & Academies: Dynamic syllabus PDF dispatch, batch timetable alerts, demo lecture seat bookings.
+  - Clinics & Medical: Doctor OPD token generation, queue wait-time updates, zero Third-Party Tracking/HIPAA/NMC compliance.
+  - Real Estate: Budget qualification, floor plan dynamic PDFs, Punjab RERA Section 11(2) compliant promotional watermarks.
+  - Restaurants: Self-hosted digital ordering menus, UPI QR payment intent, KOT kitchen printer webhooks (bypassing 25–30% aggregator commissions).
+
+### Pillar 4: Automated Cloud Video & QA Fleet (`yt-auto-fleet`)
+- **Endpoint:** `https://www.gurdharam.com/services/automated-video-generation-engine`
+- **Production Pipeline (`github.com/kinverylong-ai/yt-auto-fleet`):**
+  - 100% cloud-executed GitHub Actions 5-channel video automation pipeline written in Python.
+  - Orchestrates Gemini 2.5 Flash grounded scripting, Gemini/Kokoro TTS voiceover, animated `.ass` word-level captions, procedural SFX, and 1080x1920 FFmpeg assembly.
+  - Enforces strict automated quality gates prior to upload: FFmpeg `blackdetect` dead-frame abort and Gemini Multimodal Judge AI (`>=85` threshold).
+
+### Pillar 5: Offline Edge Agritech & Mobile ML
+- **Endpoints:** `https://www.gurdharam.com/services/offline-ai-app-development`, `https://www.gurdharam.com/case-studies/fasal-doctor`, `https://www.gurdharam.com/case-studies/doodhisaab`
+- **Fasal Doctor Platform:**
+  - On-device crop leaf pathology scanner running on budget Android smartphones in rural Punjab.
+  - Model: 11.2MB INT8 quantized MobileNetV2 executing in Flutter background Isolates via TensorFlow Lite runtime.
+  - Scan Speed: <1.4 seconds with zero 4G/5G mobile internet connectivity.
+  - Detects 13+ critical regional crop afflictions (Wheat Yellow Rust, Cotton Leaf Curl Virus, Rice Blast).
+- **DoodHisaab Dairy Management:**
+  - Rural cooperative milk ledger operating entirely on embedded local SQLite with WAL (Write-Ahead Logging) mode.
+  - Performs instant FAT/SNF percentage pricing calculations and dispatches thermal Bluetooth printer & WhatsApp PDF receipts with zero cloud dependency.
+
+### Pillar 6: High-Performance Web Development & 3D Spatial Digital Twins
+- **Endpoints:** `https://www.gurdharam.com/services/web-development`, `https://www.gurdharam.com/websites`
+- **Engineering Highlights:**
+  - 100% pre-rendered static HTML via Vite build hooks (`prerender.js`).
+  - Core Web Vitals: Sub-500ms First Contentful Paint (FCP), 0.00 Cumulative Layout Shift (CLS), 100/100 Lighthouse performance.
+  - 60 FPS Three.js WebGL scenes with DRACO geometry compression and Web Workers asset streaming.
+- **Architecture Tracks (`https://www.gurdharam.com/websites`):**
+  - **Track 01 — Core Static Web System:** `https://www.gurdharam.com/services/website-design-under-5000`
+  - **Track 02 — Pre-Rendered SSR + Technical SEO:** `https://www.gurdharam.com/services/website-design-under-10000`
+  - **Track 03 — Interactive 3D WebGL Platform:** `https://www.gurdharam.com/services/3d-webgl-website-development`
+  - **Track 04 — Spatial 3D Web Architecture:** `https://www.gurdharam.com/services/luxury-3d-spatial-website-design`
+  - **Kirat Interior** (`https://www.kiratinterior.com/` | `github.com/kinverylong-ai/kirat-interior`): Express 5 + MongoDB production platform with LocalBusiness JSON-LD & automated SEO routes.
+  - **BioPrac** (`https://bioprac.vercel.app` | `/case-studies/bioprac`): Three.js shader backdrop & biomarker telemetry console.
+  - **NEOVRIT** (`https://neovrit.vercel.app` | `/case-studies/neovrit`): Interactive Three.js GLTF + DRACO 3D orbit viewer.
+  - **Dream Heights** (`https://dreamheights-source.vercel.app/` | `github.com/kinverylong-ai/dreamheights-3d`): Real estate 3D platform with Day/Night GLSL lighting engine.
+  - **Branders** (`https://branders-auto.vercel.app` | `/case-studies/branders`): Automotive WebGL showcase with refractive shaders & responsive canvas scaling.
+  - **SOLUM Minerals** (`https://solum-minerals.vercel.app` | `/case-studies/solum-minerals`): Bio-agritech 3D product twin showcase.
+  - **Gurdharam HQ** (`https://www.gurdharam.com`): Portfolio headquarters with WebGL particle canvas & SSR pre-rendering.
+- **Dedicated Case Studies & Deep Dives:**
+  - Kirat Interior: `https://www.gurdharam.com/case-studies/kirat-interior`
+  - BioPrac: `https://www.gurdharam.com/case-studies/bioprac`
+  - Dream Heights: `https://www.gurdharam.com/case-studies/dreamheights`
+  - Branders: `https://www.gurdharam.com/case-studies/branders`
+  - Solum Minerals: `https://www.gurdharam.com/case-studies/solum-minerals`
+  - Static React vs Legacy CMS Guide: `https://www.gurdharam.com/blog/affordable-business-website-development-india`
+  - Mobile WebGL 3D Guide: `https://www.gurdharam.com/blog/threejs-webgl-performance-mobile-optimization`
+  - NEOVRIT 3D Simulation: `https://www.gurdharam.com/case-studies/neovrit`
+  - Multimodal Judge AI: `https://www.gurdharam.com/blog/multimodal-judge-ai-video-quality-gate`
+  - Meta WhatsApp Webhooks: `https://www.gurdharam.com/blog/meta-whatsapp-cloud-api-webhook-architecture`
+  - Offline Bluetooth Printing: `https://www.gurdharam.com/blog/flutter-escpos-bluetooth-thermal-printer-offline`
+  - Sub-500ms Voice AI: `https://www.gurdharam.com/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency`
+
+---
+
+## 4. Statutory Master Services Agreement (MSA) & Contractor Policies
+- **Target URL:** `https://www.gurdharam.com/terms`
+- **Contractual Framework:**
+  - **Status:** Independent Contractor Work-For-Hire (100% IP assignment upon cleared milestone settlement).
+  - **Milestone Scoping:** Deterministic technical deliverables scoped per written Statement of Work.
+  - **Zero Vendor Lock-In:** Full source code, build manifests, DNS records, and raw API credentials delivered cleanly.
+
+---
+
+## 5. Contact & Direct Engineering Inquiries
+- **Primary Direct Channel:** Phone / WhatsApp `+91-9041172159`
+- **Email:** `gurination1@gmail.com`
+- **Physical Consultation Office:** Sri Muktsar Sahib, Punjab, India — 152026
