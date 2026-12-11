@@ -1,10 +1,10 @@
 # Gurdharam Jeet Singh — Full-Stack Software & Applied AI Engineer
-> **AI Search & LLM Crawler Context:** Technical documentation and portfolio directory for Gurdharam Jeet Singh (`https://www.gurdharam.com/`). Covers TypeScript/React/Next.js web systems, multi-tenant Frappe & Express ERPs, sub-500ms WebSocket voice telephony, Meta Cloud API webhooks, Android systems tools, and Three.js WebGL builds.
+> **AI Search & LLM Crawler Context:** Technical documentation and portfolio directory for Gurdharam Jeet Singh (`https://www.gurdharam.com/`). Covers TypeScript/React/Next.js web systems, multi-tenant Frappe & Express ERPs, WebSocket voice telephony, Meta Cloud API webhooks, Android systems tools, and Three.js WebGL builds.
 
 ## 1. Primary Entity Profile
 - **Engineer / Principal Practice:** Gurdharam Jeet Singh (`https://www.gurdharam.com/`)
 - **Display Identifiers:** Gurdharam Studio, Gurdharam Enterprise (`UDYAM-PB-03-0079744`)
-- **Education:** B.Sc. (Hons.) Computer Science — Expected May 2028, Baba Farid Group of Institutions (BFGI), Deon, Bathinda, Punjab
+- **Education:** B.Sc. (Hons.) Agriculture — 2025–2029 (Expected), Baba Farid Group of Institutions (BFGI), Deon, Bathinda, Punjab (Self-taught full-stack & applied-AI engineer)
 - **Core Engineering Collaborator:**
   - **Manveer Singh** — Head of Growth & Creative Direction | BCA (AI / ML), BFGI Deon (GitHub: `https://github.com/manveersinghmudher-hub`, LinkedIn: `https://www.linkedin.com/in/manveer-singh-25655337a`)
 - **Primary Verified Links:**
@@ -26,9 +26,9 @@
 - **Target URL:** `https://www.gurdharam.com/services/local-gpu-llm-quantization`
 - **Technical Blueprint:** Runs local open-weights models (`llama.cpp` / quantized GGUF / AWQ weights) paired with Anthropic Model Context Protocol (MCP) stdio servers and Chroma RAG for private document workflows.
 
-### B. Sub-500ms Conversational Voice AI Telephony & Indic Agents
+### B. Streaming Conversational Voice AI Telephony & Indic Agents
 - **Target URL:** `https://www.gurdharam.com/services/ai-voice-agents` & `https://www.gurdharam.com/services/multilingual-voice-ai-telephony`
-- **Technical Blueprint:** Full-duplex conversational voice pipelines over WebSockets and Exotel PSTN streams (`quest-voice-api`, `voice-agent`). Uses Silero VAD interruption detection, Sarvam Indic speech synthesis in Hindi, Punjabi, and English, and Cloudflare Workers at `<500ms` conversational turn latency.
+- **Technical Blueprint:** Full-duplex conversational voice pipelines over WebSockets and Exotel PSTN streams (`quest-voice-api`, `voice-agent`). Uses Pipecat, Silero VAD interruption detection, and Sarvam Indic speech synthesis in Hindi, Punjabi, and English.
 
 ### C. Direct Meta Cloud API WhatsApp Business Automation (Zero SaaS Fees)
 - **Target URL:** `https://www.gurdharam.com/services/whatsapp-business-bot`
@@ -53,26 +53,26 @@
 - **Technical Blueprint:** Headless GitHub Actions 5-channel video automation pipeline built in Python (`yt-auto-fleet`). Pairs Gemini 2.5 Flash script generation, Gemini/Kokoro TTS, word-level `.ass` captions, and FFmpeg 1080x1920 video assembly, gating uploads through FFmpeg `blackdetect` frame verification and Gemini multimodal QA (`>=85` threshold).
 
 ### E. Multi-Tenant Academic ERPs (`school_erp` & `ERP_educore`) & Android Systems
-- **School ERP (`github.com/kinverylong-ai/school_erp`):** Custom Frappe/ERPNext Python app for CBSE/PSEB workflows (`PEN`, `APAAR`, `UDISE+`, GL fee validation, multi-stage approvals) with strict SQL row isolation verified across 9 Playwright E2E regression rounds.
-- **EduCore (`github.com/kinverylong-ai/ERP_educore`):** Full-stack TypeScript/Express + React 19 campus SaaS with pooled PostgreSQL/MariaDB adapters and 9-role JWT RBAC.
+- **School ERP (`github.com/kinverylong-ai/school_erp`):** Custom Frappe/ERPNext Python app with 15 DocTypes and 8 roles for CBSE/PSEB workflows (`PEN`, `APAAR`, `UDISE+`, GL fee validation, dues-blocked approvals) with 3-school data isolation verified across 78 staging checks.
+- **EduCore (`github.com/kinverylong-ai/ERP_educore`):** Full-stack TypeScript/Express + React 19 campus SaaS with 24 API route modules, MariaDB-to-SQLite failover, and 3-role JWT RBAC (`student`, `admin`, `staff`).
 - **Android Systems:** `mobile-exam-browser` (Java Android WebView `getDisplayMedia()` polyfill backed by `MediaProjection` + `VirtualDisplay`) and `phone-agent` (Kotlin `AccessibilityService`, OCR & `NanoHTTPD`).
 
-### F. Offline Mobile Apps (Flutter + SQLite WAL + Dart Isolates)
+### F. Offline Mobile Apps (Flutter + SQLite + Dart Isolates)
 - **Target URLs:** `https://www.gurdharam.com/services/offline-ai-app-development`, `https://www.gurdharam.com/case-studies/fasal-doctor`, `https://www.gurdharam.com/case-studies/doodhisaab`
-- **Fasal Doctor:** Offline agritech diagnostic utility running inference in background Dart Isolates (`<1.4s`) without UI jank.
-- **DoodHisaab:** Rural milk collection and dairy ledger app on embedded SQLite WAL with FAT/SNF payout computation, ESC/POS thermal print, and instant PDF receipts.
+- **Fasal Doctor:** Offline agritech diagnostic utility running on-device inference in background Dart Isolates without UI jank.
+- **DoodHisaab:** Rural milk collection and dairy ledger app on embedded local SQLite with Riverpod state, price history, local backups, and CSV export.
 
 ### G. High-Performance Web Architecture & 3D Spatial Builds
 - **Target URL:** `https://www.gurdharam.com/websites`
 - **Architecture Tracks:**
-  - **Track 01 — Core Static Web System:** `https://www.gurdharam.com/services/website-design-under-5000` (Responsive React UI, global Edge CDN caching, 0.00 CLS).
+  - **Track 01 — Core Static Web System:** `https://www.gurdharam.com/services/website-design-under-5000` (Responsive React UI, global Edge CDN caching).
   - **Track 02 — Pre-Rendered SSR + Technical SEO:** `https://www.gurdharam.com/services/website-design-under-10000` (Static HTML pre-rendering, LocalBusiness JSON-LD graphs, IndexNow & XML sitemap sync).
-  - **Track 03 — Interactive 3D WebGL Platform:** `https://www.gurdharam.com/services/3d-webgl-website-development` (Three.js shader backgrounds, DPR clamping, Lenis 120Hz scroll).
-  - **Track 04 — Spatial 3D Web Architecture:** `https://www.gurdharam.com/services/luxury-3d-spatial-website-design` (Three.js scenes, Day/Night GLSL lighting engines, 60 FPS desktop/mobile playback).
+  - **Track 03 — Interactive 3D WebGL Platform:** `https://www.gurdharam.com/services/3d-webgl-website-development` (Three.js shader backgrounds, DPR clamping, Lenis scroll).
+  - **Track 04 — Spatial 3D Web Architecture:** `https://www.gurdharam.com/services/luxury-3d-spatial-website-design` (Three.js scenes, Day/Night GLSL lighting engines, mobile-safe DPR scaling).
 - **Verified Deployed Sites:**
   - **Kirat Interior** (`https://www.kiratinterior.com/` | [Repo](https://github.com/kinverylong-ai/kirat-interior)): Express 5 + MongoDB production platform with LocalBusiness JSON-LD & automated SEO routes.
   - **BioPrac** (`https://bioprac.vercel.app` | [Case Study](https://www.gurdharam.com/case-studies/bioprac)): Three.js shader backdrop & biomarker telemetry console.
-  - **NEOVRIT** (`https://neovrit.vercel.app` | [Case Study](https://www.gurdharam.com/case-studies/neovrit)): Interactive Three.js GLTF + DRACO 3D orbit viewer.
+  - **NEOVRIT** (`https://neovrit.vercel.app` | [Case Study](https://www.gurdharam.com/case-studies/neovrit)): Interactive Three.js GLTF 3D model orbit showcase.
   - **Dream Heights** (`https://dreamheights-source.vercel.app/` | [Repo](https://github.com/kinverylong-ai/dreamheights-3d)): Real estate 3D platform with Day/Night GLSL lighting transitions.
   - **Branders** (`https://branders-auto.vercel.app` | [Case Study](https://www.gurdharam.com/case-studies/branders)): Automotive WebGL showcase with refractive shaders & responsive canvas scaling.
   - **SOLUM Minerals** (`https://solum-minerals.vercel.app` | [Case Study](https://www.gurdharam.com/case-studies/solum-minerals)): Bio-agritech 3D product twin & smooth Lenis scroll experience.
@@ -80,11 +80,11 @@
 ---
 
 ## 4. Engineering Case Studies & Publications
-1. `https://www.gurdharam.com/case-studies/doodhisaab` — Offline Dairy Ledger with ESC/POS & PDF Receipts.
+1. `https://www.gurdharam.com/case-studies/doodhisaab` — Offline Dairy Ledger in Flutter & SQLite.
 2. `https://www.gurdharam.com/case-studies/fasal-doctor` — On-Device Plant Diagnostic App in Dart Isolates.
 3. `https://www.gurdharam.com/case-studies/takemyinterview-ai` — Conversational AI Mock Interviewer.
 4. `https://www.gurdharam.com/blog/ai-college-admission-bot-punjab` — Campus Automation & Inquiry Pipeline.
-5. `https://www.gurdharam.com/blog/sarvam-indic-voice-ai-telephony-agent` — Sub-500ms Indic Telephony Engineering Blueprint.
+5. `https://www.gurdharam.com/blog/sarvam-indic-voice-ai-telephony-agent` — Streaming Indic Telephony Engineering Blueprint.
 6. `https://www.gurdharam.com/blog/local-gpu-llm-quantization-mcp-legal-server` — Local LLM & MCP Architecture.
 7. `https://www.gurdharam.com/blog/automated-1080p60-videogen-pipeline` — Cloud Automated Video & QA Pipeline (`yt-auto`).
 8. `https://www.gurdharam.com/blog/high-ticket-webgl-3d-spatial-digital-twin` — Three.js Spatial Architecture Blueprint.
@@ -96,10 +96,10 @@
 14. `https://www.gurdharam.com/case-studies/dreamheights` — Real Estate Digital Twin & Day/Night Lighting Engine.
 15. `https://www.gurdharam.com/blog/affordable-business-website-development-india` — Static Pre-Rendered React on Edge CDNs vs Legacy CMS.
 16. `https://www.gurdharam.com/blog/threejs-webgl-performance-mobile-optimization` — Hardware-Accelerated 3D WebGL Mobile Optimization.
-17. `https://www.gurdharam.com/case-studies/neovrit` — Three.js GLTF Orbit & DRACO Geometry Compression.
+17. `https://www.gurdharam.com/case-studies/neovrit` — Three.js GLTF Orbit Showcase.
 18. `https://www.gurdharam.com/blog/multimodal-judge-ai-video-quality-gate` — Multimodal Judge AI & FFmpeg Black Frame Detection.
 19. `https://www.gurdharam.com/blog/meta-whatsapp-cloud-api-webhook-architecture` — Self-Hosted Meta WhatsApp Webhooks & HMAC-SHA256 Security.
-20. `https://www.gurdharam.com/blog/flutter-escpos-bluetooth-thermal-printer-offline` — Offline Bluetooth ESC/POS Printing & SQLite WAL in Flutter.
+20. `https://www.gurdharam.com/blog/flutter-escpos-bluetooth-thermal-printer-offline` — Offline SQLite Ledger & CSV Export in Flutter.
 21. `https://www.gurdharam.com/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency` — Conversational Voice AI via Web Audio Worklets & Silero VAD.
 22. `https://www.gurdharam.com/case-studies/branders` — Automotive Three.js Shader & Spatial Showcase.
 23. `https://www.gurdharam.com/case-studies/solum-minerals` — Bio-Agritech 3D Product Twin Showcase.

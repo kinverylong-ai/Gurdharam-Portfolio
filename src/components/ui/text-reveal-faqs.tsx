@@ -26,7 +26,7 @@ export default function TextRevealFAQs() {
       id: 'item-3',
       icon: Mic,
       question: 'What makes your Voice AI Calling Agents different from standard IVR systems?',
-      answer: 'Standard IVR relies on rigid keypress menus. Our streaming WebSocket voice bridges pair Exotel PSTN audio, Silero VAD interruption detection, and Sarvam Indic speech models at <500ms turn-taking latency, executing live API lookups during calls.',
+      answer: 'Standard IVR relies on rigid keypress menus. Our streaming WebSocket voice bridges pair Exotel PSTN audio, Silero VAD interruption detection, Pipecat orchestration, and Sarvam Indic speech models for natural full-duplex calls.',
       waPrompt: 'Hi Gurdharam, I\'d like to discuss streaming Indic Voice AI telephony architecture.'
     },
     {

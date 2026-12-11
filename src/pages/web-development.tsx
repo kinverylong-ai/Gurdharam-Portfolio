@@ -65,7 +65,7 @@ export default function WebDevelopment() {
               <ul className="text-secondary text-xs space-y-1">
                 <li className="flex items-center gap-2"><CheckCircle size={12} className="text-accent-cold" /> Three.js & React Three Fiber rendering</li>
                 <li className="flex items-center gap-2"><CheckCircle size={12} className="text-accent-cold" /> GLTF model optimization (under 1.5MB)</li>
-                <li className="flex items-center gap-2"><CheckCircle size={12} className="text-accent-cold" /> 60 FPS smooth performance on mobile</li>
+                <li className="flex items-center gap-2"><CheckCircle size={12} className="text-accent-cold" /> Smooth DPR-bounded rendering on mobile</li>
               </ul>
             </div>
 
@@ -115,14 +115,14 @@ export default function WebDevelopment() {
         <section className="mb-16 space-y-6">
           <h2 className="text-2xl font-bold font-display text-white">How I Keep 3D Websites Fast — WebGL Optimization</h2>
           <p className="text-secondary leading-relaxed max-w-[66ch]">
-            Integrating 3D graphics into a website is technically demanding. Unoptimized Three.js scenes cause mobile browsers to crash, frames to drop below 30 FPS, and page load times to exceed 8 seconds. I build custom optimization pipelines that reduce asset sizes by up to 80% while preserving visual quality.
+            Integrating 3D graphics into a website is technically demanding. Unoptimized Three.js scenes cause mobile browsers to stall, trigger GPU frame drops, and slow initial page loads. I optimize GLTF scene graphs and progressive bundle loading to preserve visual fidelity across mobile hardware.
           </p>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-card border border-white/5 p-6 rounded-2xl">
               <Sparkles className="text-accent-cold mb-3" size={24} />
-              <h3 className="font-bold text-white mb-2 text-base">Draco Compression & Polygon Reduction</h3>
+              <h3 className="font-bold text-white mb-2 text-base">Geometry Budgeting &amp; DPR Throttling</h3>
               <p className="text-secondary text-sm leading-relaxed">
-                I apply Draco geometry compression and reduce polygon density on complex models. Combined with optimized texture atlases and mipmap generation, a 3D hero scene that previously loaded at 45MB is delivered under 1.5MB without visible quality loss.
+                I cap device pixel ratios on high-DPI mobile screens, pause animation loops when canvases leave the viewport, and optimize texture resolutions and GLTF assets for smoother rendering.
               </p>
             </div>
             <div className="bg-card border border-white/5 p-6 rounded-2xl">
@@ -274,7 +274,7 @@ export default function WebDevelopment() {
               <Star className="text-accent-cold flex-shrink-0" size={24} />
               <div>
                 <div className="text-white font-bold text-sm group-hover:text-accent-cold transition-colors">3D WebGL Digital Twins Case Study</div>
-                <div className="text-secondary text-xs mt-1">60 FPS Three.js engineering blueprint</div>
+                <div className="text-secondary text-xs mt-1">Three.js WebGL engineering blueprint</div>
               </div>
               <ArrowRight className="text-accent-cold ml-auto flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity" size={16} />
             </Link>

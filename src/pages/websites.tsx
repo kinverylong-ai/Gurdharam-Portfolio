@@ -59,7 +59,7 @@ const PRICING_TIERS: PricingTier[] = [
     tagline: 'Lightweight single-page responsive UI engineered for speed',
     highlightPill: '⚡ Zero-CLS Responsive Architecture',
     bestFor: 'Fast product launchpads, executive profiles, and mobile-first inquiry funnels built with zero template bloat.',
-    timeline: '< 500ms FCP Target',
+    timeline: 'Edge Pre-Rendered SSG',
     features: [
       { title: 'Responsive Mobile & Desktop UI (React + TypeScript)', included: true },
       { title: 'Global Edge CDN Deployment & Immutable Asset Caching', included: true },
@@ -86,15 +86,15 @@ const PRICING_TIERS: PricingTier[] = [
     badge: 'CORE PRODUCTION',
     badgeColor: 'bg-[#d4a853] text-[#080808]',
     highlightPill: '🔍 Pre-Rendered SSG + Schema Graph',
-    bestFor: 'Multi-route web platforms, regional service hubs, and B2B products requiring instant crawler indexing and 98+ Core Web Vitals.',
-    timeline: '98+ Lighthouse Score',
+    bestFor: 'Multi-route web platforms, regional service hubs, and B2B products requiring clean crawler indexing and low-CLS static output.',
+    timeline: 'SSG + Technical SEO',
     features: [
       { title: 'Everything in Core Web System (Track 01)', included: true },
       { title: 'IndexNow & Automated Sitemap Sync', included: true, detail: 'Fast crawler discovery' },
       { title: 'Complete JSON-LD Schema, Geo & Breadcrumb Graph', included: true, detail: 'Rich search engine metadata' },
       { title: 'Static Pre-Rendering (SSR / SSG) Zero-Flicker Hydration', included: true, detail: 'Fast TTFB worldwide' },
       { title: 'Accessible WCAG UI & Responsive Grid Breakpoints', included: true },
-      { title: '0.00 CLS Core Web Vitals & Font Swap Tuning', included: true },
+      { title: 'Dimension-Locked Media & Font Swap Tuning', included: true },
       { title: 'Interactive 3D WebGL Model Viewport', included: false, detail: 'Included in Track 03' },
       { title: 'Multi-Scene GLSL Spatial Walkthrough', included: false, detail: 'Included in Track 04' },
     ],
@@ -115,7 +115,7 @@ const PRICING_TIERS: PricingTier[] = [
     badgeColor: 'bg-[#38bdf8] text-[#080808]',
     highlightPill: '🧬 Three.js WebGL & Kinetic Motion',
     bestFor: 'Healthtech diagnostics, SaaS consoles, and engineering showcases pairing WebGL canvases with data telemetry.',
-    timeline: '60–120 FPS Render',
+    timeline: 'Three.js + Lenis',
     features: [
       { title: 'Everything in Full-Stack + SEO (Track 02)', included: true },
       { title: 'Three.js / WebGL Fog Atmosphere & 3D Interactive Canvas', included: true, detail: 'GPU-accelerated rendering' },
@@ -144,7 +144,7 @@ const PRICING_TIERS: PricingTier[] = [
     badgeColor: 'bg-gradient-to-r from-[#d4a853] to-[#e6c07b] text-[#080808]',
     highlightPill: '👑 Custom GLSL & Multi-Scene Spatial WebGL',
     bestFor: 'Architectural digital twins, interactive 3D product showcases, and hardware-accelerated flagship web experiences.',
-    timeline: 'DRACO + 120Hz Pipeline',
+    timeline: 'GLTF + WebGL Pipeline',
     features: [
       { title: 'Full Three.js WebGL / Framer Spatial Architecture', included: true },
       { title: 'Interactive Camera Walkthroughs & State Transitions', included: true },
@@ -236,7 +236,7 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     specs: [
       'Google LocalBusiness Schema & instant search ranking in Bathinda',
       'High-conversion luxury consultation booking with instant WhatsApp dispatch',
-      '99/100 Core Web Vitals score on mobile and desktop devices'
+      'MongoDB-backed gallery management & responsive layout'
     ],
     techPills: ['React', 'Local Schema', 'TailwindCSS', 'Meta Pixel', 'Vercel Edge'],
     rateText: 'React + LocalBusiness JSON-LD + Vercel Edge',
@@ -409,24 +409,24 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     category: 'spatial-3d',
     categoryLabel: 'STUDIO HEADQUARTERS FLAGSHIP',
     nicheRegion: 'Global Studio HQ',
-    nicheTags: ['AI Systems Engineering', 'Sub-500ms Voice AI', 'WebGL Particles'],
+    nicheTags: ['AI Systems Engineering', 'Streaming Voice AI', 'WebGL Particles'],
     tierBadge: 'ARCH: SPATIAL 3D FLAGSHIP',
     tierColor: 'border-[#d4a853] bg-[#d4a853]/20 text-[#d4a853]',
     liveUrl: 'https://www.gurdharam.com',
     displayUrl: 'gurdharam.com',
     imageSrc: '/assets/showcase/gurdharam-pc.webp',
     tagline: 'Procedural particle canvas, zero-latency WebRTC voice AI & offline enterprise ML',
-    description: 'Studio headquarters platform engineered with custom WebGL particle canvas, full static SSR prerendering, sub-500ms voice pipelines, and 100/100 Core Web Vitals score.',
+    description: 'Studio headquarters platform engineered with custom WebGL particle canvas, full static SSR prerendering, and integrated voice/WABA pipelines.',
     highlightDeliverables: [
-      { label: 'Performance', value: '100/100 Core Web Vitals' },
-      { label: 'Track Record', value: '1+ Yr Exp, 20+ Clients' },
-      { label: 'Voice AI Latency', value: '<500ms WebRTC Stream' },
-      { label: 'Codebase', value: '100% Custom & Air-Gapped' }
+      { label: 'Architecture', value: 'SSR Pre-Rendered SPA' },
+      { label: 'Deployments', value: '8 Live Web Builds' },
+      { label: 'Voice AI Stack', value: 'Exotel + Sarvam + VAD' },
+      { label: 'Repositories', value: 'kinverylong-ai' }
     ],
     specs: [
-      '100/100 Core Web Vitals score across desktop and mobile devices',
-      'Procedural WebGL interactive particle canvas & dark mode cybernetic styling',
-      'Sub-500ms real-time WebRTC voice AI telephony integration'
+      'Static pre-rendered HTML routes with clean JSON-LD schema metadata',
+      'Procedural WebGL interactive particle canvas & dark/day visual themes',
+      'Full-duplex Exotel/Sarvam voice AI telephony integration showcase'
     ],
     techPills: ['React 19', 'Three.js / WebGL', 'TailwindCSS', 'SSR Prerender', 'Vercel Edge'],
     rateText: 'Day/Night WebGL Atmosphere + Barba/Lenis',
@@ -438,26 +438,26 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     category: 'apps',
     categoryLabel: 'OFFLINE ENTERPRISE SUITE',
     nicheRegion: 'Punjab, India',
-    nicheTags: ['Offline SQLite', 'Bluetooth ESC/POS', 'Dairy ERP'],
+    nicheTags: ['Offline SQLite', 'Riverpod State', 'Dairy Ledger'],
     tierBadge: 'CUSTOM ENTERPRISE',
     tierColor: 'border-emerald-500/40 bg-emerald-500/15 text-emerald-400',
     liveUrl: 'https://www.gurdharam.com/case-studies/doodhisaab',
     displayUrl: 'gurdharam.com/case-studies/doodhisaab',
     imageSrc: '/assets/portfolio/doodhisaab-screenshot.jpg',
-    tagline: 'Zero-internet milk pricing matrix, shift ledgers & Bluetooth thermal printing',
-    description: 'Industrial-grade offline dairy management application engineered for rural dairy centers across Punjab. Operates 100% locally in SQLite without cloud dependencies.',
+    tagline: 'Zero-internet milk delivery tracking, price history & CSV export',
+    description: 'Offline-first dairy management application built in Flutter for rural farmers and milk distributors. Operates 100% locally in SQLite without cloud dependencies.',
     highlightDeliverables: [
       { label: 'Database', value: '100% Offline SQLite' },
-      { label: 'Hardware', value: 'ESC/POS Bluetooth Thermal' },
+      { label: 'Export', value: 'Local Backup & CSV' },
       { label: 'Languages', value: 'Punjabi, Hindi, English' },
-      { label: 'Target', value: 'Rural Collection Centers' }
+      { label: 'Target', value: 'Rural Dairy Distributors' }
     ],
     specs: [
-      '100% offline local SQLite storage with automated FAT/SNF pricing',
-      'Thermal receipt printer integration via Bluetooth ESC/POS (58mm/80mm)',
-      'Multilingual interface in Punjabi (Gurmukhi), Hindi, and English'
+      '100% offline local SQLite storage with milk price history & customer balances',
+      'Local database backups & one-tap CSV statements designed for budget Android phones',
+      'Multilingual-ready workflow built with Riverpod state management'
     ],
-    techPills: ['Flutter', 'Dart', 'SQLite', 'Bluetooth ESC/POS', 'Offline-First'],
+    techPills: ['Flutter', 'Dart', 'SQLite', 'Riverpod', 'Offline-First'],
     rateText: 'Custom Enterprise Quoting',
     inquiryMessage: "Hi Gurdharam, I want to discuss a custom offline app or software system like DoodhHisaab."
   },
@@ -467,24 +467,24 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     category: 'apps',
     categoryLabel: 'ON-DEVICE ML & AGRI',
     nicheRegion: 'Punjab, India',
-    nicheTags: ['Quantized Edge-AI', '85ms On-Device TFLite', 'Plant Pathology'],
+    nicheTags: ['Quantized Edge-AI', 'On-Device TFLite', 'Plant Pathology'],
     tierBadge: 'CUSTOM ENTERPRISE',
     tierColor: 'border-emerald-500/40 bg-emerald-500/15 text-emerald-400',
     liveUrl: 'https://www.gurdharam.com/case-studies/fasal-doctor',
     displayUrl: 'gurdharam.com/case-studies/fasal-doctor',
     imageSrc: '/assets/portfolio/fasal-doctor-screenshot.png',
-    tagline: '85ms quantized edge-AI neural network for crop disease diagnosis',
-    description: 'Edge-AI mobile diagnostic tool built for farmers in Punjab. Runs quantized MobileNet neural network models directly on budget Android phones in 85ms with voice remedies.',
+    tagline: 'On-device edge-AI crop pathology utility for offline field use',
+    description: 'Edge-AI mobile diagnostic utility built for farmers in Punjab. Runs quantized MobileNet TFLite inference in background Dart Isolates directly on budget Android phones.',
     highlightDeliverables: [
-      { label: 'Latency', value: '85ms On-Device Inference' },
-      { label: 'Model', value: 'Quantized MobileNetV3' },
-      { label: 'Accuracy', value: '30+ Regional Crop Diseases' },
-      { label: 'Audio', value: 'Punjabi & Hindi Voice TTS' }
+      { label: 'Execution', value: 'Background Dart Isolates' },
+      { label: 'Model', value: 'Quantized TFLite Vision' },
+      { label: 'Offline', value: 'Zero-Network Operation' },
+      { label: 'Languages', value: 'Punjabi & Hindi UI' }
     ],
     specs: [
-      'Quantized MobileNetV3 / TFLite models running locally at 45 FPS',
-      'Identifies 30+ regional crop diseases with zero internet connection',
-      'Voice-guided Punjabi & Hindi audio playback of organic and chemical cures'
+      'On-device quantized TensorFlow Lite inference inside Dart Isolates without UI freeze',
+      'Offline-first camera capture workflow designed for rural field connectivity',
+      'Localized treatment reference workflow for regional crops'
     ],
     techPills: ['TensorFlow Lite', 'Flutter', 'Edge Computer Vision', 'Voice TTS'],
     rateText: 'Custom Enterprise Quoting',
@@ -496,24 +496,24 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
     category: 'apps',
     categoryLabel: 'REALTIME VOICE AI',
     nicheRegion: 'Global Enterprise',
-    nicheTags: ['WebRTC Audio Stream', 'Sub-500ms Voice Agent', 'Interactive Coding'],
+    nicheTags: ['Streaming Audio', 'Voice AI Interview', 'Interactive Coding'],
     tierBadge: 'CUSTOM ENTERPRISE',
     tierColor: 'border-purple-500/40 bg-purple-500/15 text-purple-400',
     liveUrl: 'https://www.gurdharam.com/case-studies/takemyinterview-ai',
     displayUrl: 'gurdharam.com/case-studies/takemyinterview-ai',
     imageSrc: '/assets/portfolio/aiinterviewer.png',
-    tagline: 'Sub-500ms real-time voice AI interview simulation with live code testing',
-    description: 'Enterprise technical interview simulation platform featuring continuous real-time audio streams, natural speech interruptions, and automated rubric scoring.',
+    tagline: 'Real-time voice AI technical interview simulator with live code testing',
+    description: 'Technical interview simulation platform featuring real-time voice interaction, rubric-guided feedback, and in-browser code testing.',
     highlightDeliverables: [
-      { label: 'Voice Latency', value: '<500ms WebRTC Stream' },
+      { label: 'Voice Stack', value: 'Streaming Speech + LLM' },
       { label: 'Evaluation', value: 'Automated Rubric Scoring' },
       { label: 'Testing', value: 'In-Browser Code Execution' },
       { label: 'Speech Model', value: 'Whisper + Sarvam AI' }
     ],
     specs: [
-      'Sub-500ms voice round-trip latency via streaming WebRTC audio',
-      'Adaptive question generation tailored to candidate seniority',
-      'Instant code execution sandbox & competency scorecards'
+      'Real-time conversational turn-taking over audio streams',
+      'Adaptive technical question generation & structured follow-ups',
+      'In-browser coding workspace & rubric review'
     ],
     techPills: ['WebRTC', 'FastAPI', 'Whisper STT', 'Sarvam Voice', 'React'],
     rateText: 'Custom Enterprise Quoting',
@@ -524,11 +524,11 @@ const SHOWCASE_ITEMS: ShowcaseItem[] = [
 const FAQS = [
   {
     q: 'Why custom SSR/SSG React & TypeScript instead of WordPress or page-builder themes?',
-    a: 'Page-builder templates inject megabytes of unused JavaScript and blocking CSS. Building with custom React, TypeScript, and static pre-rendering (SSG) eliminates layout shifts (0.00 CLS), ships sub-500ms First Contentful Paint, and passes Core Web Vitals out of the box.'
+    a: 'Page-builder templates inject heavy runtime scripts and blocking CSS. Building cleanly with custom React, TypeScript, and static pre-rendering (SSG) eliminates layout shifts via locked aspect ratios and font-display swap.'
   },
   {
-    q: 'How are Three.js / WebGL 3D canvases kept smooth at 60–120 FPS on mobile devices?',
-    a: 'We pair hardware-accelerated GPU transforms and Lenis scroll physics with compressed geometries (DRACO/GLTF), throttled particle densities, explicit prefers-reduced-motion fallbacks, and lazy canvas mounting only when sections enter the viewport.'
+    q: 'How are Three.js / WebGL 3D canvases kept responsive on mobile devices?',
+    a: 'We pair hardware-accelerated GPU transforms and Lenis scroll physics with compressed GLTF assets, throttled particle densities, explicit prefers-reduced-motion fallbacks, and intersection-aware canvas mounting.'
   },
   {
     q: 'How is technical SEO and structured metadata wired across production builds?',
@@ -608,7 +608,7 @@ export default function WebsitesShowcase() {
           </h1>
 
           <p className="mx-auto max-w-2xl text-base leading-relaxed text-[#9a958c] sm:text-lg">
-            Production React, TypeScript, and Three.js builds engineered with SSR/SSG pre-rendering, 0.00 CLS Core Web Vitals, and accessible UI architecture.
+            Production React, TypeScript, and Three.js builds engineered with SSR/SSG pre-rendering, stable layouts, and accessible UI architecture.
           </p>
 
           {/* Interactive Track Selector */}
@@ -655,11 +655,11 @@ export default function WebsitesShowcase() {
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3 font-mono text-xs text-[#f0ede6]">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3.5 py-1.5">
               <Zap className="h-3.5 w-3.5 text-[#d4a853]" />
-              <span>0.00 CLS SSR / SSG Architecture</span>
+              <span>SSR / SSG Static Pre-Rendering</span>
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3.5 py-1.5">
               <Check className="h-3.5 w-3.5 text-[#25D366]" />
-              <span>98+ Core Web Vitals</span>
+              <span>Responsive Web &amp; Three.js</span>
             </span>
             <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3.5 py-1.5">
               <Search className="h-3.5 w-3.5 text-[#38bdf8]" />
@@ -913,10 +913,10 @@ export default function WebsitesShowcase() {
               <tbody className="divide-y divide-white/5 font-mono text-[0.75rem]">
                 <tr>
                   <td className="p-4 font-sans font-medium text-white">Performance / Motion Target</td>
-                  <td className="p-4 text-center text-[#9a958c]">&lt;500ms FCP</td>
-                  <td className="p-4 text-center text-[#d4a853] bg-[#d4a853]/5 font-bold">98+ Lighthouse</td>
-                  <td className="p-4 text-center text-[#9a958c]">60–120 FPS WebGL</td>
-                  <td className="p-4 text-center text-[#d4a853] font-bold">Multi-Scene 120Hz</td>
+                  <td className="p-4 text-center text-[#9a958c]">Static SPA</td>
+                  <td className="p-4 text-center text-[#d4a853] bg-[#d4a853]/5 font-bold">Pre-Rendered SSG</td>
+                  <td className="p-4 text-center text-[#9a958c]">Three.js + Lenis</td>
+                  <td className="p-4 text-center text-[#d4a853] font-bold">Multi-Scene WebGL</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-sans font-medium text-white">Responsive Mobile + Desktop</td>

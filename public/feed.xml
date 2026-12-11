@@ -18,7 +18,7 @@
     </item>
 
     <item>
-      <title>Architecting a Sub-500ms Real-Time Voice AI Agent for Telephony</title>
+      <title>Architecting a Streaming Real-Time Voice AI Agent for Telephony</title>
       <link>https://www.gurdharam.com/blog/sarvam-indic-voice-ai-telephony-agent</link>
       <guid>https://www.gurdharam.com/blog/sarvam-indic-voice-ai-telephony-agent</guid>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0530</pubDate>
@@ -45,11 +45,11 @@
     </item>
 
     <item>
-      <title>NEOVRIT: Building 60 FPS WebGL 3D Spatial Digital Twins</title>
+      <title>NEOVRIT: Building Interactive WebGL 3D Spatial Twins</title>
       <link>https://www.gurdharam.com/blog/high-ticket-webgl-3d-spatial-digital-twin</link>
       <guid>https://www.gurdharam.com/blog/high-ticket-webgl-3d-spatial-digital-twin</guid>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0530</pubDate>
-      <description>High-ticket real estate and B2B SaaS digital twin engine built on Three.js r128, DRACO geometry compression, and GSAP ScrollTrigger.</description>
+      <description>Interactive real estate and spatial web platform built on Three.js, GLTF assets, and GSAP ScrollTrigger.</description>
       <author>gurination1@gmail.com (Gurdharam Jeet Singh)</author>
     </item>
 

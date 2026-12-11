@@ -8,7 +8,7 @@ function getInitialMessage(pathname: string): string {
   if (pathname.includes('crop-disease')) return "Hi Gurdharam, I'm interested in an offline AI crop detection app.";
   if (pathname.includes('ai-automation')) return "Hi Gurdharam, I need help automating some workflows with AI.";
   if (pathname.includes('web-development')) return "Hi Gurdharam, I need a high-end 3D website built.";
-  if (pathname.includes('ai-voice')) return "Hi Gurdharam, I need a Sub-500ms Voice AI Telephony Agent.";
+  if (pathname.includes('ai-voice')) return "Hi Gurdharam, I need a Streaming Voice AI Telephony Agent.";
   if (pathname.includes('local-gpu')) return "Hi Gurdharam, I need an Air-Gapped Local GPU LLM setup.";
   return "Hi Gurdharam, I'd like to discuss a project.";
 }

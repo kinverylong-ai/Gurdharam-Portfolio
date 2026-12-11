@@ -2759,7 +2759,7 @@ html.day .stacked-card .card-flip-tag {
   contain-intrinsic-size: auto 100vh;
 }
 
-/* GPU Hardware Acceleration & 60fps Smooth Motion */
+/* GPU Hardware Acceleration & Smooth Motion */
 .gpu-accelerate,
 .glass-card-item,
 .hero-spline,

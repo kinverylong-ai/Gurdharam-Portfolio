@@ -96,7 +96,7 @@ export default function OfflineAiAppDevelopment() {
               <div>
                 <h3 className="font-bold text-white mb-1">Flutter Isolates — AI Runs in Background Without Freezing UI</h3>
                 <p className="text-secondary text-sm leading-relaxed">
-                  To prevent the app from stuttering during AI inference, I execute the TFLite interpreter in a separate Dart Isolate (background thread). The camera feed, UI animations, and button interactions all run at 60 FPS on the main thread while AI computation happens in parallel on a background process.
+                  To prevent the app from stuttering during inference, the TFLite interpreter executes in a separate Dart Isolate (background thread), keeping camera preview, UI animations, and interactions responsive on the main UI thread.
                 </p>
               </div>
             </div>

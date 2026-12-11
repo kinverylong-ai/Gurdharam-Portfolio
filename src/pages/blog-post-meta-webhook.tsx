@@ -56,8 +56,8 @@ export default function BlogPostMetaWebhook() {
             <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Direct from Meta</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
-            <span className="font-mono text-[0.68rem] text-[#f0ede6] block mb-1">ACK LATENCY</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">&lt; 85 ms</div>
+            <span className="font-mono text-[0.68rem] text-[#f0ede6] block mb-1">ACK STRATEGY</span>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">Fast 200 OK</div>
             <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Prevents Meta Retries</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">

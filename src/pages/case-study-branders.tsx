@@ -77,7 +77,7 @@ export default function CaseStudyBranders() {
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
             <span className="font-mono text-[0.68rem] text-[#38bdf8] block mb-1">MOTION PHYSICS</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">120 FPS</div>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">GSAP + WebGL</div>
             <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Lenis Kinetic Smooth Flow</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">

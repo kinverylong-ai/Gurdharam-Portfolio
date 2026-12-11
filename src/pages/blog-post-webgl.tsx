@@ -19,8 +19,8 @@ export default function BlogPostWebGL() {
       {
         "@type": ["Article", "TechArticle"],
         "@id": "https://www.gurdharam.com/blog/high-ticket-webgl-3d-spatial-digital-twin#article",
-        "headline": "NEOVRIT: Building 60 FPS WebGL 3D Spatial Digital Twins with Three.js & GSAP",
-        "description": "Exhaustive engineering breakdown of compressing 300MB CAD/BIM models into 12.4MB Draco meshes, rendering 60 FPS spatial twins on web browsers using Three.js and custom GLSL shaders.",
+        "headline": "NEOVRIT: Building Interactive WebGL 3D Spatial Twins with Three.js & GSAP",
+        "description": "Engineering breakdown of interactive 3D spatial scenes using Three.js, GLTF loading, custom GLSL shaders, and GSAP ScrollTrigger camera choreography.",
         "image": "https://www.gurdharam.com/og-card.png",
         "author": {
           "@type": "Person",
@@ -50,18 +50,18 @@ export default function BlogPostWebGL() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How does DRACO compression reduce 3D CAD mesh file sizes by 93% on web applications?",
+            "name": "How does mesh optimization keep WebGL 3D scenes responsive on web browsers?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Google DRACO compresses vertex attributes, normals, texture coordinates, and mesh topology using edge-breaker algorithms and integer quantization, shrinking 300MB raw GLTF/OBJ files into 12.4MB web-ready Draco GLB files."
+              "text": "Keeping triangle budgets tight, cloning repeating objects cleanly, managing pixel ratios, and loading binary GLB assets prevents main-thread blocking on desktop and mobile."
             }
           },
           {
             "@type": "Question",
-            "name": "How do you maintain a locked 60 FPS in Three.js when rendering complex 3D digital twins?",
+            "name": "How do you maintain smooth rendering in Three.js for complex 3D scenes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We enforce strict draw call batching, InstancedMesh for repeating architectural elements, texture atlas compression (KTX2/Basis Universal), custom GLSL fragment shaders, and WebGL context loss recovery."
+              "text": "We enforce draw call discipline, InstancedMesh for repeating architectural elements, compact texture atlases, custom GLSL shaders, and WebGL context recovery."
             }
           }
         ]
@@ -88,10 +88,10 @@ export default function BlogPostWebGL() {
           </div>
 
           <h1 className="text-3xl md:text-5xl font-display font-extrabold text-white leading-tight mb-6">
-            NEOVRIT: Building 60 FPS WebGL 3D Spatial Digital Twins with Three.js & GSAP
+            NEOVRIT: Building Interactive WebGL 3D Spatial Scenes with Three.js &amp; GSAP
           </h1>
           <p className="text-lg md:text-xl text-slate-300 leading-relaxed font-medium">
-            High-ticket real estate, industrial infrastructure, and WebGL digital twin architecture engineered with Three.js r128, DRACO geometry compression (93% mesh size reduction), custom GLSL shaders, and GSAP ScrollTrigger camera lerping.
+            Interactive real estate and spatial web architecture engineered with Three.js, GLTF assets, custom GLSL shaders, and GSAP ScrollTrigger camera lerping.
           </p>
         </header>
 
@@ -100,24 +100,24 @@ export default function BlogPostWebGL() {
         {/* Executive Tech Specs Box */}
         <section className="my-12 bg-card border border-white/10 p-8 rounded-3xl">
           <h2 className="text-xl font-bold text-white mb-4 flex items-center gap-2 font-display">
-            <Zap className="text-[var(--accent-gold)]" size={20} /> Architectural Benchmarks & Specs
+            <Zap className="text-[var(--accent-gold)]" size={20} /> Core Three.js Architecture Specs
           </h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center font-mono">
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
-              <div className="text-2xl font-bold text-[var(--accent-gold)]">60 FPS</div>
-              <div className="text-xs text-slate-400 mt-1">Locked Framerate</div>
+              <div className="text-xl font-bold text-[var(--accent-gold)]">Three.js</div>
+              <div className="text-xs text-slate-400 mt-1">WebGL Scene Engine</div>
             </div>
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
-              <div className="text-2xl font-bold text-emerald-400">93%</div>
-              <div className="text-xs text-slate-400 mt-1">DRACO Compression</div>
+              <div className="text-xl font-bold text-emerald-400">GLTF / GLB</div>
+              <div className="text-xs text-slate-400 mt-1">Binary 3D Assets</div>
             </div>
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
-              <div className="text-2xl font-bold text-blue-400">12.4 MB</div>
-              <div className="text-xs text-slate-400 mt-1">Total Mesh Bundle</div>
+              <div className="text-xl font-bold text-blue-400">GLSL</div>
+              <div className="text-xs text-slate-400 mt-1">Custom Shaders</div>
             </div>
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
-              <div className="text-2xl font-bold text-purple-400">&lt; 18 ms</div>
-              <div className="text-xs text-slate-400 mt-1">Frame Render Budget</div>
+              <div className="text-xl font-bold text-purple-400">GSAP</div>
+              <div className="text-xs text-slate-400 mt-1">Scroll Choreography</div>
             </div>
           </div>
         </section>
@@ -132,10 +132,10 @@ export default function BlogPostWebGL() {
               High-end real estate projects, luxury architectural showrooms, and industrial smart factories face a critical conversion bottleneck: physical clients and overseas investors cannot inspect multi-million dollar spaces without visiting in person or watching flat 2D video walkthroughs.
             </p>
             <p>
-              Traditional CAD and BIM exports (Autodesk Revit, Rhino 3D, SolidWorks) produce heavy geometry files ranging from 300MB to 1.5GB. Attempting to load unoptimized GLTF files in standard web browsers causes severe memory exhaustion, mobile crashes, and abysmal frame rates below 15 FPS.
+              Large CAD and BIM exports can produce heavy geometry files. Loading unoptimized high-polygon assets in browsers causes severe memory pressure, mobile tab crashes, and choppy frame pacing.
             </p>
             <p>
-              <strong>NEOVRIT</strong> was engineered as a high-performance WebGL 3D spatial engine. It converts heavy raw architectural assets into hyper-compressed, 60 FPS interactive web twins that load in under 2.1 seconds on 4G mobile networks.
+              <strong>NEOVRIT</strong> was built as an interactive WebGL 3D spatial showcase pairing Three.js scene graphs with bounded pixel ratios and GSAP scroll transitions.
             </p>
           </section>
 
@@ -150,46 +150,37 @@ export default function BlogPostWebGL() {
 
             <div className="bg-[#050505] border border-white/10 p-6 rounded-2xl font-mono text-xs text-slate-300 overflow-x-auto">
               <div className="text-[var(--accent-gold)] font-bold mb-2">// 3D Asset Optimization Pipeline Workflow</div>
-              <div>[Raw CAD / BIM Model (350MB)]</div>
+              <div>[Blender / Source 3D Scene]</div>
               <div>   │</div>
-              <div>   ├──&gt; Blender Topology Cleaning (Polygon Decimation: 2.4M -&gt; 180K quads)</div>
-              <div>   ├──&gt; UV Mapping &amp; PBR Texture Packing (Roughness/Metalness Atlas 2K)</div>
-              <div>   ├──&gt; KTX2 / Basis Universal GPU Texture Compression (ASTC/ETC2/BC7)</div>
-              <div>   ├──&gt; Google DRACO Mesh Quantization (Position: 14bit, Normal: 10bit, UV: 12bit)</div>
+              <div>   ├──&gt; Topology Cleanup &amp; Mesh Merging (Minimize draw calls)</div>
+              <div>   ├──&gt; UV Mapping &amp; PBR Texture Packing (Roughness/Metalness Atlases)</div>
+              <div>   ├──&gt; DPR Capping &amp; Offscreen Canvas Pausing</div>
               <div>   │</div>
-              <div>   └──&gt; [Final WebGL Payload: 12.4MB DRACO GLB]</div>
+              <div>   └──&gt; [Web-Ready Binary GLB Asset]</div>
             </div>
           </section>
 
           {/* Section 3: Technical Code Snippets */}
           <section>
             <h2 className="text-2xl font-bold font-display text-white mb-4 flex items-center gap-2">
-              <Code2 className="text-[var(--accent-gold)]" size={24} /> 3. Three.js &amp; DRACO Worker Implementation
+              <Code2 className="text-[var(--accent-gold)]" size={24} /> 3. Three.js &amp; GLTF Camera Implementation
             </h2>
             <p className="mb-4">
-              To prevent main-thread UI freezing during mesh decompression, DRACO decoding runs inside Web Workers using offscreen WebAssembly threads. Below is the production Three.js setup:
+              Clean GLTF loading combined with DPR capping prevents main-thread blocking and keeps GPU shading bounded across screen sizes:
             </p>
 
             <div className="bg-[#050505] border border-white/10 p-6 rounded-2xl font-mono text-xs text-emerald-400 overflow-x-auto my-6">
               <pre>{`import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { DRACOLoader } from 'three/examples/jsm/loaders/DRACOLoader.js';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 gsap.registerPlugin(ScrollTrigger);
 
-// 1. Initialize DRACO WebAssembly Worker
-const dracoLoader = new DRACOLoader();
-dracoLoader.setDecoderPath('/draco/'); // Wasm decoder path
-dracoLoader.setDecoderConfig({ type: 'js' });
-dracoLoader.preload();
-
-// 2. GLTF Loader with Draco Sub-Decoder
+// 1. Initialize GLTF Loader
 const gltfLoader = new GLTFLoader();
-gltfLoader.setDRACOLoader(dracoLoader);
 
-// 3. WebGL Renderer with Shadow & Tone Mapping Optimization
+// 2. WebGL Renderer with Shadow & Tone Mapping Optimization
 const container = document.getElementById('webgl-canvas');
 const renderer = new THREE.WebGLRenderer({
   canvas: container,
@@ -202,8 +193,8 @@ renderer.setSize(window.innerWidth, window.innerHeight);
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.2;
 
-// 4. GSAP ScrollTrigger Camera Trajectory Interpolation
-gltfLoader.load('/models/spatial-twin-draco.glb', (gltf) => {
+// 3. GSAP ScrollTrigger Camera Trajectory Interpolation
+gltfLoader.load('/models/spatial-scene.glb', (gltf) => {
   const scene = new THREE.Scene();
   scene.add(gltf.scene);
 
@@ -246,27 +237,27 @@ gltfLoader.load('/models/spatial-twin-draco.glb', (gltf) => {
                 <tbody className="divide-y divide-white/5">
                   <tr>
                     <td className="py-3">Payload Size</td>
-                    <td>348.5 MB</td>
-                    <td className="text-[var(--accent-gold)] font-bold">12.4 MB</td>
-                    <td className="text-emerald-400 font-bold">96.4% smaller</td>
+                    <td>Unbounded Raw Scene</td>
+                    <td className="text-[var(--accent-gold)] font-bold">Compact GLB Asset</td>
+                    <td className="text-emerald-400 font-bold">Pruned Geometry</td>
                   </tr>
                   <tr>
-                    <td className="py-3">Triangle Count</td>
-                    <td>2,450,000 tris</td>
-                    <td className="text-[var(--accent-gold)] font-bold">175,000 tris</td>
-                    <td className="text-emerald-400 font-bold">92.8% reduction</td>
+                    <td className="py-3">Render Budget</td>
+                    <td>Unthrottled DPR 3x</td>
+                    <td className="text-[var(--accent-gold)] font-bold">Clamped DPR &lt;= 2</td>
+                    <td className="text-emerald-400 font-bold">Bounded Shading</td>
                   </tr>
                   <tr>
-                    <td className="py-3">FPS (Mobile 4G)</td>
-                    <td>14 FPS (Stutter)</td>
-                    <td className="text-[var(--accent-gold)] font-bold">60 FPS (Locked)</td>
-                    <td className="text-emerald-400 font-bold">4.2x smoother</td>
+                    <td className="py-3">Idle Viewport Load</td>
+                    <td>Always Active Loop</td>
+                    <td className="text-[var(--accent-gold)] font-bold">Offscreen Paused</td>
+                    <td className="text-emerald-400 font-bold">Reduced Thermal Load</td>
                   </tr>
                   <tr>
-                    <td className="py-3">Draw Calls</td>
-                    <td>1,240 calls</td>
-                    <td className="text-[var(--accent-gold)] font-bold">48 calls</td>
-                    <td className="text-emerald-400 font-bold">96.1% reduction</td>
+                    <td className="py-3">Camera Motion</td>
+                    <td>Sudden Jump Cuts</td>
+                    <td className="text-[var(--accent-gold)] font-bold">GSAP ScrollTrigger Lerp</td>
+                    <td className="text-emerald-400 font-bold">Continuous Flow</td>
                   </tr>
                 </tbody>
               </table>
@@ -290,7 +281,7 @@ gltfLoader.load('/models/spatial-twin-draco.glb', (gltf) => {
                   Can this 3D WebGL engine run on budget iOS and Android smartphones?
                 </h3>
                 <p className="text-sm text-slate-300 leading-relaxed">
-                  Absolutely. Thanks to ASTC/ETC2 texture compression, InstancedMesh batching, and mobile pixel ratio caps (`Math.min(window.devicePixelRatio, 2)`), the application maintains 60 FPS without overheating or draining batteries.
+                  Yes. InstancedMesh batching, offscreen render loop pausing, and mobile pixel ratio caps (`Math.min(window.devicePixelRatio, 2)`) help Three.js stay responsive without draining device batteries.
                 </p>
               </div>
             </div>
@@ -299,7 +290,7 @@ gltfLoader.load('/models/spatial-twin-draco.glb', (gltf) => {
 
         {/* Call to Action Card */}
         <div className="p-8 rounded-3xl bg-white/5 border border-[var(--accent-gold)]/30 text-center my-12 shadow-2xl">
-          <h3 className="text-2xl font-bold text-white mb-3 font-display">Build Your 60 FPS WebGL 3D Spatial Digital Twin</h3>
+          <h3 className="text-2xl font-bold text-white mb-3 font-display">Build Your Interactive WebGL 3D Spatial Showcase</h3>
           <p className="text-slate-300 text-sm mb-6 max-w-[60ch] mx-auto">
             Elevate your architectural, industrial, or real-life high-ticket product with interactive, ultra-fast 3D spatial web design.
           </p>

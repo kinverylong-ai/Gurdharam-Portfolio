@@ -42,7 +42,7 @@ export default function AboutPage() {
     if (metaDesc) {
       metaDesc.setAttribute(
         'content',
-        'Gurdharam Jeet Singh — B.Sc. (Hons.) Computer Science (Expected May 2028, BFGI Bathinda). Building Next.js/React, PostgreSQL, Meta WhatsApp Cloud API, and real-time voice AI systems.'
+        'Gurdharam Jeet Singh — Self-taught Full-Stack & Applied AI Developer (B.Sc. Hons. Agriculture student at BFGI Bathinda, 2025–2029). Building Next.js/React, PostgreSQL, Meta WhatsApp Cloud API, and real-time voice AI systems.'
       );
     }
     window.scrollTo(0, 0);
@@ -110,13 +110,13 @@ export default function AboutPage() {
         <section className="about-section-header mb-14 md:mb-20">
           <span className="about-kicker flex items-center gap-2 text-[#d4a853] font-mono text-xs tracking-widest uppercase mb-3">
             <Sparkles className="w-4 h-4 text-[#d4a853]" />
-            COMPUTER SCIENCE &amp; PRODUCTION SYSTEMS
+            SELF-TAUGHT ENGINEERING &amp; PRODUCTION SYSTEMS
           </span>
           <h1 className="about-hero-title text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight uppercase leading-[1.08] mb-6">
             Full-Stack Web Systems <span className="text-[#d4a853] font-light">×</span> Real-Time AI &amp; Field Software
           </h1>
           <p className="about-hero-subtitle text-base sm:text-lg text-[#f0ede6]/75 max-w-4xl leading-relaxed">
-            Built by student engineers at <strong>Baba Farid Group of Institutions (BFGI, Deon, Bathinda)</strong>. Focused on production TypeScript/React/Next.js web applications, official Meta WhatsApp Cloud API webhook services, sub-500ms WebSocket voice telephony, and resilient offline field utilities.
+            Built in Bathinda, Punjab alongside academic studies at <strong>Baba Farid Group of Institutions (BFGI, Deon, Bathinda)</strong>. Focused on production TypeScript/React/Next.js web applications, official Meta WhatsApp Cloud API webhook services, real-time WebSocket voice telephony, and offline-first field utilities.
           </p>
         </section>
 
@@ -130,7 +130,7 @@ export default function AboutPage() {
               </span>
               <span className="founder-degree-badge text-xs font-mono tracking-wider uppercase px-3 py-1 rounded-full bg-[#5b8fd4]/15 text-[#79a8e8] border border-[#5b8fd4]/40 font-medium flex items-center gap-1.5">
                 <GraduationCap className="w-3.5 h-3.5" />
-                B.Sc. (Hons.) Computer Science • Expected May 2028
+                B.Sc. (Hons.) Agriculture (2025–2029) • Self-Taught Dev
               </span>
             </div>
 
@@ -195,15 +195,15 @@ export default function AboutPage() {
             </div>
 
             <p className="founder-bio text-sm text-[#c8c4bc] leading-relaxed">
-              Pursuing <strong>B.Sc. (Hons.) Computer Science at Baba Farid Group of Institutions (BFGI, Deon, Bathinda — Expected May 2028)</strong>. Engineers production Next.js/React &amp; Three.js applications, <strong>EduCore ERP</strong> (React, TypeScript, PostgreSQL), full-duplex WebSocket telephony agents (Sarvam AI + Exotel, &lt;500ms latency), official Meta WhatsApp Cloud API webhooks, and offline field tools like <strong>DoodhHisaab</strong> and <strong>FasalDoctor</strong>.
+              Pursuing <strong>B.Sc. (Hons.) Agriculture at Baba Farid Group of Institutions (BFGI, Deon, Bathinda — 2025–2029 Expected)</strong> while independently building and shipping full-stack &amp; applied AI systems: Next.js/PostgreSQL web platforms (<strong>KhetiConnect</strong>), Express + MongoDB/PostgreSQL backends, <strong>EduCore ERP</strong> &amp; Frappe <strong>school_erp</strong>, real-time WebSocket telephony agents (Sarvam AI + Exotel + Pipecat), official Meta WhatsApp Cloud API CRM (<strong>CP System</strong>), and offline field apps (<strong>DoodhHisaab</strong>, <strong>FasalDoctor</strong>).
             </p>
 
             <div className="founder-chips flex flex-wrap gap-2 mt-auto pt-2">
               <span className="text-[11px] font-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[#f0ede6]/80">
-                B.Sc. (Hons.) CS
+                B.Sc. (Hons.) Agriculture
               </span>
               <span className="text-[11px] font-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[#f0ede6]/80">
-                Expected May 2028
+                Expected 2029 (2nd Yr)
               </span>
               <span className="text-[11px] font-mono uppercase tracking-wider px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[#f0ede6]/80">
                 BFGI Deon, Bathinda
@@ -333,7 +333,7 @@ export default function AboutPage() {
               <span className="synergy-num text-xs font-mono text-[#d4a853]">01 / FIELD RELIABILITY</span>
               <h4 className="synergy-card-title text-base font-bold uppercase text-white">Offline-First Systems</h4>
               <p className="synergy-card-desc text-xs text-[#c8c4bc] leading-relaxed">
-                Resilient SQLite WAL storage, hardware ESC/POS Bluetooth printing, and background Dart Isolate execution built for low-connectivity routes.
+                Resilient SQLite WAL storage, local CSV exports &amp; backups, and background Dart Isolate execution built for low-connectivity routes.
               </p>
             </div>
             <div className="synergy-card p-5 rounded-xl bg-black/40 border border-white/5 flex flex-col gap-2 transition-all duration-300">
@@ -390,7 +390,7 @@ export default function AboutPage() {
               <span className="deployed-num text-xs font-mono text-[#d4a853]">02 / ERPS, WABA &amp; VOICE APIS</span>
               <h4 className="deployed-card-title text-lg font-bold uppercase text-white">Multi-Tenant &amp; Real-Time</h4>
               <p className="deployed-card-desc text-xs text-[#c8c4bc] leading-relaxed">
-                Frappe school_erp &amp; EduCore ERPs, direct Meta WhatsApp Cloud API webhooks with HMAC-SHA256 verification, and Exotel/Sarvam &lt;500ms voice bridges.
+                Frappe school_erp &amp; EduCore ERPs, direct Meta WhatsApp Cloud API webhooks with HMAC-SHA256 verification, and Exotel/Sarvam real-time voice bridges.
               </p>
               <div className="mt-auto pt-3">
                 <Link
@@ -406,7 +406,7 @@ export default function AboutPage() {
               <span className="deployed-num text-xs font-mono text-[#d4a853]">03 / SPATIAL WEB PLATFORMS</span>
               <h4 className="deployed-card-title text-lg font-bold uppercase text-white">Production Web &amp; 3D Engineering</h4>
               <p className="deployed-card-desc text-xs text-[#c8c4bc] leading-relaxed">
-                60–120fps Three.js interactive showcases, zero-CLS SSR/SSG architecture, and high-conversion responsive React/Next.js builds.
+                Hardware-accelerated Three.js interactive showcases, SSR/SSG pre-rendered architecture, and responsive React/Next.js builds.
               </p>
               <div className="mt-auto pt-3">
                 <Link

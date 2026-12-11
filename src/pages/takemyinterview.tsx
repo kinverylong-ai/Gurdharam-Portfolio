@@ -122,8 +122,8 @@ export default function TakeMyInterviewCaseStudy() {
               <div className="text-xs text-slate-400 mt-1">Zero Cloud Data</div>
             </div>
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
-              <div className="text-2xl font-bold text-[var(--accent-gold)]">&lt; 320 ms</div>
-              <div className="text-xs text-slate-400 mt-1">Audio Latency</div>
+              <div className="text-2xl font-bold text-[var(--accent-gold)]">Streaming</div>
+              <div className="text-xs text-slate-400 mt-1">PCM Audio Loop</div>
             </div>
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
               <div className="text-2xl font-bold text-blue-400">STAR Model</div>

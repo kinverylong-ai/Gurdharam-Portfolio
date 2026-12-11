@@ -110,7 +110,7 @@ export default function CityLanding({ cityId }: { cityId?: string }) {
               <div className="bg-card border border-white/5 p-8 rounded-3xl">
                 <Layers className="text-accent-cold mb-4" size={28} />
                 <h3 className="font-bold text-white mb-2 text-lg">Interactive 3D WebGL Web Apps</h3>
-                <p className="text-secondary text-sm leading-relaxed">Immersive, 60 FPS hardware-accelerated websites for {city.name} brands, jewelry showrooms, and retail stores with zero mobile lag.</p>
+                <p className="text-secondary text-sm leading-relaxed">Immersive Three.js interactive websites for {city.name} brands, jewelry showrooms, and retail stores engineered cleanly for mobile.</p>
               </div>
               <div className="bg-card border border-white/5 p-8 rounded-3xl">
                 <Sparkles className="text-accent-gold mb-4" size={28} />
@@ -125,7 +125,7 @@ export default function CityLanding({ cityId }: { cityId?: string }) {
               <div className="bg-card border border-white/5 p-8 rounded-3xl">
                 <Globe className="text-accent-cold mb-4" size={28} />
                 <h3 className="font-bold text-white mb-2 text-lg">Technical SEO &amp; GEO Architecture</h3>
-                <p className="text-secondary text-sm leading-relaxed">Static pre-rendered HTML architecture guaranteeing 98+ Lighthouse speed scores and top Google Maps & search rankings in {city.name}.</p>
+                <p className="text-secondary text-sm leading-relaxed">Static pre-rendered HTML architecture engineered for fast Core Web Vitals loading and local Google search visibility in {city.name}.</p>
               </div>
             </div>
           </section>

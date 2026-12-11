@@ -80,13 +80,13 @@ function CallingAgentFullCard() {
           <span className="text-[#f59e0b]">Voice AI</span> Calling Agent
         </h2>
         <p className="card-description text-[0.72rem] sm:text-[0.8rem] md:text-[0.85rem] text-[#f0ede6]/90 leading-snug sm:leading-relaxed max-w-[360px]">
-          Sub-500ms turn-taking on real SIP trunks in Punjabi, Hindi & English.
+          Full-duplex streaming voice turn-taking on real SIP trunks in Punjabi, Hindi & English.
         </p>
 
         {/* Architecture Specs Pill */}
         <div className="flex flex-wrap justify-center md:justify-start gap-1.5 mt-0.5 sm:mt-1">
           <span className="card-spec-pill text-[0.6rem] sm:text-[0.64rem] px-2 py-0.5 rounded-full bg-[#f59e0b]/20 text-[#f59e0b] border border-[#f59e0b]/35 font-mono flex items-center gap-1">
-            <Zap size={9} /> &lt;290ms Latency
+            <Zap size={9} /> Full-Duplex VAD
           </span>
           <span className="card-spec-pill-neutral text-[0.6rem] sm:text-[0.64rem] px-2 py-0.5 rounded-full bg-white/12 text-white/95 border border-white/25 font-mono flex items-center gap-1">
             <Shield size={9} /> DPDP Safe
@@ -141,7 +141,7 @@ function CallingAgentFullCard() {
                     <span className="card-flip-title text-white text-[0.72rem] sm:text-[0.78rem] font-bold truncate">SIP & WebSockets</span>
                   </div>
                   <p className="card-flip-desc text-white/85 text-[0.58rem] sm:text-[0.64rem] leading-tight">
-                    <span className="text-[#f59e0b] font-semibold">&lt;290ms latency</span> on real PBX lines. Zero jitter.
+                    <span className="text-[#f59e0b] font-semibold">Full-duplex streaming</span> audio over WebSockets + VAD.
                   </p>
                   <div className="flex gap-1 flex-wrap mt-0.5">
                     {['SIP', 'VAD', '8kHz'].map(t => (

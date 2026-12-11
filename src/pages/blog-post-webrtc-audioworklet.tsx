@@ -7,7 +7,7 @@ import { getWhatsAppUrl } from '@/lib/whatsapp';
 export default function BlogPostWebrtcAudioworklet() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Sub-500ms WebRTC AudioWorklet Voice AI | Gurdharam";
+    document.title = "Streaming WebRTC AudioWorklet Voice AI | Gurdharam";
   }, []);
 
   return (
@@ -26,7 +26,7 @@ export default function BlogPostWebrtcAudioworklet() {
             <span>ENGINEERING SPEC // FULL-DUPLEX REAL-TIME VOICE TELEMETRY</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-['Syne'] font-extrabold leading-tight text-white mb-6">
-            Sub-500ms Voice AI Latency <br />
+            Streaming Voice AI Architecture <br />
             <span className="text-[#a855f7]">Web Audio Worklets, Silero VAD &amp; Indic Telephony</span>
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[#9a958c] mb-6">
@@ -36,24 +36,24 @@ export default function BlogPostWebrtcAudioworklet() {
             <span>•</span>
             <span>13 Min Read</span>
             <span>•</span>
-            <span className="text-[#25D366]">Validated in TakeMyInterview AI</span>
+            <span className="text-[#25D366]">Applied in Voice-Agent &amp; TakeMyInterview</span>
           </div>
           <p className="text-base md:text-lg text-[#9a958c] leading-relaxed">
-            How we cracked human-grade conversational turn-taking (&lt;300ms latency) without audio crackle or speech overlap. An architectural blueprint covering Web Audio API AudioWorklet processors, client-side Silero ONNX Voice Activity Detection, and token-streamed Indic neural synthesis.
+            How we structure full-duplex conversational turn-taking without audio crackle or speech overlap. An architectural blueprint covering Web Audio API AudioWorklet processors, Silero Voice Activity Detection, and token-streamed Indic neural synthesis.
           </p>
         </header>
 
         {/* Quantified Technical Benchmarks */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
           <div className="rounded-xl border border-[#a855f7]/30 bg-[#a855f7]/5 p-5">
-            <span className="font-mono text-[0.68rem] text-[#a855f7] block mb-1">TURN-TAKING SPEED</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">285 ms</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">End-to-End Latency</p>
+            <span className="font-mono text-[0.68rem] text-[#a855f7] block mb-1">TRANSPORT</span>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">WebSocket</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Full-Duplex Streaming</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
-            <span className="font-mono text-[0.68rem] text-[#25D366] block mb-1">BARGE-IN CUTOFF</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">&lt; 40 ms</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Silero ONNX Worker</p>
+            <span className="font-mono text-[0.68rem] text-[#25D366] block mb-1">BARGE-IN ENGINE</span>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">Silero VAD</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Interruption Handling</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
             <span className="font-mono text-[0.68rem] text-[#38bdf8] block mb-1">AUDIO BUFFER</span>
@@ -161,7 +161,7 @@ registerProcessor('pcm-recorder-worklet', PCMRecorderWorklet);`}
               to="/services/ai-voice-agents"
               className="flex items-center justify-between p-3 rounded-lg border border-[#a855f7]/20 bg-[#a855f7]/5 hover:bg-[#a855f7]/10 text-xs font-mono text-[#a855f7] transition-colors"
             >
-              <span>Sub-500ms Voice AI Agents Service</span>
+              <span>Streaming Voice AI Agents Service</span>
               <ArrowUpRight className="h-3.5 w-3.5" />
             </Link>
             <Link 

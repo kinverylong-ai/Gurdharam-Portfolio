@@ -19,8 +19,8 @@ export default function BlogPostThreeJSOptimization() {
       {
         "@type": ["Article", "TechArticle"],
         "@id": "https://www.gurdharam.com/blog/threejs-webgl-performance-mobile-optimization#article",
-        "headline": "Three.js WebGL Mobile Performance Optimization: Achieving Locked 60–120 FPS",
-        "description": "Deep engineering guide to achieving 60-120 FPS Three.js WebGL on mobile devices. DRACO mesh compression, shader render loops, and Lenis scroll sync.",
+        "headline": "Three.js WebGL Mobile Performance Optimization: DPR Clamping & Offscreen Pausing",
+        "description": "Engineering guide to keeping Three.js WebGL smooth on mobile devices using DPR clamping, offscreen animation pausing, and Lenis scroll sync.",
         "image": "https://www.gurdharam.com/og-card.png",
         "author": {
           "@type": "Person",
@@ -54,10 +54,10 @@ export default function BlogPostThreeJSOptimization() {
           },
           {
             "@type": "Question",
-            "name": "How does Google DRACO compression shrink 3D GLTF assets for mobile web?",
+            "name": "How do you keep Three.js GLTF assets responsive on mobile connections?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "DRACO compresses vertex attributes, normals, and indices through quantization and entropy coding, reducing raw 20MB–50MB 3D meshes down to 1MB–3MB for rapid mobile 4G streaming."
+              "text": "Keeping binary GLB meshes compact via polygon decimation and bounded texture sizes helps pages load cleanly over mobile networks."
             }
           }
         ]
@@ -89,11 +89,11 @@ export default function BlogPostThreeJSOptimization() {
 
           <h1 className="text-3xl md:text-5xl font-['Syne'] font-extrabold text-white leading-tight mb-6">
             Three.js WebGL Mobile Optimization: <br />
-            <span className="text-[#38bdf8]">Achieving Locked 60–120 FPS on Mobile Devices</span>
+            <span className="text-[#38bdf8]">DPR Clamping &amp; Scroll-Safe Frame Management</span>
           </h1>
 
           <p className="text-base md:text-lg text-[#9a958c] leading-relaxed max-w-[68ch]">
-            An exhaustive engineering deep-dive into running hardware-accelerated 3D WebGL scenes on mobile smartphones. Covers dynamic pixel ratio throttling, IntersectionObserver canvas pausing, Google DRACO mesh compression, and Lenis smooth scroll synchronization.
+            An engineering deep-dive into running WebGL scenes cleanly on mobile smartphones. Covers dynamic pixel ratio throttling, IntersectionObserver canvas pausing, asset budget discipline, and Lenis scroll synchronization.
           </p>
         </header>
 
@@ -111,7 +111,7 @@ export default function BlogPostThreeJSOptimization() {
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="h-4 w-4 text-[#38bdf8] shrink-0 mt-0.5" />
-              <span><strong>DRACO &amp; KTX2:</strong> Compress geometry by 85%+ and use GPU-native texture compression.</span>
+              <span><strong>Geometry Budgets:</strong> Keep triangle counts and texture atlases sized cleanly for mobile GPUs.</span>
             </li>
           </ul>
         </div>
@@ -134,27 +134,27 @@ export default function BlogPostThreeJSOptimization() {
         {/* Section 2 */}
         <section className="space-y-4 mb-12">
           <h2 className="text-2xl font-['Syne'] font-bold text-white">
-            2. Geometry &amp; Texture Streaming: DRACO Compression
+            2. Binary GLB Budgeting &amp; Progressive Asset Loading
           </h2>
           <p className="text-sm md:text-base leading-relaxed text-[#9a958c]">
-            Raw GLTF models exported from Blender or Maya frequently contain redundant vertex normal floats, high-poly bevels, and uncompressed 4K PNG textures that total 30MB–80MB. Over a 4G mobile network in India, downloading an uncompressed model introduces a 10-second blocking delay.
+            Raw 3D scenes exported from modeling tools frequently contain redundant vertex attributes and uncompressed textures that stall mobile page loads.
           </p>
           <p className="text-sm md:text-base leading-relaxed text-[#9a958c]">
-            By integrating Google DRACO decompression in Three.js (`DRACOLoader`), mesh vertex positions and normals are quantized into compact integer representations. A 24MB raw architectural model compiles down to 1.8MB, streaming over mobile connections in under 600ms.
+            Packing compact binary `.glb` scenes, lazily initializing canvas renderers, and pausing loops when sections scroll out of view keeps Three.js responsive across mid-range mobile GPUs.
           </p>
         </section>
 
         {/* Section 3: Case Study Applications */}
         <section className="space-y-4 mb-14">
           <h2 className="text-2xl font-['Syne'] font-bold text-white">
-            3. Battle-Tested in Production: BioPrac &amp; NEOVRIT
+            3. Applied Across Interactive Web Builds: BioPrac &amp; NEOVRIT
           </h2>
           <p className="text-sm md:text-base leading-relaxed text-[#9a958c]">
-            We deployed these exact WebGL optimization techniques across our client flagships:
+            We applied these Three.js DPR and canvas-lifecycle patterns across our interactive WebGL showcase builds:
           </p>
           <ul className="space-y-2 text-xs text-[#f0ede6]">
             <li>
-              • <a href="https://bioprac.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[#38bdf8] hover:underline font-bold">BioPrac</a>: Features procedural GPU fog shaders and circular arc kinematics maintaining locked 60 FPS on iOS and Android viewports. Read the <Link to="/case-studies/bioprac" className="underline">BioPrac Three.js Case Study</Link>.
+              • <a href="https://bioprac.vercel.app" target="_blank" rel="noopener noreferrer" className="text-[#38bdf8] hover:underline font-bold">BioPrac</a>: Features procedural GPU fog shaders and circular arc kinematics across desktop and mobile viewports. Read the <Link to="/case-studies/bioprac" className="underline">BioPrac Three.js Case Study</Link>.
             </li>
             <li>
               • <a href="https://dreamheights-source.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-[#d4a853] hover:underline font-bold">Dream Heights</a>: Renders an entire gated luxury residential community in 3D with Day/Night lighting and floorplan hotspots. Read the <Link to="/case-studies/dreamheights" className="underline">Dream Heights 3D Case Study</Link>.

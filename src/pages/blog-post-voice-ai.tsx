@@ -8,10 +8,10 @@ import { getWhatsAppUrl } from '@/lib/whatsapp';
 export default function BlogPostVoiceAI() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Sub-500ms Voice AI Agents | Gurdharam";
+    document.title = "Streaming Voice AI Agents | Gurdharam";
   }, []);
 
-  const waUrl = getWhatsAppUrl("Hi Gurdharam, I read your Sub-500ms Voice AI Telephony Agent case study.");
+  const waUrl = getWhatsAppUrl("Hi Gurdharam, I read your Voice AI Telephony Agent case study.");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -19,8 +19,8 @@ export default function BlogPostVoiceAI() {
       {
         "@type": ["Article", "TechArticle"],
         "@id": "https://www.gurdharam.com/blog/sarvam-indic-voice-ai-telephony-agent#article",
-        "headline": "Architecting a Sub-500ms Real-Time Voice AI Agent for Telephony: SIP, WebRTC, and Custom VAD",
-        "description": "Engineering breakdown of building sub-500ms full-duplex Indic voice callers using Sarvam speech models, Exotel WebSockets, and Silero VAD over PSTN phone lines.",
+        "headline": "Architecting a Streaming Real-Time Voice AI Agent for Telephony: SIP, WebRTC, and Custom VAD",
+        "description": "Engineering breakdown of building full-duplex streaming Indic voice callers using Sarvam speech models, Exotel WebSockets, and Silero VAD over PSTN phone lines.",
         "image": "https://www.gurdharam.com/og-card.png",
         "author": {
           "@type": "Person",
@@ -50,7 +50,7 @@ export default function BlogPostVoiceAI() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How do you achieve sub-500ms latency on PSTN voice calls in India?",
+            "name": "How do you achieve responsive turn-taking on PSTN voice calls in India?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "By executing streaming WebSockets for 8kHz audio frame transport, Silero VAD for instant interruption detection, Sarvam Saaras streaming STT, and token-streaming LLM responses directly into Sarvam Bulbul neural TTS."
@@ -88,7 +88,7 @@ export default function BlogPostVoiceAI() {
           </div>
 
           <h1 className="text-3xl md:text-5xl font-display font-extrabold text-white leading-tight mb-6">
-            Architecting a Sub-500ms Real-Time Voice AI Agent for Telephony: SIP, WebRTC, and Custom VAD
+            Architecting a Streaming Real-Time Voice AI Agent for Telephony: SIP, WebRTC, and Custom VAD
           </h1>
           <p className="text-lg md:text-xl text-slate-300 leading-relaxed font-medium">
             Detailed engineering breakdown of building full-duplex Indic voice callers using Pipecat, Sarvam AI, Exotel WebSockets, and Silero VAD over 8kHz PSTN phone lines with zero platform markups.
@@ -100,24 +100,24 @@ export default function BlogPostVoiceAI() {
         {/* Technical Specs Box */}
         <section className="my-12 bg-card border border-white/10 p-8 rounded-3xl">
           <h2 className="text-xl font-bold text-white mb-4 flex items-center gap-2 font-display">
-            <Zap className="text-[var(--accent-gold)]" size={20} /> Turn-Taking Latency Benchmarks
+            <Zap className="text-[var(--accent-gold)]" size={20} /> Full-Duplex Pipeline Stages
           </h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center font-mono">
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
-              <div className="text-2xl font-bold text-[var(--accent-gold)]">&lt; 290 ms</div>
-              <div className="text-xs text-slate-400 mt-1">Total Turn Latency</div>
+              <div className="text-xl font-bold text-[var(--accent-gold)]">8kHz PCM</div>
+              <div className="text-xs text-slate-400 mt-1">WebSocket Audio</div>
             </div>
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
-              <div className="text-2xl font-bold text-emerald-400">80 ms</div>
-              <div className="text-xs text-slate-400 mt-1">Sarvam STT Speed</div>
+              <div className="text-xl font-bold text-emerald-400">Saaras</div>
+              <div className="text-xs text-slate-400 mt-1">Sarvam Streaming STT</div>
             </div>
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
-              <div className="text-2xl font-bold text-blue-400">120 ms</div>
-              <div className="text-xs text-slate-400 mt-1">LLM First Token</div>
+              <div className="text-xl font-bold text-blue-400">Silero VAD</div>
+              <div className="text-xs text-slate-400 mt-1">Barge-In Interrupts</div>
             </div>
             <div className="p-4 bg-white/5 rounded-2xl border border-white/5">
-              <div className="text-2xl font-bold text-purple-400">70 ms</div>
-              <div className="text-xs text-slate-400 mt-1">Bulbul TTS Stream</div>
+              <div className="text-xl font-bold text-purple-400">Bulbul</div>
+              <div className="text-xs text-slate-400 mt-1">Indic Neural TTS</div>
             </div>
           </div>
         </section>
@@ -135,7 +135,7 @@ export default function BlogPostVoiceAI() {
               In the Indian telecommunications landscape, additional constraints complicate execution: 8kHz mu-law audio compression over PSTN networks, high ambient noise in rural calls, and frequent code-switching between English, Hindi, and regional dialects (Hinglish/Punjabi).
             </p>
             <p>
-              To solve this, we engineered a full-duplex streaming voice architecture using <strong>Pipecat framework</strong>, <strong>Sarvam AI Indic STT/TTS</strong>, <strong>Silero Voice Activity Detection (VAD)</strong>, and <strong>Exotel WebSocket SIP trunking</strong> — locked under 290 milliseconds total round-trip latency.
+              To solve this, we engineered a full-duplex streaming voice architecture using <strong>Pipecat framework</strong>, <strong>Sarvam AI Indic STT/TTS</strong>, <strong>Silero Voice Activity Detection (VAD)</strong>, and <strong>Exotel WebSocket SIP trunking</strong> for responsive turn-taking.
             </p>
           </section>
 
@@ -145,20 +145,20 @@ export default function BlogPostVoiceAI() {
               <Server className="text-[var(--accent-gold)]" size={24} /> 2. Full-Duplex Audio Pipeline Architecture
             </h2>
             <p className="mb-6">
-              The continuous audio pipeline pipes 20ms PCM audio chunks bi-directionally over WebSockets:
+              The continuous audio pipeline pipes PCM audio chunks bi-directionally over WebSockets:
             </p>
 
             <div className="bg-[#050505] border border-white/10 p-6 rounded-2xl font-mono text-xs text-slate-300 overflow-x-auto">
-              <div className="text-[var(--accent-gold)] font-bold mb-2">// Sub-500ms Full-Duplex Voice Pipeline</div>
+              <div className="text-[var(--accent-gold)] font-bold mb-2">// Full-Duplex Streaming Voice Pipeline</div>
               <div>[Mobile PSTN Caller (8kHz mu-law)]</div>
               <div>   │</div>
-              <div>   ├──&gt; Exotel / Tata SIP Trunking WebSocket Stream (20ms PCM audio chunks)</div>
-              <div>   ├──&gt; Silero VAD (Voice Activity Detection: Interrupt detection &lt;15ms)</div>
-              <div>   ├──&gt; Sarvam Saaras Streaming Speech-to-Text (80ms STT transcript)</div>
-              <div>   ├──&gt; vLLM / Streaming Llama 3.3 70B LLM (First Token TTFT 120ms)</div>
-              <div>   ├──&gt; Sarvam Bulbul Neural Text-to-Speech (Streaming audio chunks 70ms)</div>
+              <div>   ├──&gt; Exotel / SIP Trunking WebSocket Stream (PCM audio frames)</div>
+              <div>   ├──&gt; Silero VAD (Voice Activity Detection &amp; barge-in detection)</div>
+              <div>   ├──&gt; Sarvam Saaras Streaming Speech-to-Text</div>
+              <div>   ├──&gt; Streaming LLM Inference (Google Gemini / open weights)</div>
+              <div>   ├──&gt; Sarvam Bulbul Neural Text-to-Speech (streaming audio chunks)</div>
               <div>   │</div>
-              <div>   └──&gt; [PSTN Egress Speaker Output: 285ms Total Turn Latency]</div>
+              <div>   └──&gt; [PSTN Egress Speaker Output via Pipecat]</div>
             </div>
           </section>
 
@@ -290,7 +290,7 @@ async def handle_interruption(transport, frame):
 
         {/* Call to Action Card */}
         <div className="p-8 rounded-3xl bg-white/5 border border-[var(--accent-gold)]/30 text-center my-12 shadow-2xl">
-          <h3 className="text-2xl font-bold text-white mb-3 font-display">Deploy Sub-500ms Indic Voice AI Telephony</h3>
+          <h3 className="text-2xl font-bold text-white mb-3 font-display">Deploy Streaming Indic Voice AI Telephony</h3>
           <p className="text-slate-300 text-sm mb-6 max-w-[60ch] mx-auto">
             Automate inbound support, outbound lead calls, and debt collection with human-like, ultra-fast Voice AI agents today.
           </p>

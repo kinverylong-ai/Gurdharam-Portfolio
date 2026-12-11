@@ -10,7 +10,7 @@ export default function AIVoiceAgents() {
     document.title = "AI Voice Agent Developer India | Gurdharam";
   }, []);
 
-  const waUrl = getWhatsAppUrl("Hi Gurdharam, I'd like to discuss building Sub-500ms Voice AI Telephony Agents.");
+  const waUrl = getWhatsAppUrl("Hi Gurdharam, I'd like to discuss building Streaming Voice AI Telephony Agents.");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -18,7 +18,7 @@ export default function AIVoiceAgents() {
       {
         "@type": "Service",
         "@id": "https://www.gurdharam.com/services/ai-voice-agents#service",
-        "name": "Sub-500ms Voice AI Telephony Agents & Conversational Voice Bots",
+        "name": "Low-Latency Voice AI Telephony Agents & Conversational Voice Bots",
         "provider": {
           "@type": "Organization",
           "@id": "https://www.gurdharam.com/#organization",
@@ -26,7 +26,7 @@ export default function AIVoiceAgents() {
           "url": "https://www.gurdharam.com",
           "image": "https://www.gurdharam.com/og-card.png"
         },
-        "description": "Full-duplex sub-500ms conversational Voice AI agents built with Sarvam Indic models, Exotel WebSockets, and Silero VAD over PSTN phone networks.",
+        "description": "Full-duplex streaming conversational Voice AI agents built with Sarvam Indic models, Exotel WebSockets, and Silero VAD over PSTN phone networks.",
         "areaServed": "Global"
       },
       {
@@ -37,7 +37,7 @@ export default function AIVoiceAgents() {
             "name": "What makes your voice AI agents faster than standard cloud voice bots?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We stream 8kHz audio frames over WebSockets, run Silero Voice Activity Detection (VAD) for instant interruption handling, and pipe streaming LLM responses directly into Sarvam neural TTS at <500ms turn-taking latency."
+              "text": "We stream 8kHz audio frames over WebSockets, run Silero Voice Activity Detection (VAD) for responsive interruption handling, and pipe streaming LLM responses directly into Sarvam neural TTS for natural turn-taking."
             }
           },
           {
@@ -68,7 +68,7 @@ export default function AIVoiceAgents() {
             <PhoneCall size={14} /> Low-Latency Conversational Telephony
           </div>
           <h1 className="text-4xl md:text-6xl font-display font-extrabold leading-tight text-white mb-6">
-            Sub-500ms Conversational Voice AI <br />
+            Full-Duplex Conversational Voice AI <br />
             <span className="text-[var(--accent-gold)]">&amp; Indic Telephony Agents</span>
           </h1>
           <p className="text-lg md:text-xl text-slate-300 max-w-[68ch] leading-relaxed mb-8 font-medium">
@@ -98,8 +98,8 @@ export default function AIVoiceAgents() {
         {/* Benchmarks Grid */}
         <section className="mb-16 grid grid-cols-2 md:grid-cols-4 gap-4 text-center font-mono">
           <div className="p-6 bg-card border border-white/10 rounded-3xl">
-            <div className="text-3xl font-bold text-[var(--accent-gold)]">&lt; 290 ms</div>
-            <div className="text-xs text-slate-400 mt-2">Turn-Taking Latency</div>
+            <div className="text-3xl font-bold text-[var(--accent-gold)]">Streaming</div>
+            <div className="text-xs text-slate-400 mt-2">Turn-Taking Pipeline</div>
           </div>
           <div className="p-6 bg-card border border-white/10 rounded-3xl">
             <div className="text-3xl font-bold text-emerald-400">10+ Languages</div>
@@ -176,7 +176,7 @@ export default function AIVoiceAgents() {
               </p>
             </div>
             <div className="border-t border-white/10 pt-6">
-              <h3 className="text-lg font-bold text-white mb-2">What is the cost structure for running sub-500ms voice AI calls?</h3>
+              <h3 className="text-lg font-bold text-white mb-2">What is the cost structure for running streaming voice AI calls?</h3>
               <p className="text-sm text-slate-300 leading-relaxed">
                 Because we deploy open-weights models and direct SIP trunks without third-party SaaS middleman markups, per-minute voice execution costs are reduced significantly.
               </p>
@@ -186,7 +186,7 @@ export default function AIVoiceAgents() {
 
         {/* CTA */}
         <div className="p-8 rounded-3xl bg-white/5 border border-[var(--accent-gold)]/30 text-center my-12 shadow-2xl">
-          <h3 className="text-2xl font-bold text-white mb-3 font-display">Deploy Sub-500ms Voice AI Telephony</h3>
+          <h3 className="text-2xl font-bold text-white mb-3 font-display">Deploy Streaming Voice AI Telephony</h3>
           <p className="text-slate-300 text-sm mb-6 max-w-[60ch] mx-auto">
             Ready to deploy ultra-fast conversational voice callers for your business?
           </p>

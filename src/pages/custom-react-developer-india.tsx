@@ -79,7 +79,7 @@ export default function CustomReactDeveloperIndia() {
 
         <section className="mb-16 grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
-            { stat: '<800ms', label: 'Initial DOM load speed', icon: <Zap size={20} /> },
+            { stat: 'Fast SSG', label: 'Pre-rendered static HTML delivery', icon: <Zap size={20} /> },
             { stat: '100%', label: 'Type-safe TypeScript codebase', icon: <Code size={20} /> },
             { stat: '3D WebGL', label: 'Spline & Three.js 3D visuals', icon: <Layers size={20} /> },
             { stat: 'SSG / SSR', label: 'Instant search engine indexing', icon: <Search size={20} /> }

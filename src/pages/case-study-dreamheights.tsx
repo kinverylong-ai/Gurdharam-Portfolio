@@ -30,7 +30,7 @@ export default function CaseStudyDreamHeights() {
             <span className="text-[#d4a853]">Day/Night Lighting Engine &amp; Real Estate Visualizer</span>
           </h1>
           <p className="text-base md:text-lg text-[#9a958c] max-w-[68ch] leading-relaxed">
-            How we engineered an Awwwards-caliber 3D spatial web platform for Dream Land Promoters&apos; flagship gated luxury community on Ring Road Bathinda. Featuring a real-time Day/Night lighting atmosphere engine, floorplan hotspots, and 120 FPS camera choreography.
+            How we engineered an interactive 3D spatial web showcase for Dream Land Promoters&apos; residential community on Ring Road Bathinda, featuring a Day/Night lighting atmosphere toggle, floorplan hotspots, and GSAP camera choreography.
           </p>
         </header>
 
@@ -157,7 +157,7 @@ export default function CaseStudyDreamHeights() {
             </li>
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="h-4 w-4 text-[#25D366] shrink-0 mt-0.5" />
-              <span><strong>Sub-500ms Mobile FCP:</strong> Zero layout shift with pre-rendered static HTML guaranteeing instant presentation on 4G phones.</span>
+              <span><strong>Static Edge Pre-Rendering:</strong> Pre-rendered React HTML bundled with Three.js canvas throttling for clean mobile loading.</span>
             </li>
           </ul>
         </section>

@@ -26,7 +26,7 @@ export default function SchemaMarkup() {
     "@id": "https://www.gurdharam.com/#organization",
     "name": "Gurdharam AI Engineering",
     "alternateName": ["Gurdharam AI", "Gurdharam Enterprise", "Gurdharam", "Gurdharam Studio"],
-    "description": "Full-stack software engineering, multi-tenant ERP architecture, Meta WhatsApp Cloud API webhooks, sub-500ms Indic voice telephony, and 60 FPS WebGL digital platforms led by Gurdharam Jeet Singh.",
+    "description": "Full-stack software engineering, multi-tenant ERP architecture, Meta WhatsApp Cloud API webhooks, real-time Indic voice telephony, and WebGL digital platforms led by Gurdharam Jeet Singh.",
     "url": "https://www.gurdharam.com",
     "logo": "https://www.gurdharam.com/og-card.png",
     "image": "https://www.gurdharam.com/og-card.png",
@@ -87,7 +87,7 @@ export default function SchemaMarkup() {
       "name": "Flagship Engineering Services",
       "itemListElement": [
         { "@type": "Offer", "name": "Air-Gapped Local GPU LLM Quantization", "url": "https://www.gurdharam.com/services/local-gpu-llm-quantization" },
-        { "@type": "Offer", "name": "Sub-500ms Conversational Voice AI Telephony", "url": "https://www.gurdharam.com/services/ai-voice-agents" },
+        { "@type": "Offer", "name": "Streaming Conversational Voice AI Telephony", "url": "https://www.gurdharam.com/services/ai-voice-agents" },
         { "@type": "Offer", "name": "Meta Cloud API WhatsApp Business Automation", "url": "https://www.gurdharam.com/services/whatsapp-business-bot" },
         { "@type": "Offer", "name": "Automated Cloud Video QA Pipeline", "url": "https://www.gurdharam.com/services/automated-video-generation-engine" },
         { "@type": "Offer", "name": "WebGL 3D Spatial Digital Platforms", "url": "https://www.gurdharam.com/services/web-development" },
@@ -155,7 +155,7 @@ export default function SchemaMarkup() {
       "@id": "https://www.gurdharam.com/#person",
       "name": "Gurdharam Jeet Singh",
       "jobTitle": "Full-Stack & Applied AI Software Engineer",
-      "description": "B.Sc. (Hons.) Computer Science candidate (Expected May 2028) engineering React/Next.js and Three.js platforms, FastAPI/PostgreSQL backends, Meta WhatsApp Cloud API webhooks, and sub-500ms voice AI telephony.",
+      "description": "Self-taught Full-Stack & Applied AI Engineer pursuing B.Sc. (Hons.) Agriculture at BFGI Bathinda (2025-2029), engineering React/Next.js and Three.js platforms, FastAPI/PostgreSQL backends, Meta WhatsApp Cloud API webhooks, and real-time voice AI telephony.",
       "url": "https://www.gurdharam.com",
       "sameAs": [
         "https://github.com/kinverylong-ai",

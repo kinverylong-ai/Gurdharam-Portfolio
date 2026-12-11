@@ -63,7 +63,7 @@
     "faqs": [
       {
         "question": "Why should Kotkapura businesses choose custom React over WordPress?",
-        "answer": "React websites pre-render static HTML for instant sub-second page loads, 98+ Google Lighthouse scores, and zero security vulnerability hacks compared to bloated WordPress plugins."
+        "answer": "React websites pre-render static HTML for fast loading and avoid security vulnerabilities common in third-party WordPress plugins."
       }
     ]
   },
@@ -103,7 +103,7 @@
     "faqs": [
       {
         "question": "Can you build 3D WebGL product visualizers for Ludhiana exporters?",
-        "answer": "Yes. We build hardware-accelerated 3D WebGL product configurators with Google DRACO compression running smoothly at 60 FPS on mobile."
+        "answer": "Yes. We build interactive 3D WebGL product configurators with GLTF meshes and responsive DPR throttling for mobile devices."
       }
     ]
   },
@@ -117,13 +117,13 @@
     "tagline": "3D WebGL Web Apps, Voice AI Telephony & Full-Stack Engineering near IT Park, Sector 17 & Sector 35 Chandigarh",
     "wikiData": "https://www.wikidata.org/wiki/Q43433",
     "landmarks": ["Rajiv Gandhi Chandigarh IT Park", "Sector 17 Plaza", "Sector 35", "Sector 8 & 9", "Elante Mall Complex"],
-    "distanceHook": "Get Silicon Valley AI voice callers, local GPU LLM quantization, and sub-500ms React platforms from a verified Punjab engineer.",
+    "distanceHook": "Custom Indic voice AI pipelines, WhatsApp Cloud API automation, and static React platforms built cleanly from Punjab.",
     "phone": "+91 90411 72159",
     "waPhone": "919041172159",
     "faqs": [
       {
         "question": "Do you provide voice AI telephony callers for Chandigarh tech startups?",
-        "answer": "Yes. We build Sarvam AI & Llama-powered voice bots handling Punjabi, Hindi, and English with sub-500ms turn-taking over SIP trunks."
+        "answer": "Yes. We build Sarvam AI + Exotel voice bots handling Punjabi, Hindi, and English with Silero VAD interruption handling over SIP/PSTN streams."
       }
     ]
   },

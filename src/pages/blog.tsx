@@ -29,7 +29,7 @@ export default function Blog() {
     },
     {
       slug: 'sarvam-indic-voice-ai-telephony-agent',
-      title: 'Architecting a Sub-500ms Real-Time Voice AI Agent for Telephony: SIP, WebRTC, and Custom VAD',
+      title: 'Architecting a Streaming Real-Time Voice AI Agent for Telephony: SIP, WebRTC, and Custom VAD',
       excerpt: 'Detailed engineering breakdown of building full-duplex Indic voice callers using Pipecat, Sarvam AI, Exotel WebSockets, and Silero VAD over 8kHz PSTN phone lines with zero platform markups.',
       date: 'August 4, 2026',
       readTime: '10 min read',
@@ -53,8 +53,8 @@ export default function Blog() {
     },
     {
       slug: 'high-ticket-webgl-3d-spatial-digital-twin',
-      title: 'NEOVRIT: Building 60 FPS WebGL 3D Spatial Digital Twins with Three.js & GSAP',
-      excerpt: 'High-ticket real estate and B2B SaaS digital twin engine built on Three.js r128, DRACO geometry compression (93% size reduction), and GSAP ScrollTrigger camera lerp smoothing.',
+      title: 'NEOVRIT: Building Interactive WebGL 3D Spatial Digital Twins with Three.js & GSAP',
+      excerpt: 'High-ticket real estate and B2B SaaS digital twin engine built on Three.js, GLTF spatial scenes, and GSAP ScrollTrigger camera lerp smoothing.',
       date: 'July 18, 2026',
       readTime: '7 min read',
       tag: '3D WebGL'
@@ -85,8 +85,8 @@ export default function Blog() {
     },
     {
       slug: 'threejs-webgl-performance-mobile-optimization',
-      title: 'Three.js WebGL Mobile Optimization: Achieving Locked 60–120 FPS on Mobile',
-      excerpt: 'Comprehensive engineering guide to mobile WebGL optimization: DPR clamping, Google DRACO mesh compression, IntersectionObserver canvas pausing, and Lenis smooth scroll.',
+      title: 'Three.js WebGL Mobile Optimization: Responsive DPR & Scroll Frame Management',
+      excerpt: 'Comprehensive engineering guide to mobile WebGL optimization: DPR clamping, geometry budget discipline, IntersectionObserver canvas pausing, and smooth scroll sync.',
       date: 'September 11, 2026',
       readTime: '12 min read',
       tag: '3D Graphics'
@@ -109,16 +109,16 @@ export default function Blog() {
     },
     {
       slug: 'flutter-escpos-bluetooth-thermal-printer-offline',
-      title: 'Offline Bluetooth Thermal Printing: Raw ESC/POS Byte Streaming & SQLite WAL in Flutter',
-      excerpt: 'How we solved zero-connectivity transaction printing for DoodHisaab in rural Punjab using Bluetooth SPP sockets, raw ESC/POS opcodes, and SQLite WAL concurrency.',
+      title: 'Offline Mobile Dairy Ledger Architecture: Local SQLite Storage & Riverpod in Flutter',
+      excerpt: 'Architecture notes on offline-first Flutter state management, local SQLite storage, CSV export, and reliable mobile workflows for DoodHisaab in rural Punjab.',
       date: 'September 13, 2026',
       readTime: '10 min read',
       tag: 'Embedded Mobile'
     },
     {
       slug: 'webrtc-audioworklet-voice-ai-sub-300ms-latency',
-      title: 'Sub-500ms Voice AI Latency: Web Audio Worklets, Silero VAD & Indic Telephony',
-      excerpt: 'How we cracked human-grade conversational turn-taking (<300ms latency) using Web Audio API AudioWorklet processors, client-side Silero ONNX VAD, and Indic neural synthesis.',
+      title: 'Streaming Voice AI Systems: Web Audio Worklets, Silero VAD & Indic Telephony',
+      excerpt: 'Engineering real-time conversational turn-taking using Web Audio API AudioWorklet processors, Silero ONNX VAD, and Indic neural synthesis.',
       date: 'September 13, 2026',
       readTime: '13 min read',
       tag: 'Voice AI Systems'
@@ -202,7 +202,7 @@ export default function Blog() {
           </p>
           <ul className="list-disc list-inside text-secondary space-y-2 max-w-[66ch] pl-4">
             <li><strong>Reverse Engineering Unsupported Web APIs:</strong> How to intercept and analyze network requests using Chrome DevTools and proxy applications, allowing you to build automation wrappers around legacy software platforms.</li>
-            <li><strong>High-Performance 3D Web Rendering with React Three Fiber:</strong> A guide to optimizing vertex shaders, textures, and lighting within WebGL scenes to ensure interactive portfolios run at a stable 60 FPS on low-power mobile devices.</li>
+            <li><strong>High-Performance 3D Web Rendering with React Three Fiber:</strong> A guide to optimizing vertex shaders, textures, and lighting within WebGL scenes so interactive portfolios stay responsive on mobile devices.</li>
             <li><strong>Multi-threaded Task Management in Dart:</strong> How to schedule heavy background tasks, keep local cache memory synchronized with remote databases, and avoid main thread locks in cross-platform mobile apps.</li>
             <li><strong>Generative Engine Optimization (GEO):</strong> How to format and structure HTML copy, canonical links, and JSON-LD schemas so that AI crawlers can successfully crawl, parse, and cite your website in AI-driven search results.</li>
           </ul>

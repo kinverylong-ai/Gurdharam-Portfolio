@@ -49,7 +49,7 @@ export default function WebsiteDesignCompanyChandigarh() {
             "name": "Why choose custom React web development over WordPress in Chandigarh?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Custom React and Next.js websites load under 1 second, pass 98+ Lighthouse Core Web Vitals audits, and eliminate WordPress plugin bloat, security vulnerabilities, and slow page loads."
+              "text": "Custom React and Next.js websites pre-render clean HTML without heavyweight theme overhead, avoiding WordPress plugin bloat and common CMS vulnerabilities."
             }
           },
           {
@@ -92,7 +92,7 @@ export default function WebsiteDesignCompanyChandigarh() {
         <section className="mb-16 grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
             { stat: '<1s', label: 'Page load speed on mobile & desktop', icon: <Zap size={20} /> },
-            { stat: '98+', label: 'Lighthouse Core Web Vitals target', icon: <TrendingUp size={20} /> },
+            { stat: 'Edge SSG', label: 'Pre-rendered React static HTML output', icon: <TrendingUp size={20} /> },
             { stat: '3D WebGL', label: 'Immersive spatial WebGL canvases', icon: <Layers size={20} /> },
             { stat: '#1 SEO', label: 'Pre-rendered SSG for instant indexation', icon: <Search size={20} /> }
           ].map(({ stat, label, icon }) => (
@@ -110,7 +110,7 @@ export default function WebsiteDesignCompanyChandigarh() {
             <div className="bg-card border border-white/5 p-8 rounded-3xl">
               <Layers className="text-[var(--accent-gold)] mb-4" size={32} />
               <h3 className="text-xl font-bold mb-3 text-white">3D WebGL & Interactive Websites</h3>
-              <p className="text-secondary text-sm leading-relaxed">Hardware-accelerated 60 FPS 3D product visualizers and spatial WebGL websites using Three.js and Spline. Engineered to captivate high-ticket buyers without slowing down mobile performance.</p>
+              <p className="text-secondary text-sm leading-relaxed">Interactive Three.js and Spline 3D product visualizers and spatial websites engineered cleanly for desktop and mobile browsers.</p>
             </div>
             <div className="bg-card border border-white/5 p-8 rounded-3xl">
               <Code className="text-[var(--accent-gold)] mb-4" size={32} />

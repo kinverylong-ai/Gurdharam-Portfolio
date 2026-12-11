@@ -41,7 +41,7 @@ const routes = [
           "url": "https://www.gurdharam.com/",
           "name": "Gurdharam AI Engineering",
           "alternateName": "Gurdharam Jeet Singh & Manveer Singh Portfolio",
-          "description": "Enterprise AI & Web Engineering studio by Gurdharam Jeet Singh and Manveer Singh. Air-gapped local GPU LLMs, sub-500ms Indic voice agents, and spatial WebGL platforms.",
+          "description": "Enterprise AI & Web Engineering studio by Gurdharam Jeet Singh and Manveer Singh. Air-gapped local GPU LLMs, Indic voice telephony agents, and spatial WebGL platforms.",
           "publisher": { "@id": "https://www.gurdharam.com/#organization" }
         },
         {
@@ -52,7 +52,7 @@ const routes = [
           "url": "https://www.gurdharam.com/",
           "logo": "https://www.gurdharam.com/og-card.png",
           "image": "https://www.gurdharam.com/og-card.png",
-          "description": "Full-stack web and applied AI systems engineering portfolio by Gurdharam Jeet Singh (B.Sc. (Hons.) Computer Science, Expected May 2028) and Manveer Singh.",
+          "description": "Full-stack web and applied AI systems engineering portfolio by Gurdharam Jeet Singh (B.Sc. (Hons.) Agriculture & Software/AI Systems Engineer, Baba Farid Group of Institutions) and Manveer Singh.",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Muktsar",
@@ -145,12 +145,12 @@ const routes = [
       <main>
         <header>
           <h1>Full-Stack Software &amp; Applied AI Engineer — Gurdharam Jeet Singh</h1>
-          <p>Gurdharam Jeet Singh builds production TypeScript/React platforms, multi-tenant Frappe &amp; Express ERPs, sub-500ms voice telephony bridges, Meta WhatsApp Cloud API backends, and offline Flutter utilities.</p>
+          <p>Gurdharam Jeet Singh builds production TypeScript/React platforms, multi-tenant Frappe &amp; Express ERPs, low-latency voice telephony bridges, Meta WhatsApp Cloud API backends, and offline Flutter utilities.</p>
         </header>
 
         <section id="about">
           <h2>About Gurdharam Jeet Singh</h2>
-          <p>B.Sc. (Hons.) Computer Science candidate (Expected May 2028, BFGI Bathinda) building full-stack React/Next.js systems, PostgreSQL &amp; Frappe ERPs, WebSocket voice bridges, and hardware-accelerated Three.js web apps.</p>
+          <p>B.Sc. (Hons.) Agriculture undergraduate and full-stack software engineer at Baba Farid Group of Institutions (BFGI, Bathinda) building full-stack React/Next.js systems, PostgreSQL &amp; Frappe ERPs, WebSocket voice bridges, and hardware-accelerated Three.js web apps.</p>
         </section>
 
         <section id="services">
@@ -158,15 +158,15 @@ const routes = [
           <ul>
             <li>
               <h3><a href="/services/web-development">Interactive 2D & 3D Web Development</a></h3>
-              <p>Custom 2D/3D business websites built with React, Vite, TailwindCSS, and Three.js. Optimized for 0.00 CLS and technical SEO.</p>
+              <p>Custom 2D/3D business websites built with React, Vite, TailwindCSS, and Three.js. Optimized for stable layout performance and technical SEO.</p>
             </li>
             <li>
               <h3><a href="/services/ai-automation">AI Automation & Media Pipelines</a></h3>
               <p>Autonomous multi-channel cloud video automation pipelines (yt-auto-fleet) and local coding agents (Genesis).</p>
             </li>
             <li>
-              <h3><a href="/services/ai-voice-agents">Sub-500ms Voice AI Agents</a></h3>
-              <p>Sarvam Indic voice callers and Exotel WebSocket telephony bridges with sub-500ms turn-taking latency.</p>
+              <h3><a href="/services/ai-voice-agents">Indic Voice AI Telephony Agents</a></h3>
+              <p>Sarvam Indic voice callers and Exotel WebSocket telephony bridges built for responsive turn-taking.</p>
             </li>
             <li>
               <h3><a href="/services/local-gpu-llm-quantization">Local GPU LLM Quantization</a></h3>
@@ -186,7 +186,7 @@ const routes = [
             </li>
             <li>
               <h3><a href="/services/dairy-management-app-flutter">Dairy Management App (Flutter)</a></h3>
-              <p>DoodHisaab offline dairy ledger with FAT/SNF payout computation, ESC/POS print, and PDF receipts.</p>
+              <p>DoodHisaab offline dairy ledger with FAT/SNF payout computation, PDF receipts, and SMS/WhatsApp sharing.</p>
             </li>
             <li>
               <h3><a href="/services/web-developer-muktsar-punjab">Web Developer in Muktsar Punjab</a></h3>
@@ -199,7 +199,7 @@ const routes = [
           <h2>Case Studies & Deep Technical Articles</h2>
           <ul>
             <li>
-              <h3><a href="/blog/sarvam-indic-voice-ai-telephony-agent">Sub-500ms Sarvam Indic Voice AI Telephony Agent</a></h3>
+              <h3><a href="/blog/sarvam-indic-voice-ai-telephony-agent">Sarvam Indic Voice AI Telephony Agent</a></h3>
               <p>Deep engineering breakdown of building real-time Indic voice callers with Exotel WebSockets and Silero VAD.</p>
             </li>
             <li>
@@ -211,8 +211,8 @@ const routes = [
               <p>Headless GitHub Actions Python + FFmpeg + Gemini Multimodal Judge QA fleet across 5 channels.</p>
             </li>
             <li>
-              <h3><a href="/blog/high-ticket-webgl-3d-spatial-digital-twin">NEOVRIT: 60 FPS WebGL 3D Spatial Digital Twins</a></h3>
-              <p>High-ticket 3D spatial web design built on Three.js r128, DRACO geometry compression, and GSAP ScrollTrigger.</p>
+              <h3><a href="/blog/high-ticket-webgl-3d-spatial-digital-twin">NEOVRIT: WebGL 3D Spatial Digital Twins</a></h3>
+              <p>High-ticket 3D spatial web design built on Three.js r128, GLTF 3D model viewports, and GSAP ScrollTrigger.</p>
             </li>
             <li>
               <h3><a href="/case-studies/doodhisaab">DoodHisaab — Offline Dairy Ledger App</a></h3>
@@ -240,7 +240,7 @@ const routes = [
           "@id": "https://www.gurdharam.com/about#webpage",
           "url": "https://www.gurdharam.com/about",
           "name": "About | Gurdharam Jeet Singh — Full-Stack & Applied AI Engineer",
-          "description": "Gurdharam Jeet Singh (B.Sc. (Hons.) Computer Science, Expected May 2028) & Manveer Singh at Baba Farid Group of Institutions (BFGI), Deon, Bathinda."
+          "description": "Gurdharam Jeet Singh (B.Sc. (Hons.) Agriculture & Applied AI/Web Engineer) & Manveer Singh at Baba Farid Group of Institutions (BFGI), Deon, Bathinda."
         }
       ]
     },
@@ -248,13 +248,13 @@ const routes = [
       <main>
         <header>
           <h1>Full-Stack Web Systems × Real-Time AI & Field Software</h1>
-          <p>Gurdharam Jeet Singh — B.Sc. (Hons.) Computer Science (Expected May 2028, BFGI Bathinda)</p>
+          <p>Gurdharam Jeet Singh — Full-Stack Software & Applied AI Engineer (BFGI Bathinda)</p>
         </header>
         <section id="leadership">
           <h2>Engineering Profile</h2>
           <article>
             <h3>Gurdharam Jeet Singh — Full-Stack & Applied AI Engineer</h3>
-            <p>B.Sc. (Hons.) Computer Science Student (Expected May 2028) at Baba Farid Group of Institutions (BFGI), Deon, Bathinda. React/Next.js, FastAPI, PostgreSQL, Meta WhatsApp Cloud API, and WebSocket Voice AI.</p>
+            <p>B.Sc. (Hons.) Agriculture student and full-stack software/AI systems engineer at Baba Farid Group of Institutions (BFGI), Deon, Bathinda. React/Next.js, FastAPI, PostgreSQL, Meta WhatsApp Cloud API, and WebSocket Voice AI.</p>
           </article>
           <article>
             <h3>Manveer Singh — Head of Growth & Creative Direction</h3>
@@ -328,7 +328,7 @@ const routes = [
     html: `<main>
         <header>
           <h1>Systems That Scale. Web Architecture That Ships.</h1>
-          <p>Production SSR/SSG React builds, JSON-LD search architecture, and 60–120 FPS Three.js WebGL platforms engineered by Gurdharam Jeet Singh.</p>
+          <p>Production SSR/SSG React builds, JSON-LD search architecture, and GPU-accelerated Three.js WebGL platforms engineered by Gurdharam Jeet Singh.</p>
         </header>
         <section>
           <h2>Live Production Showcase & Case Studies</h2>
@@ -340,7 +340,7 @@ const routes = [
             <li><a href="https://dreamheights-source.vercel.app/" target="_blank" rel="noopener noreferrer">Dream Heights Luxury Residences</a>: Residential 3D platform with Day/Night lighting engine and mobile WebGL optimization. <a href="/case-studies/dreamheights">[Read Case Study]</a></li>
             <li><a href="https://branders-auto.vercel.app" target="_blank" rel="noopener noreferrer">Branders Automotive Atelier</a>: Custom showcase with Forge entrance preloader and continuous video-blend choreography. <a href="/case-studies/branders">[Read Case Study]</a></li>
             <li><a href="https://solum-minerals.vercel.app" target="_blank" rel="noopener noreferrer">Solum Minerals Digital Twin</a>: Product visualization platform with 5-bar staggered preloader & interactive WebGL canvas. <a href="/case-studies/solum-minerals">[Read Case Study]</a></li>
-            <li><a href="https://www.gurdharam.com">Gurdharam.com Headquarters</a>: Portfolio flagship with procedural particle canvas, sub-500ms voice AI, and 0.00 CLS static SSR.</li>
+            <li><a href="https://www.gurdharam.com">Gurdharam.com Headquarters</a>: Portfolio flagship with procedural particle canvas, voice AI workflows, and pre-rendered static SSR.</li>
             <li><a href="/case-studies/doodhisaab">DoodHisaab Case Study</a>: Offline-first dairy management application built with Flutter and SQLite.</li>
             <li><a href="/case-studies/fasal-doctor">Fasal Doctor Case Study</a>: Offline field diagnostic mobile application in Flutter + SQLite.</li>
             <li><a href="/case-studies/takemyinterview-ai">TakeMyInterview.ai Case Study</a>: Low-latency real-time voice-to-voice AI mock interviewer platform.</li>
@@ -354,15 +354,15 @@ const routes = [
           </article>
           <article>
             <h3><a href="/services/website-design-under-10000">Track 02 — Full-Stack + Technical SEO Flagship</a></h3>
-            <p>Track 01 plus Search Console API indexing, JSON-LD knowledge graph, pre-rendered SSG hydration, and 98+ Lighthouse scores. <a href="/services/website-design-under-10000">Explore Track 02 Specs →</a></p>
+            <p>Track 01 plus Search Console API indexing, JSON-LD knowledge graph, pre-rendered SSG hydration, and clean HTML semantics. <a href="/services/website-design-under-10000">Explore Track 02 Specs →</a></p>
           </article>
           <article>
             <h3><a href="/services/3d-webgl-website-development">Track 03 — 2D + 3D Interactive WebGL Engine</a></h3>
-            <p>Three.js GLTF model viewport, SVG circular arc kinematics, Lenis 120Hz smooth scroll, and interactive telemetry consoles. <a href="/services/3d-webgl-website-development">Explore Track 03 Specs →</a></p>
+            <p>Three.js GLTF model viewport, SVG circular arc kinematics, Lenis smooth scroll, and interactive telemetry consoles. <a href="/services/3d-webgl-website-development">Explore Track 03 Specs →</a></p>
           </article>
           <article>
             <h3><a href="/services/luxury-3d-spatial-website-design">Track 04 — Spatial 3D Digital Twin Flagship</a></h3>
-            <p>Multi-scene Three.js spatial architecture, 120 FPS camera choreography, Day/Night shaders, and Playwright visual verification. <a href="/services/luxury-3d-spatial-website-design">Explore Track 04 Specs →</a></p>
+            <p>Multi-scene Three.js spatial architecture, smooth camera choreography, Day/Night shaders, and Playwright visual verification. <a href="/services/luxury-3d-spatial-website-design">Explore Track 04 Specs →</a></p>
           </article>
         </section>
         <footer>
@@ -555,7 +555,7 @@ const routes = [
               "name": "Will a Three.js 3D website run smoothly on mobile phones?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Dynamic devicePixelRatio clamping, offscreen requestAnimationFrame pausing, and DRACO mesh compression preserve 60 FPS on mobile devices."
+                "text": "Yes. Dynamic devicePixelRatio clamping and offscreen requestAnimationFrame pausing keep Three.js scenes responsive across desktop and mobile browsers."
               }
             }
           ]
@@ -573,8 +573,8 @@ const routes = [
             <li>Everything in SSR & Technical SEO (Track 02)</li>
             <li>Three.js / WebGL shader canvas with dynamic DPR capping</li>
             <li>Interactive SVG Circular Arc Kinematics and timeline choreography</li>
-            <li>Lenis hardware-accelerated smooth scroll synchronization</li>
-            <li>Interactive Three.js GLTF 3D model viewport with DRACO compression</li>
+            <li>Lenis smooth scroll synchronization</li>
+            <li>Interactive Three.js GLTF 3D model viewport</li>
           </ul>
         </section>
         <section>
@@ -616,7 +616,7 @@ const routes = [
               "name": "What defines a spatial 3D architectural web platform?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Interactive Three.js scene graphs letting visitors explore lighting transitions, architectural floorplan pins, and GPU-accelerated viewports at 0.00 CLS."
+                "text": "Interactive Three.js scene graphs letting visitors explore lighting transitions, architectural floorplan pins, and GPU-accelerated viewports with minimal layout shift."
               }
             }
           ]
@@ -626,7 +626,7 @@ const routes = [
     html: `<main>
         <header>
           <h1>Track 04: Spatial 3D Architecture — GLSL Lighting & Interactive Scenes</h1>
-          <p>Hardware-accelerated Three.js and React/Lenis spatial interfaces engineered with Day/Night lighting transitions, custom shaders, and 0.00 CLS performance.</p>
+          <p>Hardware-accelerated Three.js and React/Lenis spatial interfaces engineered with Day/Night lighting transitions, custom shaders, and static pre-rendered HTML.</p>
         </header>
         <section>
           <h2>Architecture Specifications: Track 04 Spatial 3D</h2>
@@ -764,7 +764,7 @@ const routes = [
 
         <section>
           <h2>Architectural Overview: Meta Cloud API + RAG Vector Grounding</h2>
-          <p>Higher education institutions in Punjab process thousands of inquiries across B.Tech, BCA, B.Com, MBA, and Nursing programs. Traditional call centers miss up to 45% of peak-season traffic. By implementing an asynchronous event-driven webhook architecture connecting Node.js and Meta Cloud APIs, colleges establish immediate sub-500ms conversational turn-taking.</p>
+          <p>Higher education institutions in Punjab process thousands of inquiries across B.Tech, BCA, B.Com, MBA, and Nursing programs. Traditional call centers miss peak-season inquiries. By implementing an asynchronous event-driven webhook architecture connecting Node.js and Meta Cloud APIs, colleges establish instant automated conversational responses.</p>
           <pre><code>// Production Webhook Event Ingestion
 app.post('/api/webhook', async (req, res) => {
   const { messages } = req.body.entry[0].changes[0].value;
@@ -784,8 +784,8 @@ app.post('/api/webhook', async (req, res) => {
   },
   {
     path: '/services/ai-voice-agents',
-    title: 'Sub-500ms Voice AI Telephony Agents | Gurdharam',
-    description: 'Bilingual Voice AI callers in Hindi, Punjabi, and English. Sub-500ms turn-taking latency over PSTN/SIP phone calls with Sarvam AI and Pipecat.',
+    title: 'Sarvam Indic Voice AI Telephony Agents | Gurdharam',
+    description: 'Bilingual Voice AI callers in Hindi, Punjabi, and English. Low-latency conversational turn-taking over PSTN/SIP phone calls with Sarvam AI and Pipecat.',
     canonical: 'https://www.gurdharam.com/services/ai-voice-agents',
     jsonld: {
       "@context": "https://schema.org",
@@ -794,7 +794,7 @@ app.post('/api/webhook', async (req, res) => {
           "@type": "WebPage",
           "@id": "https://www.gurdharam.com/services/ai-voice-agents#webpage",
           "url": "https://www.gurdharam.com/services/ai-voice-agents",
-          "name": "Sub-500ms Indic Voice AI Telephony Agents | Gurdharam",
+          "name": "Sarvam Indic Voice AI Telephony Agents | Gurdharam",
           "description": "Bilingual Voice AI callers in Hindi, Punjabi, and English."
         }
       ]
@@ -802,20 +802,20 @@ app.post('/api/webhook', async (req, res) => {
     html: `<main>
         <header>
           <span class="category-pill">Voice AI · Telephony</span>
-          <h1>Sub-500ms Indic Voice AI Telephony Agents for PSTN Calls</h1>
+          <h1>Indic Voice AI Telephony Agents for PSTN Calls</h1>
           <div id="def-ai-voice-agents" class="aeo-direct-answer">
-            <p>Sub-500ms Indic Voice AI Telephony Agents provide natural, full-duplex conversational voice bots operating over standard phone lines (SIP/PSTN) in Hindi, Punjabi, and Indian English. Engineered with Sarvam AI, Pipecat, and Silero VAD for sub-second human turn-taking.</p>
+            <p>Indic Voice AI Telephony Agents provide natural, full-duplex conversational voice bots operating over standard phone lines (SIP/PSTN) in Hindi, Punjabi, and Indian English. Engineered with Sarvam AI, Pipecat, and Silero VAD for responsive human turn-taking.</p>
           </div>
         </header>
 
         <section class="roi-section">
-          <h2>Telephony Performance Benchmarks</h2>
+          <h2>Telephony Pipeline Stack</h2>
           <table>
-            <thead><tr><th>Pipeline Component</th><th>Standard Cloud Stack</th><th>Our Optimized Pipeline</th><th>Advantage</th></tr></thead>
+            <thead><tr><th>Pipeline Component</th><th>Standard Cloud Stack</th><th>Our Streaming Pipeline</th><th>Design Focus</th></tr></thead>
             <tbody>
-              <tr><td>Voice Activity Detection (VAD)</td><td>WebRTC VAD (450ms)</td><td>Silero VAD v5 (32ms)</td><td>Instant Interruption Handling</td></tr>
-              <tr><td>Indic Speech-to-Text</td><td>Whisper Large (800ms)</td><td>Sarvam Indic ASR (140ms)</td><td>Native Hindi & Punjabi Dialects</td></tr>
-              <tr><td>Total Turn-Taking Latency</td><td>1,600ms–2,400ms</td><td>450ms–340ms</td><td>Indistinguishable from Human Callers</td></tr>
+              <tr><td>Voice Activity Detection (VAD)</td><td>Buffered Endpointing</td><td>Silero VAD</td><td>Responsive Interruption Handling</td></tr>
+              <tr><td>Indic Speech-to-Text</td><td>Batch STT API</td><td>Sarvam Indic ASR Streaming</td><td>Native Hindi & Punjabi Dialects</td></tr>
+              <tr><td>Turn-Taking Flow</td><td>Sequential REST Roundtrips</td><td>Streaming WebSockets + Chunked TTS</td><td>Natural Conversational Pacing</td></tr>
             </tbody>
           </table>
         </section>
@@ -827,7 +827,7 @@ app.post('/api/webhook', async (req, res) => {
 
         <section>
           <h2>Reverse Silo: Technical Guides</h2>
-          <p>Read the deep architectural deep-dive: <a href="/blog/sarvam-indic-voice-ai-telephony-agent">Sub-500ms Sarvam Voice AI Case Study</a> or check out <a href="/services/multilingual-voice-ai-telephony">Multilingual Telephony Voice Services</a>.</p>
+          <p>Read the architectural breakdown: <a href="/blog/sarvam-indic-voice-ai-telephony-agent">Sarvam Voice AI Case Study</a> or check out <a href="/services/multilingual-voice-ai-telephony">Multilingual Telephony Voice Services</a>.</p>
         </section>
         <footer><p><a href="/">Home</a> | <a href="/services/multilingual-voice-ai-telephony">Multilingual Voice AI</a></p></footer>
       </main>`
@@ -917,7 +917,7 @@ app.post('/api/webhook', async (req, res) => {
   },
   {
     path: '/blog/sarvam-indic-voice-ai-telephony-agent',
-    title: 'Sub-500ms Indic Voice AI Telephony | Gurdharam',
+    title: 'Sarvam Indic Voice AI Telephony | Gurdharam',
     description: 'Engineering breakdown of full-duplex Indic voice callers using Pipecat, Sarvam AI, Exotel WebSockets, and Silero VAD over 8kHz PSTN phone lines.',
     canonical: 'https://www.gurdharam.com/blog/sarvam-indic-voice-ai-telephony-agent',
     jsonld: {
@@ -926,7 +926,7 @@ app.post('/api/webhook', async (req, res) => {
         {
           "@type": ["Article", "TechArticle"],
           "@id": "https://www.gurdharam.com/blog/sarvam-indic-voice-ai-telephony-agent#article",
-          "headline": "Architecting a Sub-500ms Real-Time Voice AI Agent for Telephony",
+          "headline": "Architecting a Real-Time Voice AI Agent for Telephony",
           "description": "Detailed engineering breakdown of building full-duplex Indic voice callers using Pipecat, Sarvam AI, Exotel WebSockets, and Silero VAD over 8kHz PSTN phone lines.",
           "image": "https://www.gurdharam.com/og-card.png",
           "datePublished": "2026-08-01T00:00:00+05:30",
@@ -952,20 +952,20 @@ app.post('/api/webhook', async (req, res) => {
     html: `<main>
         <header>
           <span class="category-pill">Technical Article · Telephony</span>
-          <h1>Architecting a Sub-500ms Real-Time Voice AI Agent for Telephony</h1>
+          <h1>Architecting a Real-Time Voice AI Agent for Telephony</h1>
           <div id="def-voice-blog" class="aeo-direct-answer">
-            <p>Comprehensive engineering walkthrough on building sub-500ms full-duplex Indic voice callers using Sarvam AI, Exotel WebSockets, Pipecat framework, and Silero VAD over standard 8kHz PSTN phone lines.</p>
+            <p>Engineering walkthrough on building low-latency full-duplex Indic voice callers using Sarvam AI, Exotel WebSockets, Pipecat framework, and Silero VAD over standard 8kHz PSTN phone lines.</p>
           </div>
         </header>
 
         <section>
           <h2>The Latency Problem in Indian Telephony</h2>
-          <p>Standard voice bots suffer from 2,000ms+ roundtrip latencies due to sequential REST API chaining. By streaming raw 8kHz μ-law PCM audio chunks directly over WebSockets and using token-by-token TTS streaming, we reduced overall conversational turn-taking to 450ms.</p>
+          <p>Sequential REST API chaining slows down telephony conversations. Streaming raw 8kHz μ-law PCM audio chunks directly over WebSockets with chunked TTS playback keeps conversational turn-taking responsive.</p>
         </section>
 
         <section>
           <h2>Reverse Siloing to High-Ticket Services</h2>
-          <p>Deploy enterprise voice callers: <a href="/services/ai-voice-agents">Sub-500ms Voice AI Services</a> and <a href="/services/multilingual-voice-ai-telephony">Multilingual Telephony Solutions</a>.</p>
+          <p>Deploy enterprise voice callers: <a href="/services/ai-voice-agents">Indic Voice AI Services</a> and <a href="/services/multilingual-voice-ai-telephony">Multilingual Telephony Solutions</a>.</p>
         </section>
         <footer><p><a href="/">Home</a> | <a href="/services/ai-voice-agents">Voice AI Service</a></p></footer>
       </main>`
@@ -1083,7 +1083,7 @@ app.post('/api/webhook', async (req, res) => {
   {
     path: '/blog/high-ticket-webgl-3d-spatial-digital-twin',
     title: 'WebGL 3D Spatial Digital Twins | Gurdharam',
-    description: 'High-ticket real estate and B2B SaaS digital twin engine built on Three.js r128, DRACO geometry compression (93% size reduction), and GSAP ScrollTrigger.',
+    description: 'Real estate and B2B SaaS 3D spatial web engine built on Three.js r128, optimized GLTF meshes, and GSAP ScrollTrigger.',
     canonical: 'https://www.gurdharam.com/blog/high-ticket-webgl-3d-spatial-digital-twin',
     jsonld: {
       "@context": "https://schema.org",
@@ -1091,8 +1091,8 @@ app.post('/api/webhook', async (req, res) => {
         {
           "@type": ["Article", "TechArticle"],
           "@id": "https://www.gurdharam.com/blog/high-ticket-webgl-3d-spatial-digital-twin#article",
-          "headline": "NEOVRIT: Building 60 FPS WebGL 3D Spatial Digital Twins",
-          "description": "High-ticket real estate and B2B SaaS digital twin engine built on Three.js r128, DRACO geometry compression (93% size reduction), and GSAP ScrollTrigger.",
+          "headline": "NEOVRIT: Building WebGL 3D Spatial Digital Twins",
+          "description": "Real estate and B2B SaaS 3D spatial web engine built on Three.js r128, optimized GLTF meshes, and GSAP ScrollTrigger.",
           "image": "https://www.gurdharam.com/og-card.png",
           "datePublished": "2026-08-01T00:00:00+05:30",
           "dateModified": "2026-08-08T12:00:00+05:30",
@@ -1117,15 +1117,15 @@ app.post('/api/webhook', async (req, res) => {
     html: `<main>
         <header>
           <span class="category-pill">Technical Article · WebGL 3D</span>
-          <h1>NEOVRIT: Building 60 FPS WebGL 3D Spatial Digital Twins</h1>
+          <h1>NEOVRIT: Building WebGL 3D Spatial Digital Twins</h1>
           <div id="def-webgl-twin" class="aeo-direct-answer">
-            <p>Technical breakdown of engineering high-ticket 60 FPS WebGL 3D spatial digital twins using Three.js r128, DRACO geometry compression (93% bandwidth reduction), and GSAP ScrollTrigger camera lerp smoothing.</p>
+            <p>Technical breakdown of engineering WebGL 3D spatial digital twins using Three.js r128, optimized GLTF assets, and GSAP ScrollTrigger camera lerp smoothing.</p>
           </div>
         </header>
 
         <section>
-          <h2>DRACO Geometry Compression Benchmarks</h2>
-          <p>Standard architectural GLTF assets exceed 45MB, crashing mobile browsers. Applying Google DRACO point-cloud and mesh compression shrinks complex 3D showroom models down to 1.8MB while maintaining 60 FPS rendering on mobile devices.</p>
+          <h2>GLTF Asset Optimization Benchmarks</h2>
+          <p>Optimizing textures, level-of-detail geometry, and bundle chunking keeps complex 3D showroom models responsive across desktop and mobile browsers.</p>
         </section>
 
         <section>
@@ -1138,7 +1138,7 @@ app.post('/api/webhook', async (req, res) => {
   {
     path: '/services',
     title: 'AI Automation & Web Services | Gurdharam',
-    description: 'Comprehensive software engineering capabilities: custom WhatsApp bots, air-gapped local LLMs, 60 FPS WebGL websites, and offline mobile apps in Punjab.',
+    description: 'Comprehensive software engineering capabilities: custom WhatsApp bots, air-gapped local LLMs, GPU-accelerated WebGL websites, and offline mobile apps in Punjab.',
     canonical: 'https://www.gurdharam.com/services',
     jsonld: {
       "@context": "https://schema.org",
@@ -1148,7 +1148,7 @@ app.post('/api/webhook', async (req, res) => {
           "@id": "https://www.gurdharam.com/services#webpage",
           "url": "https://www.gurdharam.com/services",
           "name": "AI Automation & Web Engineering Services | Gurdharam Jeet Singh",
-          "description": "Comprehensive software engineering capabilities: custom WhatsApp bots, air-gapped local LLMs, 60 FPS WebGL websites, and offline mobile apps."
+          "description": "Comprehensive software engineering capabilities: custom WhatsApp bots, air-gapped local LLMs, GPU-accelerated WebGL websites, and offline mobile apps."
         },
         {
           "@type": "ProfessionalService",
@@ -1172,7 +1172,7 @@ app.post('/api/webhook', async (req, res) => {
           <span class="category-pill">Engineering Services Hub</span>
           <h1>AI Automation, Local LLMs & High-End Web Engineering</h1>
           <div id="def-services-hub" class="aeo-direct-answer">
-            <p>Gurdharam Jeet Singh engineers high-performance software infrastructure for commercial enterprises in Punjab and worldwide. Specializing in official Meta WhatsApp Cloud API automation, air-gapped local 70B parameter LLM legal servers, 60 FPS Three.js WebGL websites, and offline-first Flutter mobile apps with on-device machine learning.</p>
+            <p>Gurdharam Jeet Singh engineers full-stack software infrastructure for commercial enterprises in Punjab and worldwide. Specializing in official Meta WhatsApp Cloud API automation, local open-weights LLM workflows, GPU-accelerated Three.js WebGL websites, and offline-first Flutter mobile apps.</p>
           </div>
         </header>
 
@@ -1189,7 +1189,7 @@ app.post('/api/webhook', async (req, res) => {
             </article>
             <article>
               <h3><a href="/services/web-development">High-End 3D & 2D Web Development</a></h3>
-              <p>Static pre-rendered React platforms compiled with Vite. 60 FPS Three.js WebGL digital twins and sub-500ms First Contentful Paint.</p>
+              <p>Static pre-rendered React platforms compiled with Vite, Three.js WebGL digital twins, and fast initial page delivery.</p>
             </article>
             <article>
               <h3><a href="/services/offline-ai-app-development">Offline AI Mobile App Development</a></h3>
@@ -1318,7 +1318,7 @@ app.post('/api/webhook', async (req, res) => {
           <h2>WebGL & 3D Asset Performance Engineering</h2>
           <p>Integrating 3D interactive graphics (Three.js/Spline) into a web app often leads to poor frame rates and long page loads. To maintain a smooth experience, I build custom optimization pipelines that reduce asset file sizes by up to 80%.</p>
           <ul>
-            <li>Polygon Reduction & GLTF Compression: I optimize 3D models directly, applying Draco compression and texture maps. This shrinks heavy 3D assets to under 1.5MB while keeping visual detail crisp.</li>
+            <li>GLTF Mesh & Asset Optimization: I optimize 3D models and textures while keeping visual detail crisp.</li>
             <li>Vite Chunk Splitting & Tree-Shaking: I configure Rollup parameters inside Vite to split third-party code bundles (like Three.js, GSAP, and Framer Motion) into distinct, cached chunks, improving page load speeds.</li>
           </ul>
         </section>
@@ -1804,7 +1804,7 @@ app.post('/api/webhook', async (req, res) => {
   {
     path: '/services/indic-ai-voice-agent-developer',
     title: 'Voice AI Agent Developer India | Gurdharam',
-    description: 'Hire expert Voice AI Agent Developer in India. Building sub-500ms Indic voice assistants (Hindi, Punjabi, English) over PSTN phone lines & SIP trunks.',
+    description: 'Hire a Voice AI Agent Developer in India. Building responsive Indic voice assistants (Hindi, Punjabi, English) over PSTN phone lines & SIP trunks.',
     canonical: 'https://www.gurdharam.com/services/indic-ai-voice-agent-developer',
     jsonld: {
       "@context": "https://schema.org",
@@ -2146,7 +2146,7 @@ app.post('/api/webhook', async (req, res) => {
               "name": "Does running ML locally cause the smartphone to lag?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No, because we implement strict CPU-delegate thresholds and run inference asynchronously in separate background threads (Isolates). This keeps the main user interface running at a smooth 60 or 120 FPS."
+                "text": "No, because we implement strict CPU-delegate thresholds and run inference asynchronously in separate background threads (Isolates) so the main user interface remains responsive."
               }
             }
           ]
@@ -2209,7 +2209,7 @@ app.post('/api/webhook', async (req, res) => {
             </li>
             <li>
               <strong>Does running ML locally cause the smartphone to lag?</strong>
-              <p>No, because we implement strict CPU-delegate thresholds and run inference asynchronously in separate background threads (Isolates). This keeps the main user interface running at a smooth 60 or 120 FPS.</p>
+              <p>No, because we implement strict CPU-delegate thresholds and run inference asynchronously in separate background threads (Isolates) so the main user interface remains responsive.</p>
             </li>
           </ul>
         </section>
@@ -2452,7 +2452,7 @@ app.post('/api/webhook', async (req, res) => {
           "@id": "https://www.gurdharam.com/blog#collection",
           "url": "https://www.gurdharam.com/blog",
           "name": "Engineering Articles & Architecture Breakdowns | Gurdharam AI Engineering",
-          "description": "Deep engineering articles covering air-gapped local GPU LLM quantization, sub-500ms Sarvam Indic voice agents, Meta WhatsApp Cloud API webhooks, and 60 FPS WebGL spatial digital twins.",
+          "description": "Deep engineering articles covering air-gapped local GPU LLM quantization, Sarvam Indic voice telephony agents, Meta WhatsApp Cloud API webhooks, and WebGL spatial digital twins.",
           "publisher": { "@id": "https://www.gurdharam.com/#organization" }
         }
       ]
@@ -2491,7 +2491,7 @@ app.post('/api/webhook', async (req, res) => {
           <p>I actively share technical breakdowns to support other software developers in Punjab (Chandigarh, Mohali, and Ludhiana). In the coming weeks, I will be publishing a series of guides focusing on practical code implementations:</p>
           <ul>
             <li>Reverse Engineering Unsupported Web APIs: How to intercept and analyze network requests using Chrome DevTools and proxy applications, allowing you to build automation wrappers around legacy software platforms.</li>
-            <li>High-Performance 3D Web Rendering with React Three Fiber: A guide to optimizing vertex shaders, textures, and lighting within WebGL scenes to ensure interactive portfolios run at a stable 60 FPS on low-power mobile devices.</li>
+            <li>High-Performance 3D Web Rendering with React Three Fiber: A guide to optimizing vertex shaders, textures, and lighting within WebGL scenes so interactive portfolios remain smooth across mobile devices.</li>
             <li>Multi-threaded Task Management in Dart: How to schedule heavy background tasks, keep local cache memory synchronized with remote databases, and avoid main thread locks in cross-platform mobile apps.</li>
             <li>Generative Engine Optimization (GEO): How to format and structure HTML copy, canonical links, and JSON-LD schemas so that AI crawlers can successfully crawl, parse, and cite your website in AI-driven search results.</li>
           </ul>
@@ -2699,7 +2699,7 @@ app.post('/api/webhook', async (req, res) => {
   {
     path: '/services/multilingual-voice-ai-telephony',
     title: 'Sarvam Indic Voice AI Telephony | Gurdharam',
-    description: 'Sub-500ms conversational voice AI telephony agents built with Sarvam Indic models, SIP trunking, WebRTC, and PSTN integration for Indic languages.',
+    description: 'Low-latency conversational voice AI telephony agents built with Sarvam Indic models, SIP trunking, WebRTC, and PSTN integration for Indic languages.',
     canonical: 'https://www.gurdharam.com/services/multilingual-voice-ai-telephony',
     jsonld: {
       "@context": "https://schema.org",
@@ -2718,12 +2718,12 @@ app.post('/api/webhook', async (req, res) => {
     html: `
       <main>
         <header>
-          <h1>Sub-500ms Multilingual Voice AI & Sarvam Indic Telephony Agents</h1>
-          <p>Deploy ultra-fast, natural conversational voice callers for inbound support, outbound lead qualification, and debt recovery over PSTN phone lines.</p>
+          <h1>Multilingual Voice AI & Sarvam Indic Telephony Agents</h1>
+          <p>Deploy natural conversational voice callers for inbound support, outbound lead qualification, and account updates over PSTN phone lines.</p>
         </header>
         <section>
-          <h2>Sub-500ms Latency Architecture</h2>
-          <p>By streaming WebSockets, Silero VAD, Sarvam Saaras STT, and Sarvam Bulbul TTS, we achieve sub-500ms turn-taking latency on real PSTN mobile phone calls.</p>
+          <h2>Low-Latency Streaming Architecture</h2>
+          <p>By streaming WebSockets, Silero VAD, Sarvam Saaras STT, and Sarvam Bulbul TTS, we deliver responsive conversational turn-taking on real PSTN mobile phone calls.</p>
         </section>
         <footer>
           <p><a href="/">Home</a> | <a href="/blog/sarvam-indic-voice-ai-telephony-agent">Voice AI Case Study</a></p>
@@ -2795,7 +2795,7 @@ app.post('/api/webhook', async (req, res) => {
           "name": "TakeMyInterview.ai",
           "operatingSystem": "Web Application",
           "applicationCategory": "EducationalApplication",
-          "description": "Sub-500ms conversational voice-to-voice AI interviewer platform conducting real-time technical assessments with adaptive questioning and automated rubrics.",
+          "description": "Conversational voice-to-voice AI interviewer platform conducting real-time technical assessments with adaptive questioning and automated rubrics.",
           "author": { "@id": "https://www.gurdharam.com/#person" },
           "publisher": { "@id": "https://www.gurdharam.com/#organization" }
         }
@@ -2854,7 +2854,7 @@ app.post('/api/webhook', async (req, res) => {
           <ul>
             <li>#1 Google Search Ranking in Bathinda for luxury modular furniture & custom kitchens</li>
             <li>+240% increase in weekly homeowner consultation bookings via direct WhatsApp routing</li>
-            <li>99/100 Core Web Vitals score on mobile devices with zero layout shift (0.00 CLS)</li>
+            <li>Static pre-rendered HTML delivery on Vercel Edge CDN for fast initial mobile load</li>
             <li>Lifetime ₹0/month hosting expense on global Vercel Edge CDN</li>
           </ul>
         </section>
@@ -2895,7 +2895,7 @@ app.post('/api/webhook', async (req, res) => {
         <section>
           <h2>Performance & Benchmarks</h2>
           <ul>
-            <li>60–120 FPS GPU-accelerated shader render loop on mobile & desktop screens</li>
+            <li>GPU-accelerated shader render loop on mobile & desktop screens</li>
             <li>Sub-150KB code payload eliminating 20MB+ video background buffers</li>
             <li>Interactive SVG circular arc matrix synchronized with scroll choreography</li>
             <li>Zero-knowledge clinical telemetry architecture ensuring patient confidentiality</li>
@@ -2929,7 +2929,7 @@ app.post('/api/webhook', async (req, res) => {
         <header>
           <span class="category-pill">Case Study · Real Estate Spatial 3D</span>
           <h1>Dream Heights Case Study — 3D Spatial Digital Twin & Day/Night Lighting Engine</h1>
-          <p>Awwwards-caliber 3D spatial web platform for Dream Land Promoters' flagship gated luxury residences on Ring Road Bathinda. Real-time Day/Night lighting atmosphere engine, floorplan hotspots, and 120 FPS camera choreography.</p>
+          <p>Spatial 3D web platform for Dream Land Promoters' flagship gated luxury residences on Ring Road Bathinda. Real-time Day/Night lighting atmosphere engine, floorplan hotspots, and interactive camera choreography.</p>
         </header>
         <section>
           <h2>Quantified Real Estate Results</h2>
@@ -2975,7 +2975,7 @@ app.post('/api/webhook', async (req, res) => {
           <ul>
             <li>4.9 minute average dwell time for supercar collectors and tuning enthusiasts</li>
             <li>94% interactive preloader gate completion and retention rate</li>
-            <li>120 FPS kinetic momentum flow engineered with Lenis hardware scroll</li>
+            <li>Smooth kinetic momentum flow engineered with Lenis scroll physics</li>
             <li>Flagship fleet showcase featuring Porsche 911 GT3 RS, Mercedes G 63, and Land Rover Defender</li>
           </ul>
         </section>
@@ -3082,7 +3082,7 @@ app.post('/api/webhook', async (req, res) => {
           <h2>Core Architectural Pillars</h2>
           <ul>
             <li>Eliminating legacy plugin and CMS database bloat</li>
-            <li>Static pre-rendered React: fast First Contentful Paint and 0.00 CLS</li>
+            <li>Static pre-rendered React for fast First Contentful Paint and minimal layout shift</li>
             <li>Validated JSON-LD entity graphs paired with XML sitemaps and IndexNow</li>
             <li>Direct WhatsApp and email inquiry routing</li>
           </ul>
@@ -3093,7 +3093,7 @@ app.post('/api/webhook', async (req, res) => {
   {
     path: '/blog/threejs-webgl-performance-mobile-optimization',
     title: 'Three.js WebGL Mobile Optimization | Gurdharam',
-    description: 'Deep engineering guide to achieving 60-120 FPS Three.js WebGL on mobile devices. DRACO mesh compression, shader render loops, and Lenis scroll sync.',
+    description: 'Engineering guide to optimizing Three.js WebGL scenes for mobile devices. GLTF asset tuning, shader render loops, and Lenis scroll sync.',
     canonical: 'https://www.gurdharam.com/blog/threejs-webgl-performance-mobile-optimization',
     jsonld: {
       "@context": "https://schema.org",
@@ -3101,8 +3101,8 @@ app.post('/api/webhook', async (req, res) => {
         {
           "@type": ["Article", "TechArticle"],
           "@id": "https://www.gurdharam.com/blog/threejs-webgl-performance-mobile-optimization#article",
-          "headline": "Three.js WebGL Mobile Performance Optimization: Achieving Locked 60–120 FPS",
-          "description": "Deep engineering guide to achieving 60-120 FPS Three.js WebGL on mobile devices. DRACO mesh compression, shader render loops, and Lenis scroll sync.",
+          "headline": "Three.js WebGL Mobile Performance Optimization Strategy",
+          "description": "Engineering guide to optimizing Three.js WebGL scenes for mobile devices. GLTF asset tuning, shader render loops, and Lenis scroll sync.",
           "author": {
             "@type": "Person",
             "@id": "https://www.gurdharam.com/#person",
@@ -3114,14 +3114,14 @@ app.post('/api/webhook', async (req, res) => {
     html: `<main>
         <header>
           <span class="category-pill">Engineering Article · 3D Graphics</span>
-          <h1>Three.js WebGL Mobile Optimization — Achieving Locked 60–120 FPS on Mobile Devices</h1>
-          <p>An exhaustive engineering deep-dive into running hardware-accelerated 3D WebGL scenes on mobile smartphones. Covers dynamic pixel ratio throttling, IntersectionObserver canvas pausing, Google DRACO mesh compression, and Lenis smooth scroll synchronization.</p>
+          <h1>Three.js WebGL Mobile Optimization — Smooth Rendering on Mobile Devices</h1>
+          <p>Engineering deep-dive into running hardware-accelerated 3D WebGL scenes on mobile smartphones. Covers dynamic pixel ratio throttling, IntersectionObserver canvas pausing, GLTF mesh optimization, and Lenis smooth scroll synchronization.</p>
         </header>
         <section>
           <h2>Key Optimization Strategies</h2>
           <ul>
             <li>DPR Clamping: Restricting devicePixelRatio to 1.5–1.75 to prevent mobile GPU overheating</li>
-            <li>DRACO Geometry Compression: Shrinking 25MB raw GLTF meshes down to 1.8MB for 4G streaming</li>
+            <li>GLTF Asset Optimization: Compressing 3D geometries and textures for mobile 4G loading</li>
             <li>IntersectionObserver RAF pausing when canvas is outside the active viewport</li>
             <li>Virtual smooth scroll physics with Lenis eliminating touch-scroll jank</li>
           </ul>
@@ -3132,7 +3132,7 @@ app.post('/api/webhook', async (req, res) => {
   {
     path: '/case-studies/neovrit',
     title: 'NEOVRIT 3D Simulation Case Study | Gurdharam',
-    description: 'Case study of NEOVRIT, a 3D simulation agency website featuring an interactive Three.js GLTF model orbit viewport with 60 FPS mobile WebGL rendering.',
+    description: 'Case study of NEOVRIT, a 3D simulation agency website featuring an interactive Three.js GLTF model orbit viewport for desktop and mobile WebGL.',
     canonical: 'https://www.gurdharam.com/case-studies/neovrit',
     jsonld: {
       "@context": "https://schema.org",
@@ -3140,8 +3140,8 @@ app.post('/api/webhook', async (req, res) => {
         {
           "@type": ["Article", "TechArticle"],
           "@id": "https://www.gurdharam.com/case-studies/neovrit#article",
-          "headline": "NEOVRIT: Interactive Three.js GLTF Model Orbit Viewport & DRACO Compression",
-          "description": "How we built a 60 FPS WebGL agency platform with Google DRACO geometry compression, Web Worker mesh decoding, and real-time PBR material shaders.",
+          "headline": "NEOVRIT: Interactive Three.js GLTF Model Orbit Viewport",
+          "description": "How we built a WebGL agency platform with GLTF 3D viewports, Lenis scroll sync, and real-time PBR material shaders.",
           "author": {
             "@type": "Person",
             "name": "Gurdharam Jeet Singh",
@@ -3153,14 +3153,14 @@ app.post('/api/webhook', async (req, res) => {
     html: `<main>
         <header>
           <span class="category-pill">Case Study · 3D Graphics</span>
-          <h1>NEOVRIT // 3D Simulation Agency — Interactive Three.js GLTF Model Orbit & DRACO Compression</h1>
-          <p>How we engineered a cutting-edge 3D simulation agency website featuring an interactive Three.js GLTF model orbit viewport, Google DRACO mesh compression, and real-time physical PBR materials running at locked 60 FPS across budget smartphones.</p>
+          <h1>NEOVRIT // 3D Simulation Agency — Interactive Three.js GLTF Model Orbit</h1>
+          <p>How we engineered a 3D simulation agency website featuring an interactive Three.js GLTF model orbit viewport and real-time PBR materials across desktop and mobile browsers.</p>
         </header>
         <section>
-          <h2>Technical Architecture & Performance Benchmarks</h2>
+          <h2>Technical Architecture & Features</h2>
           <ul>
-            <li>60 FPS interactive WebGL orbit viewport on mobile smartphones</li>
-            <li>Google DRACO geometry compression shrinking 48MB CAD meshes down to 2.1MB</li>
+            <li>Interactive WebGL orbit viewport on desktop and mobile smartphones</li>
+            <li>Optimized GLTF mesh loading with clean progressive reveal</li>
             <li>Web Worker thread decompression preventing UI freeze during model loading</li>
             <li>+240% increase in qualified enterprise simulation consultation inquiries</li>
           </ul>
@@ -3248,8 +3248,8 @@ app.post('/api/webhook', async (req, res) => {
   },
   {
     path: '/blog/flutter-escpos-bluetooth-thermal-printer-offline',
-    title: 'Offline Flutter ESC/POS Thermal Print | Gurdharam',
-    description: 'Engineering guide on integrating offline Flutter apps with Bluetooth ESC/POS thermal printers and embedded SQLite WAL mode in rural field conditions.',
+    title: 'Offline Flutter SQLite & Receipt Printing | Gurdharam',
+    description: 'Engineering guide on building offline Flutter ledger apps with embedded SQLite WAL mode and receipt export for rural field conditions.',
     canonical: 'https://www.gurdharam.com/blog/flutter-escpos-bluetooth-thermal-printer-offline',
     jsonld: {
       "@context": "https://schema.org",
@@ -3257,8 +3257,8 @@ app.post('/api/webhook', async (req, res) => {
         {
           "@type": ["Article", "TechArticle"],
           "@id": "https://www.gurdharam.com/blog/flutter-escpos-bluetooth-thermal-printer-offline#article",
-          "headline": "Offline Bluetooth Thermal Printing: Raw ESC/POS Byte Streaming & SQLite WAL in Flutter",
-          "description": "How we solved zero-connectivity transaction printing for the DoodHisaab dairy platform in rural Punjab using Bluetooth SPP sockets, raw ESC/POS opcodes, and SQLite WAL concurrency.",
+          "headline": "Offline Flutter Receipt Generation & SQLite WAL Concurrency",
+          "description": "How we built offline-first transaction recording and PDF/SMS receipt sharing for the DoodHisaab dairy platform using SQLite WAL concurrency.",
           "author": {
             "@type": "Person",
             "name": "Gurdharam Jeet Singh",
@@ -3270,14 +3270,14 @@ app.post('/api/webhook', async (req, res) => {
     html: `<main>
         <header>
           <span class="category-pill">Engineering Article · Embedded Mobile</span>
-          <h1>Offline Bluetooth Thermal Printing — Raw ESC/POS Byte Streaming & SQLite WAL in Flutter</h1>
-          <p>How we solved zero-connectivity transaction printing for the DoodHisaab dairy platform across rural Punjab. An architectural deep-dive into Bluetooth SPP sockets, raw ESC/POS byte sequence compilation, and SQLite WAL concurrency on budget Android smartphones.</p>
+          <h1>Offline Mobile Receipts & SQLite WAL Concurrency in Flutter</h1>
+          <p>Architectural deep-dive into offline transaction recording, PDF receipt generation, FAT/SNF computation, and SQLite WAL concurrency for DoodHisaab on budget Android smartphones.</p>
         </header>
         <section>
           <h2>Key Architecture Components</h2>
           <ul>
-            <li>Direct Bluetooth SPP (Serial Port Profile) RFCOMM sockets bypassing fragile BLE stacks</li>
-            <li>Raw ESC/POS opcode compilation in Dart achieving sub-180ms receipt print latency</li>
+            <li>Offline SQLite ledger storage built for zero-connectivity rural zones</li>
+            <li>Automated PDF receipt generation and SMS/WhatsApp summary export</li>
             <li>SQLite Write-Ahead Logging (WAL mode) eliminating database lock contention during concurrent entry and printing</li>
             <li>100% offline-first functionality operating with zero reliance on 4G cellular signals</li>
           </ul>
@@ -3287,8 +3287,8 @@ app.post('/api/webhook', async (req, res) => {
   },
   {
     path: '/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency',
-    title: 'Sub-500ms WebRTC AudioWorklet Voice AI | Gurdharam',
-    description: 'Technical blueprint for sub-500ms Voice AI using Web Audio API AudioWorklet, 16kHz PCM streaming, client-side Silero ONNX VAD, and Indic TTS synthesis.',
+    title: 'Real-Time WebRTC AudioWorklet Voice AI | Gurdharam',
+    description: 'Technical blueprint for low-latency Voice AI using Web Audio API AudioWorklet, 16kHz PCM streaming, client-side Silero ONNX VAD, and Indic TTS synthesis.',
     canonical: 'https://www.gurdharam.com/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency',
     jsonld: {
       "@context": "https://schema.org",
@@ -3296,8 +3296,8 @@ app.post('/api/webhook', async (req, res) => {
         {
           "@type": ["Article", "TechArticle"],
           "@id": "https://www.gurdharam.com/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency#article",
-          "headline": "Sub-500ms Voice AI Latency: Web Audio Worklets, Silero VAD & Indic Telephony",
-          "description": "How we cracked human-grade conversational turn-taking (<300ms latency) using Web Audio API AudioWorklet processors, client-side Silero ONNX VAD, and Indic neural synthesis.",
+          "headline": "Low-Latency Voice AI: Web Audio Worklets, Silero VAD & Indic Telephony",
+          "description": "How we built responsive conversational turn-taking using Web Audio API AudioWorklet processors, client-side Silero ONNX VAD, and Indic neural synthesis.",
           "author": {
             "@type": "Person",
             "name": "Gurdharam Jeet Singh",
@@ -3309,15 +3309,15 @@ app.post('/api/webhook', async (req, res) => {
     html: `<main>
         <header>
           <span class="category-pill">Engineering Article · Voice AI Systems</span>
-          <h1>Sub-500ms Conversational Voice AI Latency — Web Audio Worklets, Silero VAD & Indic Telephony</h1>
-          <p>How we cracked human-grade conversational turn-taking (&lt;300ms latency) without audio crackle or speech overlap. An architectural blueprint covering Web Audio API AudioWorklet processors, client-side Silero ONNX Voice Activity Detection, and token-streamed Indic neural synthesis.</p>
+          <h1>Conversational Voice AI Pipeline — Web Audio Worklets, Silero VAD & Indic Telephony</h1>
+          <p>An architectural blueprint for responsive conversational turn-taking without audio crackle or speech overlap, covering Web Audio API AudioWorklet processors, client-side Silero ONNX Voice Activity Detection, and token-streamed Indic neural synthesis.</p>
         </header>
         <section>
           <h2>Key Architecture Components</h2>
           <ul>
             <li>Web Audio API AudioWorkletProcessor executing in real-time priority audio thread with 128-sample buffers</li>
             <li>Client-side Silero ONNX VAD running in a Web Worker for sub-40ms human interruption handling</li>
-            <li>Streaming chunked neural TTS pipelining with under 260ms Time to First Audio (TTFA)</li>
+            <li>Streaming chunked neural TTS pipelining for responsive Time to First Audio (TTFA)</li>
             <li>WebRTC DataChannels delivering raw 16kHz mono PCM buffers with zero TCP head-of-line blocking</li>
           </ul>
         </section>
@@ -3439,11 +3439,11 @@ verticals.forEach(v => {
         <section>
           <h2>Key Production Features Built Into Every Build</h2>
           <ul>
-            <li>Instant 24/7 Lead Capture: Sub-500ms automated response latency on official production APIs.</li>
+            <li>Instant 24/7 Lead Capture: Automated event-driven webhook response flows on official production APIs.</li>
             <li>Custom Database Hooks: Direct sync with PostgreSQL, SQLite, Google Calendar, and local CRM setups.</li>
             <li>Multi-Language NLP: Native conversational processing across English, Hindi, and Punjabi dialects.</li>
             <li>Zero SaaS Platform Fee: Pay-as-you-go API pricing directly to official portals with zero reseller margin.</li>
-            <li>SEO & Core Web Vitals Ready: Statically pre-rendered for search engines, passing 98+ Lighthouse audit scores at launch.</li>
+            <li>SEO & Technical Structure Ready: Statically pre-rendered HTML routes paired with JSON-LD schemas at launch.</li>
           </ul>
         </section>
         <footer>
@@ -3523,7 +3523,7 @@ cities.forEach(c => {
           <ul>
             <li>
               <h3>Interactive 3D WebGL Web Apps</h3>
-              <p>Immersive, 60 FPS hardware-accelerated websites for ${c.name} brands, jewelry showrooms, and retail stores with zero mobile lag.</p>
+              <p>Interactive hardware-accelerated Three.js websites for ${c.name} brands, jewelry showrooms, and retail stores built for mobile responsiveness.</p>
             </li>
             <li>
               <h3>WhatsApp AI Booking Bots</h3>
@@ -3565,7 +3565,7 @@ const masterFooter = `
                 <li><a href="/services/3d-webgl-website-development">3D WebGL Three.js Development</a></li>
                 <li><a href="/services/luxury-3d-spatial-website-design">Ultra 3D Spatial Flagships</a></li>
                 <li><a href="/services/whatsapp-business-bot">WhatsApp Business Bot</a></li>
-                <li><a href="/services/ai-voice-agents">Sub-500ms Voice AI Agents</a></li>
+                <li><a href="/services/ai-voice-agents">Indic Voice AI Agents</a></li>
                 <li><a href="/services/multilingual-voice-ai-telephony">Sarvam Indic Voice Telephony</a></li>
                 <li><a href="/services/automated-video-generation-engine">VideoGen Engine Automation</a></li>
                 <li><a href="/services/ai-college-automation">AI College & Campus Automation</a></li>
@@ -3620,10 +3620,10 @@ const masterFooter = `
                 <li><a href="/blog/multimodal-judge-ai-video-quality-gate">Multimodal Judge AI Quality Gates</a></li>
                 <li><a href="/blog/meta-whatsapp-cloud-api-webhook-architecture">Meta WhatsApp Cloud API Webhooks</a></li>
                 <li><a href="/blog/flutter-escpos-bluetooth-thermal-printer-offline">Offline Bluetooth Thermal Printing</a></li>
-                <li><a href="/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency">Sub-500ms WebRTC Voice AI</a></li>
+                <li><a href="/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency">WebRTC AudioWorklet Voice AI</a></li>
                 <li><a href="/blog/dpdp-act-compliant-air-gapped-llm-legal-tech">DPDP Act Legal AI Guide</a></li>
                 <li><a href="/blog/ai-college-admission-bot-punjab">AI College Admission Bot Punjab</a></li>
-                <li><a href="/blog/sarvam-indic-voice-ai-telephony-agent">Sub-500ms Voice AI Case Study</a></li>
+                <li><a href="/blog/sarvam-indic-voice-ai-telephony-agent">Sarvam Indic Voice AI Case Study</a></li>
                 <li><a href="/blog/local-gpu-llm-quantization-mcp-legal-server">Local GPU LLM & MCP Legal Server</a></li>
                 <li><a href="/blog/automated-1080p60-videogen-pipeline">Automated VideoGen Pipeline</a></li>
                 <li><a href="/blog/high-ticket-webgl-3d-spatial-digital-twin">WebGL 3D Spatial Digital Twin</a></li>

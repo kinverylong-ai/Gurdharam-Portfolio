@@ -67,7 +67,7 @@ export default function CaseStudyBioPrac() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
           <div className="rounded-xl border border-[#38bdf8]/30 bg-[#38bdf8]/5 p-5">
             <span className="font-mono text-[0.68rem] text-[#38bdf8] block mb-1">GPU RENDER LOOP</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">60–120 FPS</div>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">Three.js</div>
             <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">WebGL Fog Atmosphere</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
@@ -99,7 +99,7 @@ export default function CaseStudyBioPrac() {
             Preventative clinical health platforms face a severe user experience bottleneck: explaining intricate biological data (cellular metabolism, lipid subfractions, mitochondrial health) without overwhelming patients with dense medical text or childish cartoon illustrations.
           </p>
           <p className="text-sm md:text-base leading-relaxed text-[#9a958c]">
-            Traditional medical websites either use generic stock photos of stethoscopes or slow, battery-draining MP4 video loops. BioPrac required an authoritative, cybernetic clinical aesthetic that felt like an advanced diagnostic console while maintaining 60 FPS fluidity on mobile and meeting zero-knowledge health data standards.
+            Traditional medical websites often rely on heavy stock photography or video loops. BioPrac pairs a clinical cybernetic visual aesthetic with procedural WebGL fog and lightweight vector geometry that stays responsive across viewports.
           </p>
         </section>
 
@@ -150,7 +150,7 @@ export default function CaseStudyBioPrac() {
           <ul className="space-y-3 font-mono text-xs text-[#f0ede6]">
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="h-4 w-4 text-[#25D366] shrink-0 mt-0.5" />
-              <span><strong>Sub-Second FCP:</strong> Zero video buffers; compiles procedural Three.js fog in &lt;350ms on mobile.</span>
+              <span><strong>Procedural WebGL:</strong> Replaces heavyweight background video loops with lightweight procedural Three.js fog shaders.</span>
             </li>
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="h-4 w-4 text-[#25D366] shrink-0 mt-0.5" />

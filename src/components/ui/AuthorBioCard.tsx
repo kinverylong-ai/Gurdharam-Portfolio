@@ -52,7 +52,7 @@ export default function AuthorBioCard({ variant = 'full', className = '' }: Auth
               <Award size={13} /> Full-Stack &amp; Applied AI Engineer
             </span>
             <span className="px-2.5 py-0.5 bg-white/5 border border-white/10 rounded-full text-slate-400 text-[11px] font-mono">
-              B.Sc. (Hons.) CS (2028) • Punjab, India
+              Self-Taught Dev • B.Sc. Agri (2029) • Punjab, India
             </span>
           </div>
 
@@ -63,7 +63,7 @@ export default function AuthorBioCard({ variant = 'full', className = '' }: Auth
           </div>
 
           <p className="text-slate-300 text-sm md:text-base leading-relaxed font-light max-w-2xl">
-            B.Sc. (Hons.) Computer Science candidate (BFGI Bathinda, Expected May 2028). Engineering production React/Next.js &amp; Three.js web apps, FastAPI/PostgreSQL backends, official Meta Cloud API WhatsApp webhooks, and real-time voice telephony agents (<span className="text-[var(--accent-gold)]">Sarvam AI + Exotel</span>).
+            Self-taught Full-Stack &amp; Applied AI developer alongside B.Sc. (Hons.) Agriculture studies (BFGI Bathinda, 2025–2029). Engineering production React/Next.js &amp; Three.js web apps, FastAPI/PostgreSQL backends, official Meta Cloud API WhatsApp webhooks, and real-time voice telephony agents (<span className="text-[var(--accent-gold)]">Sarvam AI + Exotel</span>).
           </p>
 
           {/* Technical Badges */}

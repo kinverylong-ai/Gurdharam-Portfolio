@@ -27,10 +27,10 @@ export default function CaseStudyNeovrit() {
           </div>
           <h1 className="text-3xl md:text-5xl font-['Syne'] font-extrabold leading-tight text-white mb-6">
             NEOVRIT // 3D Simulation Agency <br />
-            <span className="text-[#38bdf8]">Interactive Three.js GLTF Orbit &amp; DRACO Compression</span>
+            <span className="text-[#38bdf8]">Interactive Three.js GLTF Orbit &amp; Shader Pipeline</span>
           </h1>
           <p className="text-base md:text-lg text-[#9a958c] max-w-[68ch] leading-relaxed">
-            How we engineered a cutting-edge 3D simulation agency website featuring an interactive Three.js GLTF model orbit viewport, Google DRACO mesh compression, and real-time physical PBR materials running at locked 60 FPS across budget smartphones.
+            How we engineered a 3D simulation showcase featuring an interactive Three.js GLTF model orbit viewport, real-time shaders, and physical PBR materials built for modern mobile browsers.
           </p>
         </header>
 
@@ -66,23 +66,23 @@ export default function CaseStudyNeovrit() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
           <div className="rounded-xl border border-[#38bdf8]/30 bg-[#38bdf8]/5 p-5">
             <span className="font-mono text-[0.68rem] text-[#38bdf8] block mb-1">INTERACTIVE ORBIT</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">60 FPS</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Mobile WebGL Loop</p>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">Three.js</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">GLTF WebGL Viewport</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
-            <span className="font-mono text-[0.68rem] text-[#25D366] block mb-1">DRACO COMPRESSION</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">2.1 MB</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Down from 48MB CAD</p>
+            <span className="font-mono text-[0.68rem] text-[#25D366] block mb-1">MODEL PIPELINE</span>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">GLTF 2.0</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">PBR Mesh Streaming</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
-            <span className="font-mono text-[0.68rem] text-[#f0ede6] block mb-1">TIME TO INTERACTIVE</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">&lt; 1.2s</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Worker Mesh Decode</p>
+            <span className="font-mono text-[0.68rem] text-[#f0ede6] block mb-1">RENDER STACK</span>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">Shaders</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">GPU Canvas Controls</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
-            <span className="font-mono text-[0.68rem] text-[#d4a853] block mb-1">LEAD CONVERSION</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">+240%</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Enterprise Inquiries</p>
+            <span className="font-mono text-[0.68rem] text-[#d4a853] block mb-1">HOSTING TIER</span>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">Vercel</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Live Edge Showcase</p>
           </div>
         </div>
 
@@ -108,17 +108,17 @@ export default function CaseStudyNeovrit() {
             // 02. THREE.JS &amp; WEBGL PIPELINE ARCHITECTURE
           </span>
           <h2 className="text-2xl md:text-3xl font-['Syne'] font-bold text-white">
-            Google DRACO Decompression, Web Workers &amp; Bounded Orbit Controls
+            Three.js Orbit Controls, GLTF Loading &amp; Custom Shaders
           </h2>
           <p className="text-sm md:text-base leading-relaxed text-[#9a958c]">
-            We designed a four-stage asset delivery and graphics pipeline to achieve locked 60 FPS performance:
+            We structured an asset loading and shader pipeline to keep 3D inspection responsive:
           </p>
           <div className="grid md:grid-cols-3 gap-4 my-6">
             <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-4">
               <Cpu className="h-5 w-5 text-[#38bdf8] mb-2" />
-              <h3 className="font-bold text-white text-sm mb-1">DRACO Geometry Compression</h3>
+              <h3 className="font-bold text-white text-sm mb-1">GLTF 2.0 Asset Pipeline</h3>
               <p className="text-xs text-[#9a958c] leading-relaxed">
-                Compressed complex industrial geometry down to 2.1MB using Google DRACO algorithms, enabling rapid loading even on 4G cellular networks.
+                Structured Three.js GLTF loading with tuned geometry and PBR materials for mobile browser compatibility.
               </p>
             </div>
             <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-4">

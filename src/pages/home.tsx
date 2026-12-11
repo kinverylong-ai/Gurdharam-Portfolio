@@ -538,7 +538,7 @@ const menuLinks = [
   {
     label: 'About & Engineering Bio',
     href: '/about',
-    tagline: 'Gurdharam Jeet Singh • B.Sc. (Hons.) CS (2028) • BFGI Bathinda',
+    tagline: 'Gurdharam Jeet Singh • Self-Taught Full-Stack Dev • BFGI (2029)',
   },
   {
     label: 'Contact & Resume',
@@ -993,7 +993,7 @@ function PortfolioStory() {
             {[
               ['20+', 'Open-source repositories & deployed full-stack systems.'],
               ['700+', 'Automated API, Playwright E2E & webhook regression checks.'],
-              ['< 500ms', 'Voice telephony turn-taking & pre-rendered edge SSR targets.'],
+              ['Full-Duplex', 'Voice telephony turn-taking & pre-rendered edge SSR architecture.'],
             ].map(([title, body]) => (
               <div className="min-w-[180px] flex-1" key={title}>
                 <p className="mb-2 text-sm font-bold uppercase tracking-wider">{title}</p>

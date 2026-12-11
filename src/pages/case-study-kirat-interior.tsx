@@ -75,9 +75,9 @@ export default function CaseStudyKiratInterior() {
             <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">WhatsApp Bookings</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
-            <span className="font-mono text-[0.68rem] text-[#38bdf8] block mb-1">LIGHTHOUSE SCORE</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">99/100</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">0.00 CLS / Mobile 4G</p>
+            <span className="font-mono text-[0.68rem] text-[#38bdf8] block mb-1">PRE-RENDERED SSR</span>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">JSON-LD</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Schema &amp; Mobile Grid</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
             <span className="font-mono text-[0.68rem] text-[#f0ede6] block mb-1">MONTHLY HOSTING</span>

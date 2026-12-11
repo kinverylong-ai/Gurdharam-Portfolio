@@ -112,7 +112,7 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
         icon: 'code',
         title: '100% Typed React & Tailwind',
         desc: 'Clean, maintainable React + TypeScript components free of heavy plugin bloat and third-party page builders.',
-        stat: '99/100 Speed'
+        stat: 'SSR + Static'
       },
       {
         icon: 'message',
@@ -131,7 +131,7 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
       deliverables: [
         { label: 'Frontend', value: 'Modular HTML / TS' },
         { label: 'Hosting', value: 'Vercel Edge CDN' },
-        { label: 'Performance', value: '99/100 Mobile Speed' },
+        { label: 'Delivery', value: 'Static Edge Build' },
         { label: 'Backend', value: 'Node + MongoDB' }
       ],
       specs: [
@@ -144,7 +144,7 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
     faqs: [
       {
         q: 'Why build custom React & static builds instead of CMS templates?',
-        a: 'Hand-coded React and Vite builds eliminate bloated DOM trees, render-blocking scripts, and plugin vulnerabilities, achieving consistent 99+ Lighthouse performance.'
+        a: 'Hand-coded React and Vite builds eliminate bloated DOM trees and heavy CMS plugins for lean, fast initial renders.'
       },
       {
         q: 'How is global Edge latency kept under 100ms?',
@@ -167,12 +167,12 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
     alternatePath: '/websites/under-10000',
     title: 'Full-Stack + Technical SEO Engine',
     metaTitle: 'Full-Stack + Technical SEO Engine | Gurdharam Jeet Singh',
-    metaDescription: 'Pre-rendered SSR/SSG web architecture with automated Google Search Console API indexing, JSON-LD knowledge graph, and 0.00 CLS.',
+    metaDescription: 'Pre-rendered SSR/SSG web architecture with automated Google Search Console API indexing, JSON-LD knowledge graph, and layout stability.',
     badge: 'TRACK 02 // FULL-STACK + TECHNICAL SEO',
     badgeColor: 'border-[#d4a853] bg-[#d4a853]/20 text-[#d4a853]',
     h1Line1: 'Full-Stack + Technical SEO.',
     h1Highlight: 'SSR Prerendering & Schema Graph.',
-    subtitle: 'Engineered with automated Google Search Console API indexing pipelines, complete JSON-LD structured graphs, SSR/SSG hydration, and 0.00 CLS.',
+    subtitle: 'Engineered with automated Google Search Console API indexing pipelines, complete JSON-LD structured graphs, and static SSR/SSG pre-rendering.',
     price: 'Track 02',
     timeline: 'SSR + Indexing',
     bestFor: 'Content-rich platforms and full-stack apps demanding instant crawlability, rich search graph metadata, and zero layout shift.',
@@ -186,7 +186,7 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
       { title: 'Complete JSON-LD Schema & Breadcrumb Graph', included: true, detail: 'Structured search metadata' },
       { title: 'SSR / SSG Prerendering Zero-Flicker Hydration', included: true, detail: 'Fast TTFB worldwide' },
       { title: 'Semantic HTML5 & WCAG Contrast Verification', included: true },
-      { title: '98+ Google Lighthouse Performance & Zero-CLS', included: true },
+      { title: 'Google Lighthouse & Layout Stability Auditing', included: true },
       { title: 'Interactive 3D WebGL Model Viewport', included: false, detail: 'Covered in Track 03' },
       { title: 'Multi-Scene GLSL Spatial Walkthrough', included: false, detail: 'Covered in Track 04' },
     ],
@@ -205,9 +205,9 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
       },
       {
         icon: 'zap',
-        title: 'Sub-1s Core Web Vitals & Zero-CLS',
-        desc: 'Static SSR prerendering achieves 0.00 Cumulative Layout Shift with font display swap and explicit media dimension locking.',
-        stat: '98+ Score'
+        title: 'Layout Stability & Font Swap Tuning',
+        desc: 'Static SSR prerendering pairs font display swap with explicit media dimension locking to prevent visual layout jumps.',
+        stat: 'Stable UI'
       },
       {
         icon: 'award',
@@ -227,12 +227,12 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
         { label: 'Backend Stack', value: 'Node + Express + Mongo' },
         { label: 'SEO Engine', value: 'JSON-LD + IndexNow' },
         { label: 'Source Repo', value: 'kinverylong-ai/kirat-interior' },
-        { label: 'Vitals Score', value: '99/100 Performance' }
+        { label: 'Architecture', value: 'SSR + MongoDB' }
       ],
       specs: [
         'Serverless Express + Mongoose REST API with admin content management',
         'Structured JSON-LD schema and fast static pre-rendered routes',
-        '99/100 Core Web Vitals score across mobile and desktop audits'
+        'Mobile-first responsive layout & WhatsApp inquiry routing'
       ],
       rateText: 'Track 02'
     },
@@ -246,7 +246,7 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
         a: 'Deploy scripts authenticate via OAuth2 service accounts to ping Google Indexing and sitemap endpoints whenever new routes ship.'
       },
       {
-        q: 'How is 0.00 CLS maintained across dynamic components?',
+        q: 'How is layout stability maintained across dynamic components?',
         a: 'Above-the-fold typography uses preloaded font fallbacks, locked aspect-ratio containers, and GPU-composited transforms only.'
       },
       {
@@ -279,7 +279,7 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
       { title: 'Everything in Full-Stack + SEO (Track 02)', included: true },
       { title: 'Three.js / WebGL Fog Atmosphere & 3D Canvas', included: true, detail: 'Procedural GPU shader render' },
       { title: 'Interactive SVG Circular Arc Kinematics', included: true, detail: 'Scroll-linked choreography' },
-      { title: 'Lenis Hardware-Accelerated Smooth Scroll', included: true, detail: '60–120Hz composite physics' },
+      { title: 'Lenis Hardware-Accelerated Smooth Scroll', included: true, detail: 'RAF composite scroll physics' },
       { title: 'Clinical & Technical Telemetry Dashboards', included: true, detail: 'Dynamic tabs & data matrices' },
       { title: 'Reduced-Motion Fallbacks & Responsive DPR', included: true },
       { title: 'Real-time Express / Webhook Routing', included: true },
@@ -290,7 +290,7 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
         icon: 'cpu',
         title: 'Procedural Three.js WebGL Shader Render',
         desc: 'GPU-accelerated canvas render loops with dynamic DPR scaling, RAF throttling, and zero-lag particle/fog choreography.',
-        stat: '60–120 FPS'
+        stat: 'RAF Render'
       },
       {
         icon: 'layers',
@@ -333,7 +333,7 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
     },
     faqs: [
       {
-        q: 'How does Three.js maintain 60 FPS across mobile devices?',
+        q: 'How does Three.js maintain responsive rendering across mobile devices?',
         a: 'Canvas renderers cap devicePixelRatio, pause offscreen animation frames via IntersectionObserver, and dispose WebGL geometries cleanly on unmount.'
       },
       {
@@ -391,14 +391,14 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
       },
       {
         icon: 'zap',
-        title: '60–120 FPS Camera Choreography',
+        title: 'Lenis + Three.js Camera Choreography',
         desc: 'Bounded camera lerps engineered with Lenis scroll physics and Barba/Framer transitions for smooth continuous motion.',
         stat: 'Fluid Motion'
       },
       {
         icon: 'award',
         title: 'NestJS & TypeScript Full-Stack Backing',
-        desc: 'Production REST API modules (NestEstate / Aetheris) handling dynamic valuations, unit inventories, and telemetry.',
+        desc: 'Modular TypeScript REST API services (NestEstate) handling property inventories and spatial data.',
         stat: 'NestJS + Three'
       }
     ],
@@ -412,7 +412,7 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
       tertiaryLabel: 'SOLUM MINERALS 3D LIVE',
       imageSrc: '/assets/showcase/dreamheights-pc.webp',
       tagline: 'Three.js spatial digital twins, Framer 3D, and custom GLSL pipelines',
-      description: 'Flagship spatial engineering builds spanning Dream Heights (interactive Day/Night atmosphere engine and Lenis/Framer choreography), Branders (custom Forge progress preloader and 4K blend streams), Solum Minerals (scroll-driven WebGL visual storytelling), plus open TypeScript codebases (dreamheights-3d, nest-estate, aetheris-3d-realestate).',
+      description: 'Personal spatial WebGL showcase builds spanning Dream Heights (interactive Day/Night atmosphere engine and Lenis/Framer choreography), Branders (custom progress preloader and blend streams), Solum Minerals (scroll-driven WebGL visual storytelling), plus open TypeScript codebases (dreamheights-3d, nest-estate).',
       deliverables: [
         { label: 'Frontend', value: 'React + Three.js + Lenis' },
         { label: 'Lighting Engine', value: 'Day / Night Presets' },
@@ -421,8 +421,8 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
       ],
       specs: [
         'Interactive Day / Night lighting switcher with 3D world-projected pin hotspots',
-        'Clean TypeScript architecture (NestEstate + Aetheris + DreamHeights 3D)',
-        'Lenis smooth scroll + Playwright E2E regression checks'
+        'Clean TypeScript architecture (NestEstate + DreamHeights 3D)',
+        'Lenis smooth scroll + Playwright E2E checks'
       ],
       rateText: 'Track 04'
     },
@@ -433,11 +433,11 @@ const TIER_CONFIGS: Record<TierKey, TierConfig> = {
       },
       {
         q: 'Which GitHub repositories contain these spatial builds?',
-        a: 'Inspect dreamheights-3d, nest-estate, aetheris-3d-realestate, branders-showcase, solum-minerals, snap-lens-studio, and neovrit-3d at github.com/kinverylong-ai.'
+        a: 'Inspect dreamheights-3d, nest-estate, branders-showcase, solum-minerals, snap-lens-studio, and neovrit-3d at github.com/kinverylong-ai.'
       },
       {
         q: 'What production demos run live right now?',
-        a: 'Dream Heights (dreamheights-source.vercel.app), Branders (branders-auto.vercel.app), Solum Minerals (solum-minerals.vercel.app), Framer Spatial (framersite.vercel.app), and Gurdharam.com.'
+        a: 'Dream Heights (dreamheights-source.vercel.app), Branders (branders-auto.vercel.app), Solum Minerals (solum-minerals.vercel.app), NEOVRIT (neovrit.vercel.app), and Gurdharam.com.'
       }
     ]
   }

@@ -140,9 +140,9 @@ export default function BlogPostAffordableWebsite() {
           <div className="grid md:grid-cols-3 gap-4 my-6">
             <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-4">
               <Zap className="h-5 w-5 text-[#d4a853] mb-2" />
-              <h3 className="font-bold text-white text-sm mb-1">Sub-500ms Speed</h3>
+              <h3 className="font-bold text-white text-sm mb-1">Fast Static Delivery</h3>
               <p className="text-xs text-[#9a958c]">
-                Pure HTML served from edge caches near the user, delivering perfect 99/100 Google Lighthouse scores.
+                Pre-rendered HTML served from edge caches near the user with zero CMS database overhead.
               </p>
             </div>
             <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-4">

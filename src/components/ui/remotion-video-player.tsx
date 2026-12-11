@@ -13,7 +13,7 @@ export interface SceneData {
 export const SCENES: SceneData[] = [
   { id: 1, title: "01 // SCRIPT & PROMPT PARSER", subtitle: "LLM Parsing → Keyframe Scene Specs", caption: "Input prompt split into 4 clip specs in 42ms.", badge: "PARSING OK" },
   { id: 2, title: "02 // LOCAL ASSET SYNTHESIS", subtitle: "ComfyUI + Whisper Offline Pipelines", caption: "Generating 1080p keyframes & voiceover ($0.00 API).", badge: "100% LOCAL GPU" },
-  { id: 3, title: "03 // REMOTION REACT VIDEO STACK", subtitle: "Programmatic Keyframes & Spring Physics", caption: "Applying kinetic typography & audio spectrum visualizer.", badge: "60 FPS CANVAS" },
+  { id: 3, title: "03 // REMOTION REACT VIDEO STACK", subtitle: "Programmatic Keyframes & Spring Physics", caption: "Applying kinetic typography & audio spectrum visualizer.", badge: "REMOTION CANVAS" },
   { id: 4, title: "04 // NVENC MP4 ENCODING", subtitle: "FFmpeg Hardware Acceleration", caption: "Video compiled: 1080x1920 MP4 rendered in 1.4s.", badge: "RENDER COMPLETE" }
 ];
 

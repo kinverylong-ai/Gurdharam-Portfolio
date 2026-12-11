@@ -77,7 +77,7 @@ export default function CaseStudySolumMinerals() {
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
             <span className="font-mono text-[0.68rem] text-[#38bdf8] block mb-1">MOTION PHYSICS</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">120 FPS</div>
+            <div className="font-['Syne'] text-3xl font-extrabold text-white">Three.js + Splide</div>
             <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Splide + WebGL Flow</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
@@ -133,7 +133,7 @@ export default function CaseStudySolumMinerals() {
               <Gauge className="h-5 w-5 text-[#38bdf8] mb-2" />
               <h3 className="font-['Syne'] font-bold text-white text-sm mb-1">Splide Kinetic Flow</h3>
               <p className="text-xs text-[#9a958c] leading-relaxed">
-                Ultra-smooth 120 FPS product carousels with drag physics, touch momentum, and zero layout shift on mobile viewports.
+                Responsive product carousels with touch swipe support and clean transitions on mobile viewports.
               </p>
             </div>
           </div>

@@ -10,7 +10,7 @@
     "painPoint": "Jewelry buyers demand instant live 22k/24k gold & silver bullion rates, custom bridal ring catalogs, and discrete VIP showroom visits. Manual staff take hours to reply, losing high-ticket sales.",
     "example": "Customer texts 'Today 22k Hallmark rate' -> Bot queries live bullion API, returns ₹6,850/g with GST calculation, renders carousel of certified bridal necklaces, and schedules private lounge appointment.",
     "roi": [
-      { "metric": "VIP Booking Conversion", "value": "+185%", "detail": "Sub-500ms response captures high-intent buyers while browsing online." },
+      { "metric": "VIP Booking Conversion", "value": "+185%", "detail": "Instant automated responses capture high-intent buyers while browsing online." },
       { "metric": "Staff Inquiry Overhead", "value": "-80%", "detail": "Automates 300+ daily repetitive gold rate inquiries without manual typing." },
       { "metric": "Average Ticket Size", "value": "₹2.4L+", "detail": "Instant HD video catalog delivery increases customer trust and visit readiness." }
     ],
@@ -337,7 +337,7 @@
     ],
     "workflow": [
       { "step": 1, "name": "Curriculum Feed Ingestion", "desc": "Pulls daily IELTS tip, vocabulary word, or exam update from institute syllabus.", "actor": "Content Engine", "tech": "Node.js Pipeline" },
-      { "step": 2, "name": "Programmatic React Composition", "desc": "Renders high-energy 60 FPS motion graphics, subtitles, and sound effects.", "actor": "Remotion Renderer", "tech": "Remotion React / WebGL" },
+      { "step": 2, "name": "Programmatic React Composition", "desc": "Renders clean motion graphics, synchronized subtitles, and audio cues.", "actor": "Remotion Renderer", "tech": "Remotion React / WebGL" },
       { "step": 3, "name": "Hardware NVENC Encoding", "desc": "Encodes 1080p60 MP4 video in under 20 seconds on local GPU hardware.", "actor": "Video Encoder", "tech": "FFmpeg NVENC" },
       { "step": 4, "name": "Multi-Platform Publishing", "desc": "Publishes scheduled video across YouTube Shorts, Instagram Reels, and Facebook.", "actor": "Social Publisher", "tech": "Official Meta / YouTube APIs" }
     ],
@@ -404,21 +404,21 @@
     "parentPath": "/services/web-development",
     "parentName": "Web Development Services",
     "painPoint": "Generic WordPress and Shopify jewelry websites look flat, load slowly on mobile phones, and fail to convey the luxury craftsmanship of bridal jewelry.",
-    "example": "Customer visits website -> Interacts with 3D diamond ring in 60 FPS WebGL, inspects cut clarity from all angles, and clicks 'Inquire on WhatsApp' to purchase.",
+    "example": "Customer visits website -> Interacts with 3D diamond ring in Three.js WebGL, inspects facets from all angles, and clicks 'Inquire on WhatsApp' to purchase.",
     "roi": [
       { "metric": "Customer Time on Site", "value": "4.2 Min", "detail": "Interactive 3D diamond visualizer keeps shoppers engaged 3x longer than flat photo catalogs." },
-      { "metric": "Lighthouse Mobile Speed", "value": "98/100", "detail": "Static pre-rendered React architecture ensures sub-second page loads on 4G mobile." }
+      { "metric": "Edge Page Speed", "value": "Fast SSG", "detail": "Static pre-rendered React architecture keeps page loads lean on 4G mobile." }
     ],
     "compliance": [
       { "standard": "BIS Hallmarking Certification Display", "requirement": "Prominent display of authorized BIS hallmark center credentials.", "implementation": "Certified hallmark badges and purity disclosures integrated into footer and product schemas." }
     ],
     "workflow": [
-      { "step": 1, "name": "3D Asset Optimization", "desc": "Compresses 3D jewelry models using Google DRACO for sub-1.5MB loading sizes.", "actor": "3D Pipeline", "tech": "Three.js / DRACO Compression" },
+      { "step": 1, "name": "3D Asset Optimization", "desc": "Optimizes GLTF jewelry models and textures for compact mobile loading sizes.", "actor": "3D Pipeline", "tech": "Three.js / GLTF" },
       { "step": 2, "name": "Interactive WebGL Canvas", "desc": "Renders real-time lighting reflections, diamond sparkle shaders, and 360-degree rotation.", "actor": "Frontend Engine", "tech": "React / Three.js Canvas" },
       { "step": 3, "name": "Direct WhatsApp Inquiry", "desc": "1-click inquiry button passes active product SKU and ring specifications into chat.", "actor": "Sales Funnel", "tech": "WhatsApp Deeplink" }
     ],
     "faqs": [
-      { "question": "Will 3D jewelry models work smoothly on mobile phones?", "answer": "Yes. Using DRACO geometry compression, assets load in under 1.5MB and maintain 60 FPS on mobile." }
+      { "question": "Will 3D jewelry models work smoothly on mobile phones?", "answer": "Yes. Using GLB mesh optimization and responsive DPR throttling, assets render smoothly across mobile browsers." }
     ]
   },
   {
@@ -539,7 +539,7 @@
     "roi": [
       { "metric": "NRI / HNI Engagement Time", "value": "5.8 Min", "detail": "Interactive Day/Night lighting engine and spatial 3D floorplans hold buyer attention 4x longer." },
       { "metric": "VIP Site Tour Inquiries", "value": "+190%", "detail": "Integrated VIP concierge booking modal routes high-intent buyers directly to developer sales leadership." },
-      { "metric": "Mobile Load Latency", "value": "< 450ms", "detail": "Static SSR pre-rendering ensures instant load times even on mobile 4G connections." }
+      { "metric": "Edge Delivery", "value": "Static SSG", "detail": "Static SSR pre-rendering delivers lean HTML directly from CDN edge caches." }
     ],
     "compliance": [
       { "standard": "Punjab RERA Act 2016 (Section 11(2))", "requirement": "Mandatory display of RERA registration number, sanctioned building plans, and project completion dates.", "implementation": "Dynamic RERA compliance bar with direct hyperlinked certificates displayed above the fold." },

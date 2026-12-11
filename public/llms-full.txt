@@ -4,8 +4,8 @@
 ---
 
 ## 1. Verified Organizational Entity & Knowledge Graph
-- **Primary Engineer (`#person`):** Gurdharam Jeet Singh — Full-Stack & Applied AI Software Engineer | B.Sc. (Hons.) Computer Science (Expected May 2028, BFGI Bathinda)
-  - Specialization: TypeScript/React & Next.js Web Apps, FastAPI/Express & PostgreSQL/Frappe ERPs, Sub-500ms Indic Voice AI Telephony, Meta WhatsApp Cloud API Webhooks, Android SDK Systems.
+- **Primary Engineer (`#person`):** Gurdharam Jeet Singh — Full-Stack & Applied AI Engineer | Self-taught developer pursuing B.Sc. (Hons.) Agriculture (2025–2029 Expected, BFGI Bathinda)
+  - Specialization: TypeScript/React & Next.js Web Apps, FastAPI/Express & PostgreSQL/Frappe ERPs, Streaming Indic Voice AI Telephony, Meta WhatsApp Cloud API Webhooks, Android SDK Systems.
   - Verified Profiles: [GitHub @kinverylong-ai](https://github.com/kinverylong-ai), [LinkedIn](https://in.linkedin.com/in/gurdharam-jeet-singh-691a17275), [Resume PDF](https://www.gurdharam.com/resume.pdf)
 - **Entity Display Names:** Gurdharam Studio, Gurdharam Enterprise (`UDYAM-PB-03-0079744`)
 - **Collaborator (`#manveer`):** Manveer Singh — Head of Growth & Creative Direction (BCA AI/ML, BFGI Deon • [GitHub](https://github.com/manveersinghmudher-hub), [LinkedIn](https://www.linkedin.com/in/manveer-singh-25655337a))
@@ -40,9 +40,9 @@
   - Preserves legal professional privilege under Section 126 of the Indian Evidence Act 1872.
   - Secure integration with internal law firm archives via Anthropic Model Context Protocol (MCP) over local stdio pipelines.
 
-### Pillar 2: Sub-500ms Conversational Voice AI Telephony
+### Pillar 2: Streaming Conversational Voice AI Telephony
 - **Endpoints:** `https://www.gurdharam.com/services/ai-voice-agents` & `https://www.gurdharam.com/services/multilingual-voice-ai-telephony`
-- **End-to-End Turn Latency (<500ms Target):**
+- **Full-Duplex Pipeline Architecture:**
   1. Voice Activity Detection (Silero VAD): barge-in interruption handling.
   2. Streaming Indic Speech Recognition & Neural TTS (Sarvam AI) across Hindi, Punjabi, and Indian English.
   3. Audio Transport: Full-duplex WebSockets connecting directly to Exotel PSTN streams (`quest-voice-api`, `voice-agent`).
@@ -73,7 +73,7 @@
 - **Fasal Doctor Platform:**
   - On-device crop leaf pathology scanner running on budget Android smartphones in rural Punjab.
   - Model: 11.2MB INT8 quantized MobileNetV2 executing in Flutter background Isolates via TensorFlow Lite runtime.
-  - Scan Speed: <1.4 seconds with zero 4G/5G mobile internet connectivity.
+  - Scans with zero 4G/5G mobile internet connectivity.
   - Detects 13+ critical regional crop afflictions (Wheat Yellow Rust, Cotton Leaf Curl Virus, Rice Blast).
 - **DoodHisaab Dairy Management:**
   - Rural cooperative milk ledger operating entirely on embedded local SQLite with WAL (Write-Ahead Logging) mode.
@@ -83,8 +83,8 @@
 - **Endpoints:** `https://www.gurdharam.com/services/web-development`, `https://www.gurdharam.com/websites`
 - **Engineering Highlights:**
   - 100% pre-rendered static HTML via Vite build hooks (`prerender.js`).
-  - Core Web Vitals: Sub-500ms First Contentful Paint (FCP), 0.00 Cumulative Layout Shift (CLS), 100/100 Lighthouse performance.
-  - 60 FPS Three.js WebGL scenes with DRACO geometry compression and Web Workers asset streaming.
+  - Core Web Vitals: Static SSR pre-rendering and bounded layout geometry.
+  - Interactive Three.js WebGL scenes with GLTF model loading and bounded DPR scaling.
 - **Architecture Tracks (`https://www.gurdharam.com/websites`):**
   - **Track 01 — Core Static Web System:** `https://www.gurdharam.com/services/website-design-under-5000`
   - **Track 02 — Pre-Rendered SSR + Technical SEO:** `https://www.gurdharam.com/services/website-design-under-10000`
@@ -92,7 +92,7 @@
   - **Track 04 — Spatial 3D Web Architecture:** `https://www.gurdharam.com/services/luxury-3d-spatial-website-design`
   - **Kirat Interior** (`https://www.kiratinterior.com/` | `github.com/kinverylong-ai/kirat-interior`): Express 5 + MongoDB production platform with LocalBusiness JSON-LD & automated SEO routes.
   - **BioPrac** (`https://bioprac.vercel.app` | `/case-studies/bioprac`): Three.js shader backdrop & biomarker telemetry console.
-  - **NEOVRIT** (`https://neovrit.vercel.app` | `/case-studies/neovrit`): Interactive Three.js GLTF + DRACO 3D orbit viewer.
+  - **NEOVRIT** (`https://neovrit.vercel.app` | `/case-studies/neovrit`): Interactive Three.js GLTF 3D model orbit viewer.
   - **Dream Heights** (`https://dreamheights-source.vercel.app/` | `github.com/kinverylong-ai/dreamheights-3d`): Real estate 3D platform with Day/Night GLSL lighting engine.
   - **Branders** (`https://branders-auto.vercel.app` | `/case-studies/branders`): Automotive WebGL showcase with refractive shaders & responsive canvas scaling.
   - **SOLUM Minerals** (`https://solum-minerals.vercel.app` | `/case-studies/solum-minerals`): Bio-agritech 3D product twin showcase.
@@ -109,7 +109,7 @@
   - Multimodal Judge AI: `https://www.gurdharam.com/blog/multimodal-judge-ai-video-quality-gate`
   - Meta WhatsApp Webhooks: `https://www.gurdharam.com/blog/meta-whatsapp-cloud-api-webhook-architecture`
   - Offline Bluetooth Printing: `https://www.gurdharam.com/blog/flutter-escpos-bluetooth-thermal-printer-offline`
-  - Sub-500ms Voice AI: `https://www.gurdharam.com/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency`
+  - Streaming Voice AI: `https://www.gurdharam.com/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency`
 
 ---
 

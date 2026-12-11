@@ -7,7 +7,7 @@ import { getWhatsAppUrl } from '@/lib/whatsapp';
 export default function BlogPostFlutterEscpos() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Offline Flutter ESC/POS Thermal Print | Gurdharam";
+    document.title = "Offline Flutter SQLite Dairy Ledger | Gurdharam";
   }, []);
 
   return (
@@ -23,11 +23,11 @@ export default function BlogPostFlutterEscpos() {
         <header className="mb-14">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#f59e0b]/30 bg-[#f59e0b]/10 px-3.5 py-1 font-mono text-xs text-[#f59e0b]">
             <Printer className="h-3.5 w-3.5" />
-            <span>ENGINEERING SPEC // HARDWARE EMBEDDED FLUTTER &amp; SQLITE WAL</span>
+            <span>ENGINEERING SPEC // OFFLINE-FIRST FLUTTER &amp; SQLITE ARCHITECTURE</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-['Syne'] font-extrabold leading-tight text-white mb-6">
-            Offline Bluetooth Thermal Printing <br />
-            <span className="text-[#f59e0b]">Raw ESC/POS Byte Streaming &amp; SQLite WAL in Flutter</span>
+            Offline Mobile Dairy Accounting <br />
+            <span className="text-[#f59e0b]">Local SQLite Storage &amp; Riverpod in Flutter</span>
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[#9a958c] mb-6">
             <span>By Gurdharam Jeet Singh</span>
@@ -36,34 +36,34 @@ export default function BlogPostFlutterEscpos() {
             <span>•</span>
             <span>10 Min Read</span>
             <span>•</span>
-            <span className="text-[#25D366]">Battle-Tested in Rural Punjab</span>
+            <span className="text-[#25D366]">Built for Rural Dairy Workflows</span>
           </div>
           <p className="text-base md:text-lg text-[#9a958c] leading-relaxed">
-            How we solved zero-connectivity transaction printing for the DoodHisaab dairy platform across rural Punjab. An architectural deep-dive into Bluetooth SPP sockets, raw ESC/POS byte sequence compilation, and SQLite WAL concurrency on budget Android smartphones.
+            How we structured DoodHisaab in Flutter for zero-connectivity rural dairy bookkeeping using local SQLite persistence, Riverpod state management, price history ledgers, local backups, and CSV export on budget Android phones.
           </p>
         </header>
 
-        {/* Quantified Technical Benchmarks */}
+        {/* Quantified Technical Highlights */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
           <div className="rounded-xl border border-[#f59e0b]/30 bg-[#f59e0b]/5 p-5">
-            <span className="font-mono text-[0.68rem] text-[#f59e0b] block mb-1">PRINT LATENCY</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">&lt; 180 ms</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Raw Byte Streaming</p>
+            <span className="font-mono text-[0.68rem] text-[#f59e0b] block mb-1">STATE LAYER</span>
+            <div className="font-['Syne'] text-2xl font-extrabold text-white">Riverpod</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Deterministic State</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
-            <span className="font-mono text-[0.68rem] text-[#25D366] block mb-1">CLOUD DEPENDENCY</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">0.0%</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">100% Offline Edge</p>
+            <span className="font-mono text-[0.68rem] text-[#25D366] block mb-1">OFFLINE ENGINE</span>
+            <div className="font-['Syne'] text-2xl font-extrabold text-white">100% Local</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Zero Cloud Lock-In</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
-            <span className="font-mono text-[0.68rem] text-[#38bdf8] block mb-1">SQLITE CONCURRENCY</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">WAL Mode</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Zero Lock Contention</p>
+            <span className="font-mono text-[0.68rem] text-[#38bdf8] block mb-1">STORAGE</span>
+            <div className="font-['Syne'] text-2xl font-extrabold text-white">SQLite DB</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Structured Ledgers</p>
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0f0f0f] p-5">
-            <span className="font-mono text-[0.68rem] text-[#d4a853] block mb-1">PAPER EFFICIENCY</span>
-            <div className="font-['Syne'] text-3xl font-extrabold text-white">58mm / 80mm</div>
-            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Dynamic ESC Width</p>
+            <span className="font-mono text-[0.68rem] text-[#d4a853] block mb-1">PORTABILITY</span>
+            <div className="font-['Syne'] text-2xl font-extrabold text-white">CSV Export</div>
+            <p className="font-mono text-[0.68rem] text-[#9a958c] mt-1">Local Backup &amp; Statements</p>
           </div>
         </div>
 
@@ -73,70 +73,45 @@ export default function BlogPostFlutterEscpos() {
             // 01. THE RURAL FIELD DILEMMA
           </span>
           <h2 className="text-2xl md:text-3xl font-['Syne'] font-bold text-white">
-            Why High-Level Printing SDKs Fail in Rural Field Environments
+            Why Cloud-Only Accounting Tools Fail in Rural Environments
           </h2>
           <p className="text-sm md:text-base leading-relaxed text-[#9a958c]">
-            In rural milk collection centers and field agricultural mandis across Muktsar, Bathinda, and Faridkot, morning milk intake happens at breakneck speed: 200+ farmers deliver milk canisters between 6:00 AM and 7:30 AM. Mobile 4G connectivity drops frequently inside tin-roof sheds.
+            In rural milk collection routes and village mandis across Punjab, mobile 4G connectivity drops frequently inside concrete or tin-roof sheds while entries must still be recorded continuously.
           </p>
           <p className="text-sm md:text-base leading-relaxed text-[#9a958c]">
-            Most commercial point-of-sale libraries take a high-level approach: they render receipt widgets as graphical bitmap canvases, encode them into massive uncompressed monochrome bitmaps, and push them over Bluetooth. On low-cost 58mm thermal printers running over Bluetooth LE (BLE), this causes 4–8 second print freezes, clipped text, and rapid battery depletion.
+            Keeping customer balances, historical rate schedules, and daily milk entries inside an on-device SQLite schema guarantees instant entry without waiting on cloud round-trips.
           </p>
         </section>
 
-        {/* Section 2: Low-Level ESC/POS Command Generation */}
+        {/* Section 2: Local Ledger Architecture */}
         <section className="mb-14 space-y-4">
           <span className="font-mono text-xs uppercase tracking-widest text-[#f59e0b]">
-            // 02. HARDWARE BYTE STREAMING ARCHITECTURE
+            // 02. LOCAL SQLITE &amp; CSV STATEMENT ARCHITECTURE
           </span>
           <h2 className="text-2xl md:text-3xl font-['Syne'] font-bold text-white">
-            Direct ESC/POS Opcode Generation &amp; Bluetooth SPP Sockets
+            Structured Dairy Balance Tables &amp; Offline Statement Export
           </h2>
           <p className="text-sm md:text-base leading-relaxed text-[#9a958c]">
-            To guarantee sub-200ms receipt delivery, we bypass graphic rendering completely and stream native binary ESC/POS control opcodes directly into the printer's hardware buffer:
+            Transactions write directly into local SQLite tables managed via Riverpod providers, supporting price history lookups, local database backups, and shareable CSV ledger exports:
           </p>
 
           <div className="rounded-xl border border-white/10 bg-[#0a0a0a] p-5 my-6 space-y-4">
             <h3 className="text-sm font-bold font-mono text-[#f59e0b] flex items-center gap-2">
-              <Code2 className="h-4 w-4" /> DART BYTE COMPILER FOR 58MM THERMAL RECEIPTS
+              <Code2 className="h-4 w-4" /> DART / FLUTTER CSV LEDGER FORMATTER
             </h3>
             <p className="text-xs text-[#9a958c]">
-              We compile receipt text into raw uint8 byte arrays containing hardware font sizing and paper feed triggers:
+              We export clean customer settlement rows directly from local SQLite queries without requiring an active backend server:
             </p>
             <pre className="bg-[#121212] p-4 rounded-lg text-xs font-mono text-[#f59e0b] overflow-x-auto border border-white/5">
-{`List<int> generateMilkReceipt({
-  required String farmerName,
+{`String formatDairyCsvRow({
+  required String customerName,
   required double liters,
-  required double fatPercent,
-  required double totalAmount,
+  required double ratePerLiter,
+  required double balance,
 }) {
-  final bytes = <int>[];
-  
-  // 1. Hardware Reset / Init: ESC @
-  bytes.addAll([0x1B, 0x40]);
-  
-  // 2. Center Alignment: ESC a 1
-  bytes.addAll([0x1B, 0x61, 0x01]);
-  
-  // 3. Double Height & Width Title: GS ! 0x11
-  bytes.addAll([0x1D, 0x21, 0x11]);
-  bytes.addAll(utf8.encode("DOODHISAAB DAIRY\\n"));
-  
-  // 4. Normal Font: GS ! 0x00
-  bytes.addAll([0x1D, 0x21, 0x00]);
-  bytes.addAll(utf8.encode("==============================\\n"));
-  
-  // 5. Left Align Body: ESC a 0
-  bytes.addAll([0x1B, 0x61, 0x00]);
-  bytes.addAll(utf8.encode("Farmer: \${farmerName}\\n"));
-  bytes.addAll(utf8.encode("Quantity: \${liters.toStringAsFixed(1)} L\\n"));
-  bytes.addAll(utf8.encode("FAT Content: \${fatPercent.toStringAsFixed(1)}%\\n"));
-  bytes.addAll(utf8.encode("Total Due: Rs. \${totalAmount.toStringAsFixed(2)}\\n"));
-  
-  // 6. Line Feeds & Partial Cut: ESC d 3, GS V 66 0
-  bytes.addAll([0x1B, 0x64, 0x03]);
-  bytes.addAll([0x1D, 0x56, 0x42, 0x00]);
-  
-  return bytes;
+  final safeName = customerName.replaceAll('"', '""');
+  final amount = (liters * ratePerLiter).toStringAsFixed(2);
+  return '"\${safeName}",\${liters.toStringAsFixed(1)},\${ratePerLiter.toStringAsFixed(2)},\${amount},\${balance.toStringAsFixed(2)}\\n';
 }`}
             </pre>
           </div>
@@ -162,7 +137,7 @@ await db.execute('PRAGMA synchronous = NORMAL;');
 await db.execute('PRAGMA cache_size = 10000;');`}
           </pre>
           <p className="text-sm md:text-base leading-relaxed text-[#9a958c]">
-            This architecture reduced database read-write latency by 72% and completely eliminated UI lockups on budget MediaTek and Snapdragon Android phones.
+            Pairing WAL mode with indexed ledger queries prevents read/write contention on budget Android phones during peak intake hours.
           </p>
         </section>
 
@@ -213,7 +188,7 @@ await db.execute('PRAGMA cache_size = 10000;');`}
           </p>
           <div className="pt-2">
             <a
-              href={getWhatsAppUrl("Hello Gurdharam, I read your Bluetooth ESC/POS printing guide and want to discuss offline mobile app development.")}
+              href={getWhatsAppUrl("Hello Gurdharam, I read your Offline Flutter SQLite article and want to discuss mobile app development.")}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-[#25D366] px-6 py-3 font-mono text-xs font-bold text-black hover:bg-[#20bd5a] transition-colors"

@@ -37,7 +37,7 @@ export default function AIAutomationAgencyIndia() {
             "name": "What services does an AI Automation Agency provide?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We build custom LLM agents, automated WhatsApp lead qualification bots, n8n/Make workflow pipelines, CRM data sync, and sub-500ms AI voice phone callers."
+              "text": "We build custom LLM agents, automated WhatsApp lead qualification bots, workflow pipelines, CRM data sync, and streaming AI voice phone callers."
             }
           },
           {

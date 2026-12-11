@@ -36,7 +36,7 @@ export default function Footer() {
             <span>•</span>
             <span className="text-[var(--accent-gold)]">Full-Stack &amp; AI Systems</span>
             <span>•</span>
-            <span>BFGI Bathinda (B.Sc. CS)</span>
+            <span>BFGI Bathinda (2025–2029)</span>
           </div>
         </div>
 
@@ -78,7 +78,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/services/ai-voice-agents" className="py-2.5 px-1 block text-slate-400 hover:text-[var(--accent-gold)] transition-colors focus-visible:ring-2 focus-visible:ring-[var(--accent-gold)] rounded min-h-[44px] inline-flex items-center">
-                  Sub-500ms Voice AI Agents
+                  Real-Time Voice AI Agents
                 </Link>
               </li>
               <li>
@@ -278,12 +278,12 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/blog/flutter-escpos-bluetooth-thermal-printer-offline" className="py-1 px-1 block text-slate-400 hover:text-white transition-colors">
-                  Offline Thermal Printing ESC/POS
+                  Offline Thermal Receipt Architecture
                 </Link>
               </li>
               <li>
                 <Link to="/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency" className="py-1 px-1 block text-slate-400 hover:text-white transition-colors">
-                  Sub-500ms WebRTC Voice AI
+                  Streaming WebRTC Voice AI
                 </Link>
               </li>
               <li>
@@ -298,7 +298,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/blog/sarvam-indic-voice-ai-telephony-agent" className="py-1 px-1 block text-slate-400 hover:text-white transition-colors">
-                  Sub-500ms Voice AI Telephony
+                  Streaming Voice AI Telephony
                 </Link>
               </li>
               <li>

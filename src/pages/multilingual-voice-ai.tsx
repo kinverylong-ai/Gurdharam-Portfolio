@@ -12,7 +12,7 @@ export default function MultilingualVoiceAI() {
       {
         "@type": "Service",
         "@id": "https://www.gurdharam.com/services/multilingual-voice-ai-telephony#service",
-        "name": "Sub-500ms Multilingual Sarvam Indic Voice AI Telephony Agents",
+        "name": "Low-Latency Multilingual Sarvam Indic Voice AI Telephony Agents",
         "provider": {
           "@type": "Organization",
           "@id": "https://www.gurdharam.com/#organization",
@@ -20,7 +20,7 @@ export default function MultilingualVoiceAI() {
           "url": "https://www.gurdharam.com",
           "image": "https://www.gurdharam.com/og-card.png"
         },
-        "description": "Custom sub-500ms latency voice AI telephony agents built with Sarvam Indic models, WebRTC, SIP trunking, and PSTN integration for Indian languages.",
+        "description": "Custom low-latency streaming voice AI telephony agents built with Sarvam Indic models, WebRTC, SIP trunking, and PSTN integration for Indian languages.",
         "areaServed": "India"
       },
       {
@@ -31,7 +31,7 @@ export default function MultilingualVoiceAI() {
             "name": "How low is the voice latency for Sarvam Indic voice AI callers?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "By integrating WebRTC audio streaming, WebSocket speech-to-text (STT), streaming LLM inference, and neural TTS, we achieve sub-500ms end-to-end turn-taking latency."
+              "text": "By integrating WebRTC audio streaming, WebSocket speech-to-text (STT), token-streaming LLM inference, and neural TTS, we minimize end-to-end turn-taking latency."
             }
           },
           {
@@ -61,8 +61,8 @@ export default function MultilingualVoiceAI() {
             <PhoneCall size={14} /> Low-Latency Conversational Voice AI
           </div>
           <h1 className="text-4xl md:text-6xl font-display font-extrabold leading-tight text-white mb-6">
-            Sub-500ms Multilingual Voice AI <br />
-            <span className="text-[var(--accent-gold)]">& Sarvam Indic Telephony Agents</span>
+            Streaming Multilingual Voice AI <br />
+            <span className="text-[var(--accent-gold)]">&amp; Sarvam Indic Telephony Agents</span>
           </h1>
           <p className="text-lg md:text-xl text-slate-300 max-w-[68ch] leading-relaxed mb-8">
             Deploy ultra-fast, natural conversational voice agents for inbound support, outbound lead qualification, and debt recovery. Integrated directly with SIP trunks, PSTN phone networks, and Sarvam Indic models for seamless Hinglish and Punjabi dialogues.
@@ -82,7 +82,7 @@ export default function MultilingualVoiceAI() {
         <section className="mb-16 grid md:grid-cols-3 gap-6">
           <div className="bg-card border border-white/10 p-8 rounded-3xl">
             <Zap className="text-[var(--accent-gold)] mb-4" size={32} />
-            <h3 className="font-bold text-white text-xl mb-2">Sub-500ms Turn-Taking</h3>
+            <h3 className="font-bold text-white text-xl mb-2">Full-Duplex Turn-Taking</h3>
             <p className="text-slate-300 text-sm leading-relaxed">
               Streaming WebSockets and VAD (Voice Activity Detection) allow interruption handling and human-like natural conversation loops.
             </p>

@@ -26,7 +26,7 @@ export default function IndicAIVoiceAgentDeveloper() {
           "url": "https://www.gurdharam.com",
           "image": "https://www.gurdharam.com/og-card.png"
         },
-        "description": "Full-stack & applied AI developer in India building sub-500ms Indic voice telephony systems (Hindi, Punjabi, English) over WebSockets & Exotel PSTN streams.",
+        "description": "Full-stack & applied AI developer in India building streaming Indic voice telephony systems (Hindi, Punjabi, English) over WebSockets & Exotel PSTN streams.",
         "areaServed": ["India", "Global"]
       },
       {
@@ -64,11 +64,11 @@ export default function IndicAIVoiceAgentDeveloper() {
         
         <header className="mb-16">
           <div className="mb-4 flex items-center gap-3">
-            <span className="px-3 py-1 bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 rounded-full text-[var(--accent-gold)] font-mono text-xs uppercase tracking-wider">Voice AI · Sarvam Indic · SIP Telephony · Sub-500ms</span>
+            <span className="px-3 py-1 bg-[var(--accent-gold)]/10 border border-[var(--accent-gold)]/30 rounded-full text-[var(--accent-gold)] font-mono text-xs uppercase tracking-wider">Voice AI · Sarvam Indic · SIP Telephony · Full-Duplex</span>
           </div>
           <h1 className="text-4xl md:text-6xl font-display font-bold leading-tight mb-6">
             Voice AI Agent Developer in India <br />
-            <span className="text-[var(--accent-gold)]">Sub-500ms Indic AI Phone Assistants</span>
+            <span className="text-[var(--accent-gold)]">Streaming Indic AI Phone Assistants</span>
           </h1>
           <div className="bg-card border border-[var(--accent-gold)]/20 rounded-2xl p-6 mb-8">
             <p className="text-lg md:text-xl text-primary leading-relaxed font-medium">
@@ -79,7 +79,7 @@ export default function IndicAIVoiceAgentDeveloper() {
 
         <section className="mb-16 grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
-            { stat: '<500ms', label: 'Turn-taking latency over PSTN', icon: <Zap size={20} /> },
+            { stat: 'Full-Duplex', label: 'Streaming WebSocket audio + VAD barge-in', icon: <Zap size={20} /> },
             { stat: 'Indic NLP', label: 'Hindi, Punjabi & Indian English', icon: <Globe size={20} /> },
             { stat: 'SIP / PSTN', label: 'Exotel, Tata Tele & Twilio integrations', icon: <PhoneCall size={20} /> },
             { stat: '24/7 AI', label: 'Automated appointment & OPD booking', icon: <Radio size={20} /> }

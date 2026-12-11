@@ -82,7 +82,7 @@ export default function ServicesHubPage() {
               <Globe className="w-8 h-8 text-[var(--accent-gold)] mb-4" />
               <h3 className="text-xl font-bold mb-2">High-End 3D & 2D Websites</h3>
               <p className="text-slate-400 text-sm mb-6 leading-relaxed">
-                Fast static pre-rendered React platforms compiled with Vite. 60 FPS Three.js WebGL and sub-second FCP.
+                Fast static pre-rendered React platforms compiled with Vite paired with lightweight Three.js WebGL scenes.
               </p>
             </div>
             <Link to="/services/web-development" className="inline-flex items-center gap-2 text-sm text-[var(--accent-gold)] font-medium hover:underline">
