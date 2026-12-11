@@ -4,7 +4,7 @@ set -euo pipefail
 PATTERN='computer science|may 2028|cgpa|sub-?500|<\s*[0-9]{2,3}\s*ms|&lt;\s*[0-9]{2,3}\s*ms|esc/pos|draco|[0-9]+\s*fps|0\.00 cls|zero jitter|98/100|99/100|giggling care|littleskool'
 
 echo "[1/4] Checking built dist/ & src/ for banned claims..."
-if grep -rniE --exclude='vendor-*.js' "$PATTERN" /root/gurdharam-portfolio/dist/ /root/gurdharam-portfolio/src/ | grep -viE '_30fps\.mp4'; then
+if grep -rnoiE --exclude='vendor-*.js' "$PATTERN" /root/gurdharam-portfolio/dist/ /root/gurdharam-portfolio/src/ | grep -viE '^(.*:)?30fps$'; then
   echo "FAIL: Banned claim detected in src/ or dist/"
   exit 1
 fi
@@ -13,9 +13,8 @@ echo "[2/4] Checking live HTML pages on https://www.gurdharam.com/ ..."
 for path in "/" "/about" "/blog" "/websites"; do
   tmp="$(mktemp)"
   curl -sfL "https://www.gurdharam.com${path}" > "$tmp"
-  if grep -niE "$PATTERN" "$tmp" | grep -viE '_30fps\.mp4'; then
+  if grep -oiE "$PATTERN" "$tmp" | grep -viE '^30fps$'; then
     echo "FAIL: Banned claim live on https://www.gurdharam.com${path}"
-    grep -niE "$PATTERN" "$tmp" | grep -viE '_30fps\.mp4' | head -n 5
     rm -f "$tmp"
     exit 1
   fi
@@ -37,9 +36,8 @@ chunks="$(grep -oE 'assets/[A-Za-z0-9._-]+\.js' "$entry_body" | sort -u)"
 for chunk in "${entry_js#/}" $chunks; do
   ctmp="$(mktemp)"
   curl -sfL "https://www.gurdharam.com/${chunk}" > "$ctmp"
-  if grep -niE "$PATTERN" "$ctmp" | grep -viE '_30fps\.mp4|125 fps is not supported'; then
+  if grep -oiE "$PATTERN" "$ctmp" | grep -viE '^(30fps|125 fps)$'; then
     echo "FAIL: Banned claim in live JS chunk /${chunk}"
-    grep -niE "$PATTERN" "$ctmp" | grep -viE '_30fps\.mp4|125 fps is not supported' | head -n 5
     rm -f "$ctmp" "$entry_body"
     exit 1
   fi
