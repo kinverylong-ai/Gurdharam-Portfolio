@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>by GURDHARAM — Blog</title>
+  <id>https://www.gurdharam.com/blog</id>
+  <link href="https://www.gurdharam.com/feed.xml" rel="self"/>
+  <link href="https://www.gurdharam.com/blog"/>
+  <updated>2026-12-14T22:30:00+05:30</updated>
+  <author><name>Gurdharam Jeet Singh</name></author>
+  <entry>
+    <title>Gurdharam Jeet Singh and Manveer Singh: Studio Identities</title>
+    <id>https://www.gurdharam.com/blog/founders-identities-gurdharam-manveer</id>
+    <link href="https://www.gurdharam.com/blog/founders-identities-gurdharam-manveer"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Gurdharam Enterprise is led from Bathinda and Sri Muktsar Sahib, Punjab by founder Gurdharam Jeet Singh, a Full-Stack and AI Systems Engineer, alongside co-founder Manveer Singh, Head of Growth and Creative Direction. Both study at Baba Farid Group of Institutions (BFGI, Deon, Bathinda) while shipping production client systems.</summary>
+    <category term="Team &amp; Identity"/>
+  </entry>
+  <entry>
+    <title>DoodHisaab offline dairy ledger built with Flutter</title>
+    <id>https://www.gurdharam.com/blog/doodhisaab-offline-dairy-ledger</id>
+    <link href="https://www.gurdharam.com/blog/doodhisaab-offline-dairy-ledger"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>DoodHisaab is an offline-first dairy bookkeeping design built around Flutter, Dart, Riverpod, and local SQLite in WAL mode. We planned FAT and SNF pricing slabs, local PDF receipts for WhatsApp sharing, and CSV exports so milk collection centers record entries inside tin-roof sheds without cellular coverage or lock errors.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>Fasal Doctor offline crop scanner architecture notes</title>
+    <id>https://www.gurdharam.com/blog/fasal-doctor-offline-crop-disease-app</id>
+    <link href="https://www.gurdharam.com/blog/fasal-doctor-offline-crop-disease-app"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Fasal Doctor is an offline mobile crop-disease screening concept captured in a local 24.3 KB patent PDF generator script and architecture draft. We specified MobileNetV2, INT8 TensorFlow Lite, a Flutter background Isolate, Android NNAPI delegation, and local PAU chemical advisory lookups, while flagging every unbenchmarked accuracy claim clearly.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>NEOVRIT 3D digital twin audit and 58.85 MB GLB cost</title>
+    <id>https://www.gurdharam.com/blog/neovrit-webgl-digital-twin</id>
+    <link href="https://www.gurdharam.com/blog/neovrit-webgl-digital-twin"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>NEOVRIT is a static single-page 3D simulation showcase built with Three.js r128, GLTFLoader, GSAP 3.12.5, Lenis 1.1.14, and Supabase lead capture. Our repo audit found 5 GLB assets totaling 58.85 MB, including a byte-identical 18.17 MB duplicate drone file, zero Draco compression, no Web Workers, and no webglcontextlost recovery handler.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>TakeMyInterview offline voice loop and doc gaps</title>
+    <id>https://www.gurdharam.com/blog/takemyinterview-ai-mock-interviews</id>
+    <link href="https://www.gurdharam.com/blog/takemyinterview-ai-mock-interviews"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>TakeMyInterview documents an offline voice-to-voice mock interviewer combining 16 kHz PCM capture, Whisper C++ transcription, a local 70B LLM over vLLM, and Piper neural TTS with STAR scoring. Our audit flags three gaps honestly: no local source repo or GitHub link, contradictory Llama versus Qwen docs, and unbenchmarked latency targets.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>Kirat Interior local SEO on Express 5 and MongoDB</title>
+    <id>https://www.gurdharam.com/blog/kirat-interior-local-seo-express</id>
+    <link href="https://www.gurdharam.com/blog/kirat-interior-local-seo-express"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Kirat Interior runs on vanilla HTML, inline CSS and JavaScript, Express 5.2.1, and Mongoose 9.6.2 serverless routes with zero build step. It ships three generated Bathinda and Punjab SEO pages, HomeAndConstructionBusiness JSON-LD, sitemap.xml, and llms.txt, while our audit flags a static X-Admin-Auth header needing proper token verification.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>BioPrac WebGL fog site audit and tracker check</title>
+    <id>https://www.gurdharam.com/blog/bioprac-precision-health-webgl</id>
+    <link href="https://www.gurdharam.com/blog/bioprac-precision-health-webgl"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>BioPrac is a static Webflow export deployed on Vercel with VANTA.FOG WebGL shading, GSAP, Lenis, and SplitType. Our audit confirmed zero active third-party tracking scripts, correcting earlier lightweight claims by measuring 1,087.0 KB total JS, 631.1 KB for three.min.js alone, a 2.5 MB hero video, and 77.9 KB leftover CSS.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>Branders Next.js export audit and 5.59 MB chunks</title>
+    <id>https://www.gurdharam.com/blog/branders-bespoke-automotive-showcase</id>
+    <link href="https://www.gurdharam.com/blog/branders-bespoke-automotive-showcase"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Branders is a static Next.js automotive showcase hosting seven custom build pages plus a Range Rover D300 stock listing, backed by 84 _next chunks totaling 5.59 MB and Lenis plus GSAP motion. Our audit uncovered unreferenced Three.js and gel_shader.js files in the root, stale /branders/ prefixes, and zero WhatsApp links.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>Solum Minerals procedural 3D tablet and asset debt</title>
+    <id>https://www.gurdharam.com/blog/solum-minerals-3d-bio-fertilizer</id>
+    <link href="https://www.gurdharam.com/blog/solum-minerals-3d-bio-fertilizer"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Solum Minerals is a static HTML bio-agritech showcase featuring a 27.6 KB procedural Three.js bio-carbon tablet with a 2D isometric canvas fallback, a 5-bar Skiper9 preloader, Splide carousels, and three product lines including ElevateFeed. Our audit flagged 210.23 MB of unpruned frame folders and seven Coming Soon stub routes.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>Dream Heights Bathinda site audit without fake 3D</title>
+    <id>https://www.gurdharam.com/blog/dream-heights-luxury-residences-bathinda</id>
+    <link href="https://www.gurdharam.com/blog/dream-heights-luxury-residences-bathinda"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Dream Heights Bathinda is a static HTML real-estate showcase built with Barba.js, GSAP, Lenis, Lottie, and eight looping videos inside a 284.55 MB video folder. Day and night switching runs on CSS .is-day and .is-night rules, paired with ApartmentComplex JSON-LD. Zero Three.js, React, floorplan pins, or RERA disclosures exist.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>EduCore college ERP with 206 endpoints and failover</title>
+    <id>https://www.gurdharam.com/blog/educore-college-erp</id>
+    <link href="https://www.gurdharam.com/blog/educore-college-erp"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>EduCore is a multi-tenant college ERP pairing React 19, Vite 6, and Tailwind CSS 4 with an Express 4.21 TypeScript backend. Live code spans 24 route modules, 25 mounts, 206 endpoints, 10 roles, and Postgres to MariaDB to sql.js failover, while our Oct 20 snapshot candidly flags 5 role UI failures.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>CBSE and PSEB multi-school ERP on Frappe 15</title>
+    <id>https://www.gurdharam.com/blog/cbse-pseb-multi-school-frappe-erp</id>
+    <link href="https://www.gurdharam.com/blog/cbse-pseb-multi-school-frappe-erp"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Built on Frappe 15.91.3, ERPNext 15.91.3, and Education 15.5.3, our multi-school ERP isolates three CBSE and PSEB campuses using 15 custom DocTypes and 17 permission_query_conditions. Round 9 automated UAT passed 453 of 453 checks with zero HTTP 500s, covering PEN, APAAR, UDISE+, fees, grading, and transfer certificates.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>KhetiConnect offline booking queue on Next.js 15</title>
+    <id>https://www.gurdharam.com/blog/kheticonnect-offline-agritech-platform</id>
+    <link href="https://www.gurdharam.com/blog/kheticonnect-offline-agritech-platform"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>KhetiConnect is a Next.js 15.3.0 farm-machine booking and village demand-pooling app for Punjab farmers. It pairs 12 isolated PostgreSQL tables and 22 explicit indexes (including bookings_no_double_idx) with an IndexedDB FIFO offline queue, Edge WebCrypto auth, daily backups, and Punjabi-first trilingual routing across pa, hi, and en.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>Giggling Care Club cleanroom Blocksy rebrand audit</title>
+    <id>https://www.gurdharam.com/blog/giggling-care-club-school-platform</id>
+    <link href="https://www.gurdharam.com/blog/giggling-care-club-school-platform"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Giggling Care Club is a static HTML/CSS/JS cleanroom rebrand of a WordPress Blocksy preschool site covering 13 rendered routes. Our Nov 18 audit recorded HTTP 200, 237 loaded assets, zero console errors, and working mock form submission, while flagging zero meta descriptions and two broken images still requiring fixes.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>DPDP-Compliant Air-Gapped 70B Legal LLM Architecture</title>
+    <id>https://www.gurdharam.com/blog/dpdp-air-gapped-legal-llm</id>
+    <link href="https://www.gurdharam.com/blog/dpdp-air-gapped-legal-llm"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>An air-gapped legal LLM runs quantized 70B open-weights models such as Qwen 2.5 70B or Llama 3.3 70B solely on office GPUs bound to loopback networking. With zero outbound HTTP traffic, Indian law firms keep confidential briefs, NDAs, and client records off external cloud processors under DPDP Act 2023.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>Bilingual WhatsApp AI Admission Bot for Punjab Colleges</title>
+    <id>https://www.gurdharam.com/blog/ai-college-admission-bot-punjab</id>
+    <link href="https://www.gurdharam.com/blog/ai-college-admission-bot-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A bilingual college admission bot connects Meta WhatsApp Business Cloud API v19.0 to a Node.js and TypeScript webhook that parses English, Gurmukhi Punjabi, and Hinglish messages. It verifies 12th or graduation marksheets via OCR, checks Punjab Government scholarship rules, sends UPI fee links, and syncs leads into campus ERPs.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>Sarvam Indic Voice AI Over 8 kHz Indian PSTN Lines</title>
+    <id>https://www.gurdharam.com/blog/sarvam-indic-voice-ai-telephony</id>
+    <link href="https://www.gurdharam.com/blog/sarvam-indic-voice-ai-telephony"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A Sarvam Indic voice AI telephony agent streams 8 kHz mu-law PSTN calls over Exotel WebSockets into a Pipecat pipeline. It pairs DeepFilterNet noise suppression and Silero VAD with Sarvam Saaras STT, a local Qwen2.5-70B model on vLLM, and Sarvam Bulbul TTS to keep phone turns well below 800 ms.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>Quantizing 70B LLMs on Local GPUs With Offline MCP</title>
+    <id>https://www.gurdharam.com/blog/local-gpu-llm-quantization-mcp</id>
+    <link href="https://www.gurdharam.com/blog/local-gpu-llm-quantization-mcp"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Local GPU LLM quantization compresses 16-bit open-weights models into 4-bit AWQ or GGUF Q4_K_M formats so 14B, 32B, and 70B models fit inside 12 GB to 48 GB workstation VRAM. Paired with vLLM v0.6+ and a local TypeScript MCP server over stdio, teams query Indian statutes offline with zero cloud API exposure.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>13-Phase Automated Video Fleet on GitHub Actions</title>
+    <id>https://www.gurdharam.com/blog/github-actions-1080p60-video-pipeline</id>
+    <link href="https://www.gurdharam.com/blog/github-actions-1080p60-video-pipeline"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>yt-auto is a 13-phase automated video pipeline producing 15 Shorts daily plus 1 rotating weekly long-form video across 5 YouTube channels. It combines topic grounding, Gemini or Kokoro TTS, footage-first B-roll, 16 motion templates, chunked FFmpeg assembly (45.8 dB min PSNR parity), and strict pre-upload quality gates.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>Multimodal Judge AI Gate: Blocking Broken Video Uploads</title>
+    <id>https://www.gurdharam.com/blog/multimodal-judge-ai-video-quality-gate</id>
+    <link href="https://www.gurdharam.com/blog/multimodal-judge-ai-video-quality-gate"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A multimodal Judge AI quality gate blocks defective autonomous videos before YouTube API upload. It chains a deterministic FFmpeg blackdetect=d=0.8:pix_th=0.10 and silence scan ahead of a 4x25-point Gemini vision rubric requiring at least 85/100 overall and 72 per segment before publishing.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>WhatsApp AI Booking Agents for Indian Clinics</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-ai-agents-healthcare-india</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-ai-agents-healthcare-india"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A healthcare WhatsApp AI agent connects clinics directly to the official Meta Cloud API via a self-hosted Node.js webhook or n8n container. It handles late-night triage queries using empathy-first logic trees, returns 3 live calendar slots with write-locked reservation, and stores patient details in encrypted SQLite.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>Meta WhatsApp HMAC Webhook &amp; CP System Production Notes</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-cloud-api-hmac-webhook</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-cloud-api-hmac-webhook"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A hardened Meta WhatsApp Cloud API webhook verifies X-Hub-Signature-256 via HMAC-SHA256 and crypto.timingSafeEqual, deduplicates retries in Redis for 60 seconds, returns HTTP 200 in 85 ms, and dispatches outbound messages direct-first with approved template fallback on Meta error 131047 outside the 24-hour window.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>Static Prerendered React on Edge CDNs vs Shared Hosting</title>
+    <id>https://www.gurdharam.com/blog/static-prerendered-react-edge-cdn</id>
+    <link href="https://www.gurdharam.com/blog/static-prerendered-react-edge-cdn"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Static prerendered React compiles React views into plain HTML at build time via prerender.js and serves them from global Edge CDN nodes. Indian businesses skip database runtime overhead, eliminate ₹1,500 to ₹3,000 monthly builder bills, cut plugin security exposure, and ship crawler-ready JSON-LD and XML sitemaps.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>Three.js Mobile DPR Clamping &amp; Spatial Twin Discipline</title>
+    <id>https://www.gurdharam.com/blog/threejs-mobile-dpr-optimization</id>
+    <link href="https://www.gurdharam.com/blog/threejs-mobile-dpr-optimization"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Three.js mobile DPR optimization prevents flagship smartphones with devicePixelRatio 3.0 or higher from shading 9x the baseline pixel count. Clamping pixel ratio between 1.5 and 2.0, pausing requestAnimationFrame offscreen via IntersectionObserver, disabling mobile bloom, and batching InstancedMesh draw calls keeps WebGL scenes thermally manageable.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>AudioWorklet + Silero VAD Barge-In (Not WebRTC)</title>
+    <id>https://www.gurdharam.com/blog/webrtc-audioworklet-silero-vad</id>
+    <link href="https://www.gurdharam.com/blog/webrtc-audioworklet-silero-vad"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>This browser voice AI architecture captures 16 kHz mono Int16 PCM inside a dedicated AudioWorkletProcessor thread (128-sample quanta), forwards transferable buffers to a Web Worker running a 2.4 MB quantized Silero VAD ONNX model, and sends a 0xFF cancel byte over WebSocket on barge-in within 35 ms of speech detection.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>Website Development Cost in India (2026 Buyer Guide)</title>
+    <id>https://www.gurdharam.com/blog/website-development-cost-india</id>
+    <link href="https://www.gurdharam.com/blog/website-development-cost-india"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Website development cost in India spans ₹5,000–20,000 one-time for custom static or interactive builds, versus ₹1,500–3,000 per month on SaaS builders like Wix or Shopify. Total three-year spend depends on hosting runtime, plugin upkeep, media weight, and whether you own exported source code outright.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot Cost in India: ₹2,000 Direct vs SaaS</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-cost-india</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-cost-india"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>WhatsApp bot cost in India has two separate parts: software setup and Meta conversation fees. We build direct Meta Cloud API bots at ₹2,000 one-time with zero monthly seat fees, leaving only raw Meta telecom charges (roughly ₹0.30–₹0.72 per billable message after free service volume) instead of ₹2,500–15,000/mo SaaS tools.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>AI Content Creation Cost in India (₹5,000/mo Fleet)</title>
+    <id>https://www.gurdharam.com/blog/ai-content-creation-service-india</id>
+    <link href="https://www.gurdharam.com/blog/ai-content-creation-service-india"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>An AI content creation service in India starts at ₹5,000 per month for automated short-form video scripting, voiceover, captions, editing, and quality gating. Instead of unverified clips, reliable pipelines block black frames with FFmpeg and score finished renders via Multimodal Judge AI at 85/100 or higher before publishing.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>SEO &amp; GEO Cost in India: ₹2,500 Audit to AI Citations</title>
+    <id>https://www.gurdharam.com/blog/seo-geo-growth-india</id>
+    <link href="https://www.gurdharam.com/blog/seo-geo-growth-india"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Technical SEO and Generative Engine Optimization (GEO) cost ₹2,500 for a foundational site setup in India, compared with ₹15,000–50,000/mo agency retainers focused on blog volume. Effective GEO pairs crawlable HTML, RFC 9309 robots.txt, llms.txt, flat @graph JSON-LD schema, hreflang tags, and zero orphan pages so search engines and AI answers parse facts cleanly.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>Frappe ERPNext Implementation Cost in India (₹7,500)</title>
+    <id>https://www.gurdharam.com/blog/frappe-erpnext-implementation-cost</id>
+    <link href="https://www.gurdharam.com/blog/frappe-erpnext-implementation-cost"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Frappe and ERPNext implementation in India starts at ₹7,500 one-time for core setup of GST invoicing, stock ledgers, and role permissions on self-hosted Frappe 15.91.3 / ERPNext 15.91.3. Unlike per-seat cloud ERPs charging ₹500–2,000 per user monthly, you pay zero software license fees and only cover your own server hosting.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>School &amp; College ERP Pricing: ₹5/Student Guide (2026)</title>
+    <id>https://www.gurdharam.com/blog/school-college-erp-per-student-pricing</id>
+    <link href="https://www.gurdharam.com/blog/school-college-erp-per-student-pricing"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>School and college ERP pricing in India commonly runs ₹5/student on lean deployments versus ₹15–60/student/month on legacy SaaS portals. Pick based on institution type: EduCore targets colleges with 206 Express endpoints and 10 roles, while our CBSE/PSEB Frappe app handles multi-school isolation across 15 DocTypes with PEN, APAAR, and UDISE+ fields.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>GST Billing Software Cost India: ₹5,000 Custom vs SaaS</title>
+    <id>https://www.gurdharam.com/blog/gst-billing-software-small-business</id>
+    <link href="https://www.gurdharam.com/blog/gst-billing-software-small-business"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Custom GST billing software for Indian small businesses costs ₹5,000 one-time in our invoicing tier, eliminating ₹3,000–12,000/yr SaaS renewals. Worthwhile systems calculate HSN/SAC tax splits (CGST/SGST vs IGST), update stock ledgers atomically, export clean Tally-ready CSVs, and send PDF receipts straight to customers on WhatsApp.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>Custom App Development Cost India: ₹5,000–20,000 Guide</title>
+    <id>https://www.gurdharam.com/blog/custom-business-app-development-cost</id>
+    <link href="https://www.gurdharam.com/blog/custom-business-app-development-cost"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Custom business app development in India sits at ₹5,000–20,000 on our focused MVP tier, split across two proven architectures: Next.js 15 PWAs backed by IndexedDB and PostgreSQL for fast browser reach, or Flutter offline-first Android apps using local SQLite WAL storage and on-device inference where rural connectivity drops out.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>Security &amp; Code Audit Checklist (₹5,000 + Real Bugs)</title>
+    <id>https://www.gurdharam.com/blog/security-code-audit-checklist</id>
+    <link href="https://www.gurdharam.com/blog/security-code-audit-checklist"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A focused security and code audit in India costs ₹5,000 for startups, agencies, and SMB apps before launch. Rather than noisy automated PDF dumps, a worthwhile audit checks authentication, HMAC webhook verification, secret hygiene, deploy ignore files, static headers, and doc-to-code drift with concrete file-and-line remediation steps.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>CP System B2B WhatsApp Sales Bot Case Study</title>
+    <id>https://www.gurdharam.com/blog/cp-system-b2b-whatsapp-sales-bot</id>
+    <link href="https://www.gurdharam.com/blog/cp-system-b2b-whatsapp-sales-bot"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>The CP System WhatsApp bot serves +91 97792 20581 for Cool &amp; Pure System in Sri Muktsar Sahib, Punjab. Built on Express, PM2, Caddy HTTPS, and an Oracle Cloud Always Free VPS, it handles Hinglish, Malwai Punjabi, and English leads using [[SPLIT]] bubbles, Groq-to-Mistral fallback, and strict chiller-only pricing rules.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>5-Channel YouTube Automation Fleet: 1,809+ Shorts</title>
+    <id>https://www.gurdharam.com/blog/youtube-automation-fleet-5-channels</id>
+    <link href="https://www.gurdharam.com/blog/youtube-automation-fleet-5-channels"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Our yt-auto fleet operates five specialized YouTube channels totaling 1,809+ Shorts across science, nature, history, engineering, and business. In the December 14, 2026 V13.65 six-day audit, 142 runs produced 47 uploads, with 37 of 47 passing Judge AI on round one at a 92/100 median score.</summary>
+    <category term="Case Study"/>
+  </entry>
+  <entry>
+    <title>Web Development Punjab: Bathinda, Muktsar, Ludhiana</title>
+    <id>https://www.gurdharam.com/blog/web-development-punjab-bathinda-muktsar</id>
+    <link href="https://www.gurdharam.com/blog/web-development-punjab-bathinda-muktsar"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Businesses across Bathinda, Sri Muktsar Sahib, Ludhiana, and Chandigarh can skip overpriced agencies by scoping fixed-price systems: ₹5,000-20,000 custom websites, ₹2,000 direct Meta WhatsApp bots, ₹2,500 SEO/GEO audits, and ₹5/student education ERPs. Local builds include Kirat Interior, Dream Heights, EduCore, DoodHisaab, and KhetiConnect.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>Custom ERP vs SaaS ROI for Indian SMEs (3-Year Math)</title>
+    <id>https://www.gurdharam.com/blog/custom-erp-vs-saas-roi-indian-smes</id>
+    <link href="https://www.gurdharam.com/blog/custom-erp-vs-saas-roi-indian-smes"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Over 36 months, ₹3,000-15,000/month SaaS tools cost Indian SMEs ₹1,08,000 to ₹5,40,000 before seat add-ons. A ₹7,500 core Frappe/ERPNext setup on a ₹1,500-3,500/month VPS totals ₹61,500 to ₹1,33,500, but only saves money if you budget honestly for backups, TLS updates, upgrades, and internal ops ownership.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>Meta WhatsApp Business Verification Guide (India MSME)</title>
+    <id>https://www.gurdharam.com/blog/meta-whatsapp-business-verification-india</id>
+    <link href="https://www.gurdharam.com/blog/meta-whatsapp-business-verification-india"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Indian MSMEs can pass Meta WhatsApp Business Verification quickly when public Udyam records, phone OTP lines, and live legal pages match exactly. Using Gurdharam (UDYAM-PB-03-0079744), we compare Gu&#x27;s instant December 5, 2026 verification and TIER_250 launch against Edu Fun Learning&#x27;s portfolio restriction and appeal lessons.</summary>
+    <category term="Guide"/>
+  </entry>
+  <entry>
+    <title>Next.js vs Express 5 vs Cleanroom WordPress Audit</title>
+    <id>https://www.gurdharam.com/blog/nextjs-vs-express-vs-cleanroom-wordpress</id>
+    <link href="https://www.gurdharam.com/blog/nextjs-vs-express-vs-cleanroom-wordpress"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Comparing three shipped repos shows real trade-offs beyond framework slogans. Branders exports 84 Next.js chunks totaling 5.59 MB with unreferenced shader files; Kirat Interior ships vanilla HTML/CSS/JS over Express 5 and Mongoose 9 with zero build step; Giggling Care Club mirrors 13 Blocksy routes and 237 assets with zero meta descriptions.</summary>
+    <category term="Engineering"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Jewelry Stores: Live Gold Rates &amp; VIP</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-jewelry-stores</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-jewelry-stores"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A jewelry showroom WhatsApp bot connects directly to Meta Cloud API (₹2,000 one-time setup) to answer daily 18k, 22k, and 24k gold and silver rate queries, share BIS HUID compliance links, display bridal ornament carousels, and schedule private showroom lounge visits without monthly SaaS seat fees.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Coaching &amp; IELTS Institutes</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-coaching-institutes</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-coaching-institutes"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A coaching institute WhatsApp bot wires directly into Meta Cloud API (₹2,000 base setup) to qualify IELTS, NEET, and JEE inquiries in English, Punjabi, and Hinglish around the clock. It dispatches syllabus PDFs, checks scholarship tiers, schedules demo classes, and syncs leads without monthly SaaS fees.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Clinics &amp; Hospitals: OPD Booking</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-clinics-hospitals</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-clinics-hospitals"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A clinic and hospital WhatsApp booking bot connects directly to Meta Cloud API (₹2,000 setup) to check doctor rosters, issue digital OPD tokens, and send location pins plus prep instructions automatically. Write-locked slot reservations prevent double-bookings while eliminating ₹3,000-12,000/mo SaaS middlemen.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Salons &amp; Spas: Stylist Booking</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-salons-spas</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-salons-spas"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A salon and luxury spa WhatsApp bot links Meta Cloud API (₹2,000 setup) to stylist calendars and visual rate cards. Clients browse Hair, Skin, Bridal, and Spa categories inside interactive WhatsApp lists, pick preferred artists, and lock weekend slots automatically with transparent pricing and policy disclosures.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Real Estate: RERA &amp; Site Visits</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-real-estate</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-real-estate"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A real estate WhatsApp bot connects Click-to-WhatsApp Meta ads directly to Meta Cloud API (₹2,000 base setup) to qualify buyer budget, unit preference, and locality before sending Punjab RERA Section 11(2) layout plans and 4K video tours, then scheduling site visits with sales leadership.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Malls &amp; Retail Plazas: Directory AI</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-malls-retail</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-malls-retail"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A shopping mall and retail plaza WhatsApp bot connects QR standees at entrances and escalators directly to Meta Cloud API (₹2,000 base setup). Shoppers query store floors, food courts, cinema showtimes, and parking zones instantly while opting in cleanly under Indian TCCCPR commercial messaging rules.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Gyms &amp; Fitness: UPI Renewals</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-gyms-fitness</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-gyms-fitness"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A gym and fitness center WhatsApp bot connects directly to Meta Cloud API (₹2,000 setup) to send membership expiry alerts 3 days ahead of due dates, generate tokenized UPI payment links, issue digital entry passes via webhook verification, and handle personal trainer slot scheduling automatically.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Restaurants: 0% Commission Orders</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-restaurants-cafes</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-restaurants-cafes"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A restaurant and cafe WhatsApp bot links directly to Meta Cloud API (₹2,000 setup) to replace missed rush-hour phone calls and 25% to 35% aggregator delivery commissions. Diners browse FSSAI-compliant PDF menus, reserve evening tables, and place direct takeaway orders synced to kitchen KOT printers.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Travel Agencies: Instant Itineraries</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-travel-agencies</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-travel-agencies"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A travel and tour agency WhatsApp bot connects directly to Meta Cloud API (₹2,000 setup) to match holiday inquiries against destination packages, dispatch branded itinerary PDFs and country visa document checklists in under 30 seconds, and escalate confirmed departure dates to senior consultants.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Wedding Planners &amp; Banquet Halls</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-wedding-planners</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-wedding-planners"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A wedding planner and banquet hall WhatsApp bot links Meta Cloud API (₹2,000 setup) to your resort date ledger and catering brochures. Families checking auspicious marriage dates get instant morning/evening hall availability, 4K decor galleries, and transparent per-plate pricing instead of waiting days for callbacks.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Furniture &amp; Interior Showrooms</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-furniture-showrooms</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-furniture-showrooms"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A furniture showroom and interior studio WhatsApp bot connects directly to Meta Cloud API (₹2,000 setup) to share sofa, bed, and wardrobe carousels, wood warranty details, and custom room-dimension quote intake before guiding homeowners to the showroom with direct Google Maps pins.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>WhatsApp Bot for Car Dealerships &amp; Service Centers</title>
+    <id>https://www.gurdharam.com/blog/whatsapp-bot-automobile-dealerships</id>
+    <link href="https://www.gurdharam.com/blog/whatsapp-bot-automobile-dealerships"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>An automobile dealership and service center WhatsApp bot connects Meta Cloud API (₹2,000 setup) to your variant rate card and workshop calendar. Buyers receive instant ex-showroom, state RTO, and insurance quotes and book test drives, while existing owners schedule periodic oil changes and receive insurance alerts automatically.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Coaching &amp; IELTS Video Automation: Daily 1080p Reels</title>
+    <id>https://www.gurdharam.com/blog/social-media-automation-coaching-institutes</id>
+    <link href="https://www.gurdharam.com/blog/social-media-automation-coaching-institutes"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>An automated video generation engine for coaching and IELTS institutes (₹5,000/mo tier) pulls daily vocabulary words, cue-card prompts, or exam formulas from your syllabus feed, renders 1080p60 vertical Reels in Remotion and FFmpeg, adds voiceover and kinetic captions, and publishes automatically across Instagram, YouTube Shorts, and Facebook.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Jewelry Video Automation: Daily Gold Rate Reels</title>
+    <id>https://www.gurdharam.com/blog/social-media-automation-jewelry-brands</id>
+    <link href="https://www.gurdharam.com/blog/social-media-automation-jewelry-brands"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A jewelry brand video automation pipeline (₹5,000/mo tier) reads your daily 22k and 24k bullion sheet and fresh ornament photos, renders 1080p60 vertical Reels with metallic motion typography and BIS hallmark badges via Remotion and FFmpeg, and publishes directly to Instagram and Facebook every morning before showroom opening.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Real Estate Property Reels Automation: Walkthroughs</title>
+    <id>https://www.gurdharam.com/blog/social-media-automation-real-estate</id>
+    <link href="https://www.gurdharam.com/blog/social-media-automation-real-estate"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A real estate video automation pipeline (₹5,000/mo tier) converts raw site photos and floor plans into smooth 1080p60 Ken Burns walkthrough reels using Remotion and FFmpeg. Every reel embeds carpet-area callouts, Punjab RERA ID watermarks, voice narration, and music before publishing across Instagram, Facebook, and YouTube Shorts.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Jewelry Website Design: Interactive 3D &amp; Gold Rates</title>
+    <id>https://www.gurdharam.com/blog/website-design-jewelry-showrooms</id>
+    <link href="https://www.gurdharam.com/blog/website-design-jewelry-showrooms"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A custom jewelry showroom website (₹5,000-20,000 one-time build) pairs pre-rendered React static pages with compressed GLB Three.js ring and pendant viewers, live 22k and 24k gold rate widgets, BIS hallmark disclosures, and one-click WhatsApp SKU deep links without WordPress plugin bloat.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Coaching Website Design: IELTS Results &amp; Local SEO</title>
+    <id>https://www.gurdharam.com/blog/website-design-coaching-institutes</id>
+    <link href="https://www.gurdharam.com/blog/website-design-coaching-institutes"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A coaching and IELTS institute website (₹5,000-20,000 one-time) compiles React course pages into static edge-CDN HTML with EducationalOrganization schema, verified band-score showcases, fast CDN syllabus PDF downloads, and direct WhatsApp demo booking hooks to capture local city searches cleanly without plugin bloat.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Clinic &amp; Doctor Website Design: OPD Booking &amp; Trust</title>
+    <id>https://www.gurdharam.com/blog/website-design-clinic-websites</id>
+    <link href="https://www.gurdharam.com/blog/website-design-clinic-websites"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A custom doctor and clinic website (₹5,000-20,000 one-time) presents verified MBBS, MD, or MDS credentials with MedicalSpecialty JSON-LD, embeds clinic Google Maps locations and patient reviews, and connects senior-friendly mobile booking buttons straight to reception WhatsApp calendars without monthly template fees.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Mall &amp; Retail Web Design: Directory &amp; Leasing</title>
+    <id>https://www.gurdharam.com/blog/website-design-mall-retail</id>
+    <link href="https://www.gurdharam.com/blog/website-design-mall-retail"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A custom shopping mall and retail plaza website (₹5,000-20,000 one-time) combines a client-side searchable brand directory, live cinema and weekend event schedules, and a commercial leasing portal with downloadable floor plans under WCAG 2.1 accessibility standards to convert both shoppers and prospective retail tenants.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Furniture &amp; Interior Website Design: Local SEO Proof</title>
+    <id>https://www.gurdharam.com/blog/website-design-furniture-interior</id>
+    <link href="https://www.gurdharam.com/blog/website-design-furniture-interior"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A furniture showroom and interior designer website (₹5,000-20,000) combines fast room finish galleries, BIS IS 303/710 wood grade disclosures, dedicated city SEO routes with HomeAndConstructionBusiness schema, and direct WhatsApp dimension quote routing, proven locally through our Express 5 + Mongoose 9 Kirat Interior architecture.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Real Estate 3D Website Design: Interactive Towers</title>
+    <id>https://www.gurdharam.com/blog/website-design-real-estate-builders</id>
+    <link href="https://www.gurdharam.com/blog/website-design-real-estate-builders"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>A custom real estate builder website (₹5,000-20,000) combines fast static pre-rendered HTML with optional compressed Three.js tower viewers, Day/Night facade toggles, mandatory Punjab RERA Section 11(2) certificate links, and VIP site-tour WhatsApp modals built cleanly without slow WordPress templates or fake feature claims.</summary>
+    <category term="Industry Solution"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Bathinda | Custom Sites, Bots &amp; Apps</title>
+    <id>https://www.gurdharam.com/blog/web-developer-bathinda-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-bathinda-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Gurdharam Enterprise operates directly out of Bathinda (BFGI Deon campus) and Sri Muktsar Sahib, delivering ₹5,000-20,000 custom websites, ₹2,000 Meta Cloud API WhatsApp bots, ₹2,500 local SEO audits, and ₹5/student education ERPs across Model Town, 100 Feet Road, Mall Road, and Bathinda Cantt.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Malout | Agritech Apps &amp; E-Commerce</title>
+    <id>https://www.gurdharam.com/blog/web-developer-malout-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-malout-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Serving Malout directly from neighboring Sri Muktsar Sahib and Bathinda, Gurdharam Enterprise delivers ₹5,000-20,000 pre-rendered React websites, offline SQLite Flutter mobile apps, and ₹2,000 Meta Cloud API WhatsApp bots for traders, mandis, clinics, and retailers across GT Road, Bathinda Road, and Main Bazaar.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Kotkapura | React Sites &amp; GEO SEO</title>
+    <id>https://www.gurdharam.com/blog/web-developer-kotkapura-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-kotkapura-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Just 25 km from Kotkapura, Gurdharam Enterprise builds ₹5,000-20,000 static React websites, ₹2,000 Meta Cloud API WhatsApp bots, and ₹2,500 local GEO SEO audits across Batti Chowk, Moga Road, Jaitu Road, Railway Road, and Kukreja Complex, eliminating vulnerable WordPress plugin upkeep and slow shared hosting.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Faridkot | Clinic Sites &amp; Bots</title>
+    <id>https://www.gurdharam.com/blog/web-developer-faridkot-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-faridkot-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Serving Faridkot around Guru Gobind Singh Medical College, Circular Road, and Jubilee Cinema Chowk, Gurdharam Enterprise delivers ₹5,000-20,000 medical clinic and institution websites, ₹2,000 NMC-aligned WhatsApp OPD scheduling bots, and ₹5/student Frappe school ERPs with transparent source ownership and zero monthly agency retainers.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Ludhiana | WebGL, ERPs &amp; Bots</title>
+    <id>https://www.gurdharam.com/blog/web-developer-ludhiana-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-ludhiana-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Serving Ludhiana&#x27;s industrial exporters and flagship retail hubs across Ferozepur Road, Focal Point, Model Town, Sarabha Nagar, and Ghumar Mandi, Gurdharam Enterprise delivers ₹5,000-20,000 custom WebGL/React catalogs, ₹7,500 core Frappe ERPNext setups, and ₹2,000 Meta Cloud API WhatsApp sales bots without agency markups.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Chandigarh | WebGL, Voice AI &amp; SaaS</title>
+    <id>https://www.gurdharam.com/blog/web-developer-chandigarh-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-chandigarh-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Serving Chandigarh across Rajiv Gandhi IT Park, Sector 17, Sector 35, Sector 8/9, and Elante zones, Gurdharam Enterprise delivers ₹5,000-20,000 Next.js and Three.js web apps, Sarvam AI plus Exotel PSTN voice callers, ₹2,000 Meta Cloud API bots, and ₹5,000 code security audits without big-city agency retainers.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Mohali | SaaS, Flutter &amp; RERA Bots</title>
+    <id>https://www.gurdharam.com/blog/web-developer-mohali-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-mohali-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Serving Mohali across Phase 8B Industrial Area, IT City, Sector 62, Sector 70, JLPL, and Aerocity, Gurdharam Enterprise delivers ₹5,000-20,000 React, Next.js, and Flutter applications, ₹2,000 RERA-compliant WhatsApp property bots, and ₹5,000 security audits tailored to Mohali startups and real estate colonizers.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Jalandhar | Sports Export &amp; Clinic</title>
+    <id>https://www.gurdharam.com/blog/web-developer-jalandhar-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-jalandhar-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Serving Jalandhar across Model Town, BMC Chowk, Sports Market, Rama Mandi, and Urban Estate Phase 1 &amp; 2, Gurdharam Enterprise builds ₹5,000-20,000 export e-commerce catalogs, hospital appointment portals, ₹7,500 Frappe ERPNext manufacturing setups, and ₹2,000 direct Meta Cloud API WhatsApp bots.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Panchkula | Websites, SEO &amp; Bots</title>
+    <id>https://www.gurdharam.com/blog/web-developer-panchkula-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-panchkula-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Serving Panchkula across Sector 5, Sector 8 &amp; 9, Mansa Devi Complex (MDC), Sector 20, and Industrial Area Phase 1 &amp; 2, Gurdharam Enterprise delivers ₹5,000-20,000 pre-rendered React websites, ₹2,500 Tricity local GEO SEO audits, and ₹2,000 direct Meta Cloud API bots for clinics, salons, restaurants, and SMEs.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Abohar | Agritech, Mandi &amp; Retail</title>
+    <id>https://www.gurdharam.com/blog/web-developer-abohar-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-abohar-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Serving Abohar across Circular Road, Major Surinder Prasad Chowk, Gaushala Road, Nehru Park, and Hanumangarh Road, Gurdharam Enterprise delivers ₹5,000-20,000 pre-rendered websites, offline SQLite Flutter billing ledgers, and ₹2,000 Meta Cloud API WhatsApp bots tailored to Abohar&#x27;s kinnow orchards, mandis, and retail markets.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Firozpur | SSG Sites &amp; School ERPs</title>
+    <id>https://www.gurdharam.com/blog/web-developer-firozpur-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-firozpur-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Serving Firozpur across Firozpur Cantt, Mall Road, Baghi Road, Border Road, and Anaaj Mandi Area, Gurdharam Enterprise delivers ₹5,000-20,000 static SSG React websites built for fast 3G/4G mobile loads, ₹5/student Frappe school ERPs, and ₹2,000 direct Meta Cloud API WhatsApp bots with full code ownership.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>Web Developer in Sri Muktsar Sahib | Home Studio</title>
+    <id>https://www.gurdharam.com/blog/web-developer-sri-muktsar-sahib-punjab</id>
+    <link href="https://www.gurdharam.com/blog/web-developer-sri-muktsar-sahib-punjab"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Sri Muktsar Sahib is the home operational base of Gurdharam Enterprise alongside Bathinda, proven in production by Cool &amp; Pure System&#x27;s live B2B WhatsApp bot (+91 97792 20581). We deliver ₹5,000-20,000 websites, ₹2,000 direct Meta Cloud API bots, ₹5,000-20,000 offline apps, and ₹2,500 local GEO SEO audits.</summary>
+    <category term="Regional Hub"/>
+  </entry>
+  <entry>
+    <title>AI Voice Agents Telephony India: Sarvam &amp; Exotel</title>
+    <id>https://www.gurdharam.com/blog/ai-voice-agents-telephony-india</id>
+    <link href="https://www.gurdharam.com/blog/ai-voice-agents-telephony-india"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Streaming Indic voice AI telephony connects Exotel, Tata Tele, or Asterisk SIP trunks over 8 kHz WebSockets into Silero VAD, Sarvam Saaras STT, local or cloud LLMs, and Sarvam Bulbul TTS. Sub-second interruption handling and TRAI DLT header compliance automate support and qualification calls in Hinglish and Punjabi.</summary>
+    <category term="Solution Guide"/>
+  </entry>
+  <entry>
+    <title>Dairy Management App Flutter Guide: DoodHisaab</title>
+    <id>https://www.gurdharam.com/blog/dairy-management-app-flutter-guide</id>
+    <link href="https://www.gurdharam.com/blog/dairy-management-app-flutter-guide"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>An offline Flutter dairy management app (modeled on our DoodHisaab specification) uses Riverpod state and local SQLite in Write-Ahead Logging mode to calculate morning and evening FAT/SNF milk slabs, compile local PDF statements for WhatsApp sharing, and export CSVs without cellular signal or cloud SaaS fees.</summary>
+    <category term="Solution Guide"/>
+  </entry>
+  <entry>
+    <title>Crop Disease Detection App Architecture: Fasal Doctor</title>
+    <id>https://www.gurdharam.com/blog/crop-disease-detection-app-india</id>
+    <link href="https://www.gurdharam.com/blog/crop-disease-detection-app-india"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>An offline crop disease screening app architecture (captured in our 24.3 KB Fasal Doctor patent IDF script) pairs MobileNetV2 INT8 TensorFlow Lite inside a background Flutter Isolate with NNAPI acceleration and a strict &gt;85% confidence gate querying local SQLite PAU chemical advisories in Punjabi and English.</summary>
+    <category term="Solution Guide"/>
+  </entry>
+  <entry>
+    <title>Offline AI &amp; Edge Mobile App Development in India</title>
+    <id>https://www.gurdharam.com/blog/offline-ai-app-development-india</id>
+    <link href="https://www.gurdharam.com/blog/offline-ai-app-development-india"/>
+    <updated>2026-12-14T22:30:00+05:30</updated>
+    <summary>Offline-first app development in India ensures rural agritech, dairy, and healthcare tools operate reliably with zero cellular bars. Combining Flutter SQLite WAL storage, background Dart Isolates, Next.js IndexedDB FIFO replay queues (proven in KhetiConnect), and optional TFLite/ONNX inference avoids cloud timeouts and per-query API bills.</summary>
+    <category term="Solution Guide"/>
+  </entry>
+</feed>

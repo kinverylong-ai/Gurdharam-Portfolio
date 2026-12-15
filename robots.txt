@@ -1,0 +1,110 @@
+User-agent: *
+Disallow: /api/
+Disallow: /scratch/
+Disallow: /_orig_bak/
+Disallow: /site-media-export/
+Disallow: /gurdharam-video-production-kit/
+Disallow: /__q/
+Disallow: /google*
+Disallow: /b4f8e2a1c7d94e5f8a3b6c9d2e1f4a7b.txt
+Disallow: /nk4rh81h1zqdr5yvwrt8w9dtutjyhw9a.txt
+Disallow: /docs/
+Disallow: /*.txt
+Disallow: /*.zip
+Disallow: /404
+Disallow: /404.html
+Disallow: /feed.xml
+Disallow: /rss.xml
+Disallow: /llms.txt
+Disallow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /
+
+User-agent: AhrefsBot
+Disallow: /api/
+Disallow: /scratch/
+Disallow: /_orig_bak/
+Disallow: /site-media-export/
+Disallow: /gurdharam-video-production-kit/
+Disallow: /__q/
+Disallow: /google*
+Disallow: /b4f8e2a1c7d94e5f8a3b6c9d2e1f4a7b.txt
+Disallow: /nk4rh81h1zqdr5yvwrt8w9dtutjyhw9a.txt
+Disallow: /docs/
+Disallow: /*.txt
+Disallow: /*.zip
+Disallow: /404
+Disallow: /404.html
+Disallow: /feed.xml
+Disallow: /rss.xml
+Disallow: /llms.txt
+Disallow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /
+
+User-agent: Googlebot
+Disallow: /api/
+Disallow: /scratch/
+Disallow: /_orig_bak/
+Disallow: /site-media-export/
+Disallow: /gurdharam-video-production-kit/
+Disallow: /__q/
+Disallow: /google*
+Disallow: /b4f8e2a1c7d94e5f8a3b6c9d2e1f4a7b.txt
+Disallow: /nk4rh81h1zqdr5yvwrt8w9dtutjyhw9a.txt
+Disallow: /docs/
+Disallow: /*.txt
+Disallow: /*.zip
+Disallow: /404
+Disallow: /404.html
+Disallow: /feed.xml
+Disallow: /rss.xml
+Disallow: /llms.txt
+Disallow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /
+
+User-agent: Bingbot
+Disallow: /api/
+Disallow: /scratch/
+Disallow: /_orig_bak/
+Disallow: /site-media-export/
+Disallow: /gurdharam-video-production-kit/
+Disallow: /__q/
+Disallow: /google*
+Disallow: /b4f8e2a1c7d94e5f8a3b6c9d2e1f4a7b.txt
+Disallow: /nk4rh81h1zqdr5yvwrt8w9dtutjyhw9a.txt
+Disallow: /docs/
+Disallow: /*.txt
+Disallow: /*.zip
+Disallow: /404
+Disallow: /404.html
+Disallow: /feed.xml
+Disallow: /rss.xml
+Disallow: /llms.txt
+Disallow: /llms-full.txt
+Allow: /sitemap.xml
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.gurdharam.com/sitemap.xml

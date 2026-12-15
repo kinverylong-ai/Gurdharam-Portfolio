@@ -1,114 +1,9 @@
 {
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": ".",
   "cleanUrls": true,
   "trailingSlash": false,
-  "headers": [
-    {
-      "source": "/(.*).html",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=0, must-revalidate"
-        }
-      ]
-    },
-    {
-      "source": "/(.*).xml",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600, must-revalidate"
-        },
-        {
-          "key": "Content-Type",
-          "value": "application/xml; charset=utf-8"
-        },
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
-        }
-      ]
-    },
-    {
-      "source": "/assets/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/fonts/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/(feed|rss).xml",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        },
-        {
-          "key": "Content-Type",
-          "value": "application/xml; charset=utf-8"
-        }
-      ]
-    },
-    {
-      "source": "/404(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/(.*).txt",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/google884ab312af7ff99a(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/waba-(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/whatsapp-bot(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "no-store, no-cache, must-revalidate"
-        }
-      ]
-    }
-  ],
   "redirects": [
     {
       "source": "/",
@@ -134,17 +29,17 @@
     },
     {
       "source": "/services/Marketing",
-      "destination": "/services/ai-automation",
+      "destination": "/products/fizens",
       "permanent": true
     },
     {
       "source": "/services/marketing",
-      "destination": "/services/ai-automation",
+      "destination": "/products/fizens",
       "permanent": true
     },
     {
       "source": "/services/reels-automation-service-india",
-      "destination": "/services/automated-video-generation-engine",
+      "destination": "/products/intelly",
       "permanent": true
     },
     {
@@ -156,25 +51,389 @@
       "source": "/whatsapp-bot/:path*",
       "destination": "https://129-154-242-55.sslip.io/:path*",
       "permanent": false
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/services",
-      "destination": "/services.html"
     },
     {
-      "source": "/blog",
-      "destination": "/blog.html"
+      "source": "/blog/dpdp-act-compliant-air-gapped-llm-legal-tech",
+      "destination": "/blog/dpdp-air-gapped-legal-llm",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sarvam-indic-voice-ai-telephony-agent",
+      "destination": "/blog/sarvam-indic-voice-ai-telephony",
+      "permanent": true
+    },
+    {
+      "source": "/blog/local-gpu-llm-quantization-mcp-legal-server",
+      "destination": "/blog/local-gpu-llm-quantization-mcp",
+      "permanent": true
+    },
+    {
+      "source": "/blog/automated-1080p60-videogen-pipeline",
+      "destination": "/blog/github-actions-1080p60-video-pipeline",
+      "permanent": true
+    },
+    {
+      "source": "/blog/high-ticket-webgl-3d-spatial-digital-twin",
+      "destination": "/blog/neovrit-webgl-digital-twin",
+      "permanent": true
+    },
+    {
+      "source": "/blog/offline-ai-crop-disease-scanner-flutter",
+      "destination": "/blog/fasal-doctor-offline-crop-disease-app",
+      "permanent": true
+    },
+    {
+      "source": "/blog/affordable-business-website-development-india",
+      "destination": "/blog/static-prerendered-react-edge-cdn",
+      "permanent": true
+    },
+    {
+      "source": "/blog/threejs-webgl-performance-mobile-optimization",
+      "destination": "/blog/threejs-mobile-dpr-optimization",
+      "permanent": true
+    },
+    {
+      "source": "/blog/meta-whatsapp-cloud-api-webhook-architecture",
+      "destination": "/blog/whatsapp-cloud-api-hmac-webhook",
+      "permanent": true
+    },
+    {
+      "source": "/blog/flutter-escpos-bluetooth-thermal-printer-offline",
+      "destination": "/blog/doodhisaab-offline-dairy-ledger",
+      "permanent": true
+    },
+    {
+      "source": "/blog/webrtc-audioworklet-voice-ai-sub-300ms-latency",
+      "destination": "/blog/webrtc-audioworklet-silero-vad",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/doodhisaab",
+      "destination": "/blog/doodhisaab-offline-dairy-ledger",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/fasal-doctor",
+      "destination": "/blog/fasal-doctor-offline-crop-disease-app",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/takemyinterview-ai",
+      "destination": "/blog/takemyinterview-ai-mock-interviews",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/kirat-interior",
+      "destination": "/blog/kirat-interior-local-seo-express",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/bioprac",
+      "destination": "/blog/bioprac-precision-health-webgl",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/branders",
+      "destination": "/blog/branders-bespoke-automotive-showcase",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/solum-minerals",
+      "destination": "/blog/solum-minerals-3d-bio-fertilizer",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/dreamheights",
+      "destination": "/blog/dream-heights-luxury-residences-bathinda",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/blog/founders-identities-gurdharam-manveer",
+      "permanent": true
     },
     {
       "source": "/developer-directory",
-      "destination": "/developer-directory.html"
+      "destination": "/blog",
+      "permanent": true
     },
     {
-      "source": "/terms",
-      "destination": "/terms.html"
+      "source": "/services",
+      "destination": "/products",
+      "permanent": true
     },
+    {
+      "source": "/websites",
+      "destination": "/products/orionix",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/neovrit",
+      "destination": "/blog/neovrit-webgl-digital-twin",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-development",
+      "destination": "/products/orionix",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-automation",
+      "destination": "/products/fizens",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-voice-agents",
+      "destination": "/blog/ai-voice-agents-telephony-india",
+      "permanent": true
+    },
+    {
+      "source": "/services/multilingual-voice-ai-telephony",
+      "destination": "/blog/sarvam-indic-voice-ai-telephony",
+      "permanent": true
+    },
+    {
+      "source": "/services/local-gpu-llm-quantization",
+      "destination": "/blog/local-gpu-llm-quantization-mcp",
+      "permanent": true
+    },
+    {
+      "source": "/services/automated-video-generation-engine",
+      "destination": "/blog/youtube-automation-fleet-5-channels",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-college-automation",
+      "destination": "/blog/ai-college-admission-bot-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/crop-disease-detection-app",
+      "destination": "/blog/crop-disease-detection-app-india",
+      "permanent": true
+    },
+    {
+      "source": "/services/dairy-management-app-flutter",
+      "destination": "/blog/dairy-management-app-flutter-guide",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-business-bot",
+      "destination": "/blog/whatsapp-bot-cost-india",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-design-company-chandigarh",
+      "destination": "/blog/web-developer-chandigarh-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/custom-react-developer-india",
+      "destination": "/blog/nextjs-vs-express-vs-cleanroom-wordpress",
+      "permanent": true
+    },
+    {
+      "source": "/services/indic-ai-voice-agent-developer",
+      "destination": "/blog/ai-voice-agents-telephony-india",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-automation-agency-india",
+      "destination": "/products/intelly",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-design-under-5000",
+      "destination": "/blog/website-development-cost-india",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-design-under-10000",
+      "destination": "/blog/website-development-cost-india",
+      "permanent": true
+    },
+    {
+      "source": "/services/3d-webgl-website-development",
+      "destination": "/blog/neovrit-webgl-digital-twin",
+      "permanent": true
+    },
+    {
+      "source": "/services/luxury-3d-spatial-website-design",
+      "destination": "/blog/solum-minerals-3d-bio-fertilizer",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-muktsar-punjab",
+      "destination": "/blog/web-developer-sri-muktsar-sahib-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/offline-ai-app-development",
+      "destination": "/blog/offline-ai-app-development-india",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-jewelry-stores",
+      "destination": "/blog/whatsapp-bot-jewelry-stores",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-coaching-institutes",
+      "destination": "/blog/whatsapp-bot-coaching-institutes",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-clinics-hospitals",
+      "destination": "/blog/whatsapp-bot-clinics-hospitals",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-salons-spas",
+      "destination": "/blog/whatsapp-bot-salons-spas",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-real-estate",
+      "destination": "/blog/whatsapp-bot-real-estate",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-malls-retail",
+      "destination": "/blog/whatsapp-bot-malls-retail",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-gyms-fitness",
+      "destination": "/blog/whatsapp-bot-gyms-fitness",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-restaurants-cafes",
+      "destination": "/blog/whatsapp-bot-restaurants-cafes",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-travel-agencies",
+      "destination": "/blog/whatsapp-bot-travel-agencies",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-wedding-planners",
+      "destination": "/blog/whatsapp-bot-wedding-planners",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-furniture-showrooms",
+      "destination": "/blog/whatsapp-bot-furniture-showrooms",
+      "permanent": true
+    },
+    {
+      "source": "/services/whatsapp-bot-automobile-dealerships",
+      "destination": "/blog/whatsapp-bot-automobile-dealerships",
+      "permanent": true
+    },
+    {
+      "source": "/services/social-media-automation-coaching-institutes",
+      "destination": "/blog/social-media-automation-coaching-institutes",
+      "permanent": true
+    },
+    {
+      "source": "/services/social-media-automation-jewelry-brands",
+      "destination": "/blog/social-media-automation-jewelry-brands",
+      "permanent": true
+    },
+    {
+      "source": "/services/social-media-automation-real-estate",
+      "destination": "/blog/social-media-automation-real-estate",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-design-jewelry-showrooms",
+      "destination": "/blog/website-design-jewelry-showrooms",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-design-coaching-institutes",
+      "destination": "/blog/website-design-coaching-institutes",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-design-clinic-websites",
+      "destination": "/blog/website-design-clinic-websites",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-design-mall-retail",
+      "destination": "/blog/website-design-mall-retail",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-design-furniture-interior",
+      "destination": "/blog/website-design-furniture-interior",
+      "permanent": true
+    },
+    {
+      "source": "/services/website-design-real-estate-builders",
+      "destination": "/blog/website-design-real-estate-builders",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-bathinda-punjab",
+      "destination": "/blog/web-developer-bathinda-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-malout-punjab",
+      "destination": "/blog/web-developer-malout-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-kotkapura-punjab",
+      "destination": "/blog/web-developer-kotkapura-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-faridkot-punjab",
+      "destination": "/blog/web-developer-faridkot-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-ludhiana-punjab",
+      "destination": "/blog/web-developer-ludhiana-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-chandigarh-punjab",
+      "destination": "/blog/web-developer-chandigarh-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-mohali-punjab",
+      "destination": "/blog/web-developer-mohali-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-jalandhar-punjab",
+      "destination": "/blog/web-developer-jalandhar-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-panchkula-punjab",
+      "destination": "/blog/web-developer-panchkula-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-abohar-punjab",
+      "destination": "/blog/web-developer-abohar-punjab",
+      "permanent": true
+    },
+    {
+      "source": "/services/web-developer-firozpur-punjab",
+      "destination": "/blog/web-developer-firozpur-punjab",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
     {
       "source": "/waba-policies",
       "destination": "/waba-policies.html"
@@ -206,18 +465,115 @@
     {
       "source": "/breeze_logo.png",
       "destination": "https://129-154-242-55.sslip.io/breeze_logo.png"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*).html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
     },
     {
-      "source": "/case-studies/branders",
-      "destination": "/case-studies/branders.html"
+      "source": "/_framer/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
-      "source": "/case-studies/solum-minerals",
-      "destination": "/case-studies/solum-minerals.html"
+      "source": "/_mux/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
-      "source": "/((?!api|assets|.*\\..*).*)",
-      "destination": "/index.html"
+      "source": "/blog/media/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).txt",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(rss|feed).xml",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/(google.*|docs/.*|waba-.*|whatsapp-bot.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).xml",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/404",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/404.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/((?!_framer|_mux|_g|api|blog/media|404|docs|google|waba-|whatsapp-bot|.*\\.(?:txt|xml|pdf|js|mjs|css|png|jpg|jpeg|webp|svg|woff2?|mp4|webm|ico|json)$).*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "index, follow, max-image-preview:large, max-snippet:-1"
+        }
+      ]
     }
   ]
 }
