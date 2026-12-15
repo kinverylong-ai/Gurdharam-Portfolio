@@ -536,7 +536,11 @@
       ]
     },
     {
-      "source": "/(google.*|docs/.*|waba-.*|whatsapp-bot.*)",
+      "source": "/(waba-.*)",
+      "headers": [{"key": "X-Robots-Tag", "value": "noindex, follow"}]
+    },
+    {
+      "source": "/(google.*|docs/.*|whatsapp-bot.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
