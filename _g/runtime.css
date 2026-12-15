@@ -1,4 +1,4 @@
-/* Shared route-scoped Gurdharam UI polish & SPA showcase styles (v=gurdharam61) */
+/* Shared route-scoped Gurdharam UI polish & SPA showcase styles (v=gurdharam63) */
 html,body,#main{background:#000!important;color-scheme:dark;}
 html::view-transition,html::view-transition-group(*),html::view-transition-image-pair(*),html::view-transition-old(*),html::view-transition-new(*){pointer-events:none!important;}
 html[data-g-route="home"] .framer-5NgEW .framer-1dpcfo5{width:14px!important;height:10px!important;}
@@ -50,7 +50,7 @@ html[data-g-route="home"] .framer-5NgEW .framer-10g46c6-container:not([style*="p
 html[data-g-route="home"] .framer-5NgEW .framer-2oeadg-container:not([style*="position: fixed"]){
   width:clamp(158px,13.6vw,202px)!important;height:clamp(88px,7.5vw,112px)!important;
   border-radius:12px!important;overflow:hidden!important;flex:none!important;
-  background:#0d0f12 url("/_g/hero_pill_poster.jpg?v=gurdharam61") center/cover no-repeat!important;
+  background:#0d0f12 url("/_g/hero_pill_poster.jpg?v=gurdharam63") center/cover no-repeat!important;
   box-shadow:0 0 0 1px rgba(255,255,255,.18)!important;
 }
 html[data-g-route="home"] .framer-5NgEW .framer-10g46c6-container[style*="position: fixed"]{
@@ -68,7 +68,7 @@ body .char-blur-span:not(.is-char-hovering){filter:none!important;will-change:au
 html.g-preloaded .framer-ciqOo{display:none!important;pointer-events:none!important;will-change:auto!important;}
 html[data-g-route="home"] .framer-5NgEW .framer-fd2aty-container{
   width:clamp(88px,7.5vw,112px)!important;height:clamp(88px,7.5vw,112px)!important;flex:none!important;
-  background:url("/_framer/images/g_metallic_mark.png?v=gurdharam61") center/contain no-repeat!important;
+  background:url("/_framer/images/g_metallic_mark.png?v=gurdharam63") center/contain no-repeat!important;
   position:relative!important;
 }
 html[data-g-route="home"] .framer-5NgEW .framer-fd2aty-container *{opacity:0!important;visibility:hidden!important;pointer-events:none!important;}

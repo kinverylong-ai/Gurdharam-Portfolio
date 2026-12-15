@@ -1,4 +1,4 @@
-/* Shared route-aware runtime for Gurdharam Enterprise (v=gurdharam61) */
+/* Shared route-aware runtime for Gurdharam Enterprise (v=gurdharam63) */
 (()=>{
   if(window.__gRuntimeLoaded)return;
   window.__gRuntimeLoaded=true;
@@ -218,28 +218,17 @@
     signal.addEventListener("abort",()=>mo.disconnect());
   }
 
-  let vidObs=null,metaObs=null,lastVidCount=-1,plReady=document.documentElement.classList.contains("pl-done");
+  let preloadObs=null,playObs=null;
   function isNodeShown(el){
     if(!el||!el.isConnected)return false;
     const bp=el.closest(".ssr-variant")||el;
-    return bp.offsetParent!==null||el.offsetParent!==null||getComputedStyle(el).position==="fixed";
+    try{return getComputedStyle(bp).display!=="none"&&getComputedStyle(el).display!=="none";}catch{return true;}
   }
-  function isHeroInlineVid(v){
-    return !!(v&&v.closest("#hero-video,#hero-video-1"));
-  }
-  function safePlay(v,resetIfFirst){
-    if(!v||!isNodeShown(v)||!plReady)return;
-    if(resetIfFirst&&v.dataset.gFirstPlay!=="1"){
-      v.dataset.gFirstPlay="1";
-      try{if(v.readyState>=1&&v.currentTime>0.35)v.currentTime=0;}catch{}
-      v.addEventListener("loadedmetadata",()=>{
-        if(v.dataset.gDidReset==="1")return;
-        v.dataset.gDidReset="1";
-        try{if(v.currentTime>0.35)v.currentTime=0;}catch{}
-      },{once:true});
-    }
-    if(v.preload!=="auto")v.preload="auto";
+  function forcePlay(v){
+    if(!v||!isNodeShown(v))return;
+    if(v.preload==="none")v.preload="auto";
     v.muted=true;
+    v.playsInline=true;
     v._gPlayP=v.play();
     if(v._gPlayP&&typeof v._gPlayP.catch==="function")v._gPlayP.catch(()=>{});
   }
@@ -249,86 +238,48 @@
     if(p&&typeof p.then==="function"){p.then(()=>{try{v.pause();}catch{}},()=>{});}
     else{try{v.pause();}catch{}}
   }
-  function startAfterPreload(){
-    if(plReady)return;
-    plReady=true;
-    document.querySelectorAll('#hero-video video,#hero-video-1 video').forEach((v)=>{
-      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;safePause(v);return;}
-      v.preload="auto";v.loop=true;v.muted=true;
-      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam61";
-      try{if(v.readyState>=1)v.currentTime=0;}catch{}
-      safePlay(v,true);
-    });
-    lastVidCount=-1;
-    syncVideoPlayback();
-    // Re-check any videos currently inside viewport right after preloader exits
-    document.querySelectorAll("video").forEach((v)=>{
-      if(v.closest("#gd-video-dlg")||!isNodeShown(v))return;
-      const r=v.getBoundingClientRect();
-      if(r.bottom>0&&r.top<window.innerHeight&&r.right>0&&r.left<window.innerWidth){
-        safePlay(v,true);
-      }
-    });
-  }
-  if(!plReady)window.addEventListener("g:pldone",startAfterPreload,{once:true});
   function syncVideoPlayback(){
     const vids=document.querySelectorAll("video");
-    if(vids.length===lastVidCount)return;
-    lastVidCount=vids.length;
     if(!vids.length)return;
-    // Exact Kota `useInView(ref, { margin: "10%", once: true })` preload gating
-    if(!metaObs&&"IntersectionObserver" in window){
-      metaObs=new IntersectionObserver((entries)=>{
+    // Observer 1: live gurdharam.com v55 900px pre-buffer (zero black frames on scroll!)
+    if(!preloadObs&&"IntersectionObserver" in window){
+      preloadObs=new IntersectionObserver((entries)=>{
         for(const ent of entries){
           const v=ent.target;
-          if(ent.isIntersecting&&plReady&&!v.closest("#gd-video-dlg")&&isNodeShown(v)){
-            if(v.preload==="none")v.preload="metadata";
-            metaObs.unobserve(v);
+          if(ent.isIntersecting&&!v.closest("#gd-video-dlg")&&isNodeShown(v)){
+            if(v.preload==="none")v.preload="auto";
           }
         }
-      },{rootMargin:"10% 0px",threshold:0});
+      },{rootMargin:"900px 0px",threshold:0.01});
     }
-    // Exact Kota `useInView(ref)` autoplay gating: start ONLY when in viewport, pause on exit!
-    if(!vidObs&&"IntersectionObserver" in window){
-      vidObs=new IntersectionObserver((entries)=>{
+    // Observer 2: GUARANTEED muted autoplay when entering view (never stuck waiting on v.autoplay!)
+    if(!playObs&&"IntersectionObserver" in window){
+      playObs=new IntersectionObserver((entries)=>{
         for(const ent of entries){
           const v=ent.target;
           if(v.closest("#gd-video-dlg"))continue;
-          if(ent.isIntersecting&&plReady&&isNodeShown(v)){safePlay(v,true);}
+          if(ent.isIntersecting&&isNodeShown(v)){forcePlay(v);}
           else{safePause(v);}
         }
-      },{rootMargin:"0px 0px",threshold:0.05});
+      },{rootMargin:"120px 0px",threshold:0.01});
     }
     vids.forEach((v)=>{
       if(v.dataset.gVidObs==="1"||v.closest("#gd-video-dlg"))return;
       if(!isNodeShown(v)){v.preload="none";v.autoplay=false;safePause(v);return;}
       v.dataset.gVidObs="1";
       v.disablePictureInPicture=true;
-      if(!plReady){
-        // Never allow any video to race ahead during preloader!
-        v.autoplay=false;
-        v.preload=isHeroInlineVid(v)?"metadata":"none";
-        safePause(v);
-      }
-      if(!isHeroInlineVid(v)){
-        if(metaObs)metaObs.observe(v);
-        if(vidObs)vidObs.observe(v);
-      }else if(plReady){
-        v.preload="auto";v.loop=true;v.muted=true;
-        if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam61";
-        safePlay(v,true);
-      }
+      if(preloadObs)preloadObs.observe(v);
+      if(playObs)playObs.observe(v);
     });
   }
 
   function onRouteChange(){
     document.querySelectorAll('#hero-video video,#hero-video-1 video').forEach((v)=>{
-      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;safePause(v);return;}
-      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam61";
-      if(!plReady){v.autoplay=false;safePause(v);return;}
+      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;try{v.pause();}catch{}return;}
       if(v.dataset.gHeroVid==="1")return;
-      v.dataset.gHeroVid="1";v.preload="auto";v.loop=true;v.muted=true;
-      safePlay(v,true);
+      v.dataset.gHeroVid="1";v.preload="auto";v.autoplay=true;v.loop=true;v.muted=true;
+      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam63";
+      v.play().catch(()=>{});
     });
     syncVideoPlayback();
     const cur=detectRoute();
@@ -400,7 +351,6 @@
     for(const [k,s] of Object.entries(TEMPLATE_SLUG_MAP)){if(txt.includes(k)){targetSlug=s;break;}}
     location.assign("/products/"+targetSlug);
   },true);
-
 
   // Native Kota Hero -> Playreel scroll morph (fallback when Framer codeOverride Vc does not mount)
   let gMorphBound=false,gMorphRaf=0,gMorphSpacer=null,gMorphSrc=null,gMorphOrigStyle=null,gMorphActive=false,gMorphOvOrig=null;
@@ -474,9 +424,9 @@
       hv.style.opacity=past?"0":"1";
       hv.style.visibility=past?"hidden":"visible";
       const vid=hv.querySelector("video");
-      if(vid&&plReady){
-        if(past){safePause(vid);}
-        else if(vid.paused){safePlay(vid,false);}
+      if(vid){
+        if(past){if(!vid.paused){vid.dataset.gWantPlay="1";try{vid.pause();}catch{}}}
+        else if(vid.paused){vid.play().catch(()=>{});}
       }
       if(ov){
         ov.style.position="fixed";
