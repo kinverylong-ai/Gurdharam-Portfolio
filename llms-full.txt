@@ -852,7 +852,7 @@ Moving marketing and lead-gen sites to hand-coded React compiled at build time r
 ### Build-Time prerender.js, Zero-CLS Layout, and Direct Routing
 Our static stack compiles React routes into readable HTML during build using prerender.js, pushing immutable files onto global Edge CDNs with zero database runtime cost (₹0/mo hosting stated; owners pay only annual .com or .in domain renewals). Crawlers read full markup immediately without waiting for client-side JavaScript hydration.
 
-Structured discovery ships alongside the markup: LocalBusiness JSON-LD entity graphs, Schema.org Article, TechArticle, and FAQPage definitions, XML sitemaps, and IndexNow pings. Lead capture skips bloated form plugins in favor of direct WhatsApp and email routing.
+Structured discovery ships alongside the markup: LocalBusiness JSON-LD entity graphs, Schema.org Article, WebPage, and FAQPage definitions, XML sitemaps, and IndexNow pings. Lead capture skips bloated form plugins in favor of direct WhatsApp and email routing.
 
 The architecture scales cleanly into four build tracks (Track 01 to 04, including under-5000 and under-10000 URL paths). When a client genuinely needs dynamic state or motion showcases, we bolt on targeted extensions rather than dragging in WordPress: Express 5 plus MongoDB powered Kirat Interior, while Three.js shaders with DPR clamping and Lenis scroll powered Branders and Dream Heights Day/Night.
 ### Post-Build Lesson From Our 13-Route Static Rebrand Audit
@@ -2680,3 +2680,23 @@ Choose Next.js + IndexedDB queues when rural contractors, drivers, or farmers sh
 - **How do you decide between Next.js IndexedDB and Flutter SQLite for an offline app?** Use Next.js + IndexedDB when users open links directly from WhatsApp without APK installs; use Flutter + SQLite WAL for heavy daily offline ledgers, local PDFs, and native camera buffers.
 - **What happens when two offline queue flushes trigger at once upon reconnecting to 4G?** KhetiConnect uses a singleton flushPromise lock that replays queued bookings strictly FIFO oldest-first so zero duplicate records hit PostgreSQL.
 - **Can custom offline-first field apps run cleanly on budget 2 GB RAM Android phones?** Yes. Keeping SQLite indexed, clamping heavy graphics, and running background calculations inside Dart Isolates keeps low-spec Android handsets responsive.
+
+## [Web Developer in Moga, Punjab | Sites, School ERP & Bots](https://www.gurdharam.com/blog/web-developer-moga-punjab)
+
+Moga GT Rd, Zira Rd, and Moga (PSEB) Frappe 15 school ERP at ₹5/student, ₹5k-20k sites, and ₹2k WABA bots.
+
+## [Web Developer in Sangrur, Punjab | Sites, ERP & Bots](https://www.gurdharam.com/blog/web-developer-sangrur-punjab)
+
+Static edge sites (₹5k-20k), ₹2k direct WABA bots, ₹7.5k Frappe ERP, and ₹5k GST billing across Sangrur, Dhuri & Sunam.
+
+## [Web Developer in Barnala, Punjab | Sites, GST & Bots](https://www.gurdharam.com/blog/web-developer-barnala-punjab)
+
+Fast 4G static sites, ₹2k WhatsApp bots, ₹5k GST billing, and ₹5/student school ERPs for Barnala & Tapa.
+
+## [Web Developer in Mansa, Punjab | Sites, Apps & GST](https://www.gurdharam.com/blog/web-developer-mansa-punjab)
+
+Direct Bathinda-corridor web dev, offline Flutter SQLite apps, ₹2k bots, and ₹5k GST billing for Mansa & Budhlada.
+
+## [Web Developer in Patiala, Punjab | 0-Rent Sites & AI](https://www.gurdharam.com/blog/web-developer-patiala-punjab)
+
+Replace ₹9,999-49,999/yr web rent with ₹5k-20k static React ownership, ₹2k WABA bots, and ₹7.5k Frappe ERP.
