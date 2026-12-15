@@ -504,7 +504,7 @@ Category: Case Study | Primary Keyword: giggling care club blocksy static rebran
 Giggling Care Club is a static HTML/CSS/JS cleanroom rebrand of a WordPress Blocksy preschool site covering 13 rendered routes. Our Nov 18 audit recorded HTTP 200, 237 loaded assets, zero console errors, and working mock form submission, while flagging zero meta descriptions and two broken images still requiring fixes.
 
 ### 13 static HTML routes rebuilt from Blocksy markup
-Giggling Care Club (/root/littleskoolhouse-clone) ships zero package.json build tooling. It is a static HTML/CSS/JS cleanroom rebrand moving a WordPress Blocksy plus Stackable Gutenberg site (littleskoolhouse.com) over to gigglingcareclub.com via vercel.json (framework null, cleanUrls true, trailingSlash true).
+Giggling Care Club (/root/littleskoolhouse-clone) ships zero package.json build tooling. It is a static HTML/CSS/JS cleanroom rebrand moving a WordPress Blocksy plus Stackable Gutenberg site (littleskoolhouse.com) over to gigglingcareclub.vercel.app via vercel.json (framework null, cleanUrls true, trailingSlash true).
 
 Four Python scripts (rebrand_homepage.py, rebrand_all_subpages.py, apply_complete_rebrand_fixes.py, apply_user_fixes.py) transformed 13 rendered HTML routes using snapshots preserved in backups_pre_rebrand/. Pages span /, /about/, /about/contact-us/, /about/little-skool-house/, three /curriculum/ routes, four /enrolment/ routes, /our-centres/, and /our-difference/.
 - Swapped elephant logo across hero and scrolled header states with dark-text legibility fixes.
