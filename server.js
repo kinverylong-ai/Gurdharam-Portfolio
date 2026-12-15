@@ -8,14 +8,13 @@
 const crypto = require('crypto');
 const fs = require('fs');
 const http = require('http');
-const os = require('os');
 const path = require('path');
 
 const PORT = Number(process.env.PORT || 3000);
 const HOST = process.env.HOST || '0.0.0.0';
 const PUBLIC_DIR = __dirname;
 const FRAMER_Q_DIR = path.join(PUBLIC_DIR, '_framer', '__q');
-const LEADS_LOG = path.join(os.tmpdir(), 'gurdharam_local_leads.jsonl');
+const LEADS_LOG = path.join(PUBLIC_DIR, 'scratch', 'local_leads.jsonl');
 
 const DENIED_PREFIXES = [
   '/scratch',

@@ -1,4 +1,4 @@
-/* Shared route-aware runtime for Gurdharam Enterprise (v=gurdharam55) */
+/* Shared route-aware runtime for Gurdharam Enterprise (v=gurdharam61) */
 (()=>{
   if(window.__gRuntimeLoaded)return;
   window.__gRuntimeLoaded=true;
@@ -218,44 +218,117 @@
     signal.addEventListener("abort",()=>mo.disconnect());
   }
 
-  let vidObs=null;
+  let vidObs=null,metaObs=null,lastVidCount=-1,plReady=document.documentElement.classList.contains("pl-done");
   function isNodeShown(el){
+    if(!el||!el.isConnected)return false;
     const bp=el.closest(".ssr-variant")||el;
-    try{return getComputedStyle(bp).display!=="none"&&getComputedStyle(el).display!=="none";}catch{return true;}
+    return bp.offsetParent!==null||el.offsetParent!==null||getComputedStyle(el).position==="fixed";
   }
+  function isHeroInlineVid(v){
+    return !!(v&&v.closest("#hero-video,#hero-video-1"));
+  }
+  function safePlay(v,resetIfFirst){
+    if(!v||!isNodeShown(v)||!plReady)return;
+    if(resetIfFirst&&v.dataset.gFirstPlay!=="1"){
+      v.dataset.gFirstPlay="1";
+      try{if(v.readyState>=1&&v.currentTime>0.35)v.currentTime=0;}catch{}
+      v.addEventListener("loadedmetadata",()=>{
+        if(v.dataset.gDidReset==="1")return;
+        v.dataset.gDidReset="1";
+        try{if(v.currentTime>0.35)v.currentTime=0;}catch{}
+      },{once:true});
+    }
+    if(v.preload!=="auto")v.preload="auto";
+    v.muted=true;
+    v._gPlayP=v.play();
+    if(v._gPlayP&&typeof v._gPlayP.catch==="function")v._gPlayP.catch(()=>{});
+  }
+  function safePause(v){
+    if(!v)return;
+    const p=v._gPlayP;
+    if(p&&typeof p.then==="function"){p.then(()=>{try{v.pause();}catch{}},()=>{});}
+    else{try{v.pause();}catch{}}
+  }
+  function startAfterPreload(){
+    if(plReady)return;
+    plReady=true;
+    document.querySelectorAll('#hero-video video,#hero-video-1 video').forEach((v)=>{
+      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;safePause(v);return;}
+      v.preload="auto";v.loop=true;v.muted=true;
+      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam61";
+      try{if(v.readyState>=1)v.currentTime=0;}catch{}
+      safePlay(v,true);
+    });
+    lastVidCount=-1;
+    syncVideoPlayback();
+    // Re-check any videos currently inside viewport right after preloader exits
+    document.querySelectorAll("video").forEach((v)=>{
+      if(v.closest("#gd-video-dlg")||!isNodeShown(v))return;
+      const r=v.getBoundingClientRect();
+      if(r.bottom>0&&r.top<window.innerHeight&&r.right>0&&r.left<window.innerWidth){
+        safePlay(v,true);
+      }
+    });
+  }
+  if(!plReady)window.addEventListener("g:pldone",startAfterPreload,{once:true});
   function syncVideoPlayback(){
     const vids=document.querySelectorAll("video");
+    if(vids.length===lastVidCount)return;
+    lastVidCount=vids.length;
     if(!vids.length)return;
+    // Exact Kota `useInView(ref, { margin: "10%", once: true })` preload gating
+    if(!metaObs&&"IntersectionObserver" in window){
+      metaObs=new IntersectionObserver((entries)=>{
+        for(const ent of entries){
+          const v=ent.target;
+          if(ent.isIntersecting&&plReady&&!v.closest("#gd-video-dlg")&&isNodeShown(v)){
+            if(v.preload==="none")v.preload="metadata";
+            metaObs.unobserve(v);
+          }
+        }
+      },{rootMargin:"10% 0px",threshold:0});
+    }
+    // Exact Kota `useInView(ref)` autoplay gating: start ONLY when in viewport, pause on exit!
     if(!vidObs&&"IntersectionObserver" in window){
       vidObs=new IntersectionObserver((entries)=>{
         for(const ent of entries){
           const v=ent.target;
-          if(v.closest("#gd-video-dlg")||!isNodeShown(v))continue;
-          if(ent.isIntersecting){
-            if(v.preload==="none")v.preload="auto";
-            if((v.autoplay||v.dataset.gWantPlay==="1")&&v.paused){v.play().catch(()=>{});}
-          }else{
-            if(!v.paused){v.dataset.gWantPlay="1";v.pause();}
-          }
+          if(v.closest("#gd-video-dlg"))continue;
+          if(ent.isIntersecting&&plReady&&isNodeShown(v)){safePlay(v,true);}
+          else{safePause(v);}
         }
-      },{rootMargin:"900px 0px",threshold:0.01});
+      },{rootMargin:"0px 0px",threshold:0.05});
     }
     vids.forEach((v)=>{
       if(v.dataset.gVidObs==="1"||v.closest("#gd-video-dlg"))return;
-      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;try{v.pause();}catch{}return;}
+      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;safePause(v);return;}
       v.dataset.gVidObs="1";
       v.disablePictureInPicture=true;
-      if(vidObs)vidObs.observe(v);
+      if(!plReady){
+        // Never allow any video to race ahead during preloader!
+        v.autoplay=false;
+        v.preload=isHeroInlineVid(v)?"metadata":"none";
+        safePause(v);
+      }
+      if(!isHeroInlineVid(v)){
+        if(metaObs)metaObs.observe(v);
+        if(vidObs)vidObs.observe(v);
+      }else if(plReady){
+        v.preload="auto";v.loop=true;v.muted=true;
+        if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam61";
+        safePlay(v,true);
+      }
     });
   }
 
   function onRouteChange(){
     document.querySelectorAll('#hero-video video,#hero-video-1 video').forEach((v)=>{
-      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;try{v.pause();}catch{}return;}
+      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;safePause(v);return;}
+      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam61";
+      if(!plReady){v.autoplay=false;safePause(v);return;}
       if(v.dataset.gHeroVid==="1")return;
-      v.dataset.gHeroVid="1";v.preload="auto";v.autoplay=true;v.loop=true;v.muted=true;
-      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam55";
-      v.play().catch(()=>{});
+      v.dataset.gHeroVid="1";v.preload="auto";v.loop=true;v.muted=true;
+      safePlay(v,true);
     });
     syncVideoPlayback();
     const cur=detectRoute();
@@ -328,18 +401,116 @@
     location.assign("/products/"+targetSlug);
   },true);
 
+
+  // Native Kota Hero -> Playreel scroll morph (fallback when Framer codeOverride Vc does not mount)
+  let gMorphBound=false,gMorphRaf=0,gMorphSpacer=null,gMorphSrc=null,gMorphOrigStyle=null,gMorphActive=false,gMorphOvOrig=null;
+  function initHeroPlayreelMorph(){
+    if(gMorphBound)return;
+    gMorphBound=true;
+    const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+    const lerp=(a,b,t)=>a+(b-a)*t;
+    const rm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)");
+    const restore=()=>{
+      const hv=document.getElementById("hero-video");
+      const ov=document.getElementById("hero-video-overlay");
+      if(gMorphSpacer&&gMorphSpacer.parentNode){gMorphSpacer.parentNode.removeChild(gMorphSpacer);}
+      gMorphSpacer=null;
+      if(hv&&gMorphActive){
+        if(gMorphOrigStyle!==null)hv.setAttribute("style",gMorphOrigStyle);
+        else hv.removeAttribute("style");
+      }
+      if(ov&&gMorphOvOrig!==null){
+        if(gMorphOvOrig)ov.setAttribute("style",gMorphOvOrig);
+        else ov.removeAttribute("style");
+      }
+      gMorphActive=false;
+    };
+    const update=()=>{
+      gMorphRaf=0;
+      if(document.documentElement.getAttribute("data-g-route")!=="home"){restore();gMorphSrc=null;return;}
+      if(window.innerWidth<810||(rm&&rm.matches)){restore();gMorphSrc=null;return;}
+      const hv=document.getElementById("hero-video");
+      const pv=document.getElementById("playreel-video");
+      const ov=document.getElementById("hero-video-overlay");
+      if(!hv||!pv){restore();return;}
+      const pr=pv.getBoundingClientRect();
+      const vh=window.innerHeight||1;
+      const p=clamp((vh-pr.top)/vh,0,1);
+      // Outside Playreel transition (above Hero or scrolled completely past Playreel)
+      if(p<=0.001){restore();gMorphSrc=null;return;}
+      // Capture original Hero pill rect once before detaching
+      if(!gMorphActive){
+        const r=hv.getBoundingClientRect();
+        gMorphSrc={left:r.left,top:r.top,width:r.width,height:r.height};
+        gMorphOrigStyle=hv.getAttribute("style");
+        gMorphOvOrig=ov?(ov.getAttribute("style")||""):null;
+        const sp=document.createElement("div");
+        sp.setAttribute("aria-hidden","true");
+        sp.style.cssText=`width:${Math.max(0,r.width)}px;height:${Math.max(0,r.height)}px;flex:none;pointer-events:none;visibility:hidden;margin:0;`;
+        hv.insertAdjacentElement("afterend",sp);
+        gMorphSpacer=sp;
+        gMorphActive=true;
+      }
+      // Also stop following once Playreel scrolls offscreen above viewport
+      const past=pr.bottom<=0;
+      const l=lerp(gMorphSrc.left,pr.left,p);
+      const t=lerp(gMorphSrc.top,pr.top,p);
+      const w=lerp(gMorphSrc.width,pr.width,p);
+      const h=lerp(gMorphSrc.height,pr.height,p);
+      const br=Math.max(0,12*(1-p));
+      hv.style.position="fixed";
+      hv.style.left=l+"px";
+      hv.style.top=t+"px";
+      hv.style.width=Math.max(0,w)+"px";
+      hv.style.height=Math.max(0,h)+"px";
+      hv.style.maxWidth="none";
+      hv.style.maxHeight="none";
+      hv.style.margin="0";
+      hv.style.transform="none";
+      hv.style.borderRadius=br+"px";
+      hv.style.overflow="hidden";
+      hv.style.pointerEvents="none";
+      hv.style.zIndex="3";
+      hv.style.opacity=past?"0":"1";
+      hv.style.visibility=past?"hidden":"visible";
+      const vid=hv.querySelector("video");
+      if(vid&&plReady){
+        if(past){safePause(vid);}
+        else if(vid.paused){safePlay(vid,false);}
+      }
+      if(ov){
+        ov.style.position="fixed";
+        ov.style.left=l+"px";
+        ov.style.top=t+"px";
+        ov.style.width=Math.max(0,w)+"px";
+        ov.style.height=Math.max(0,h)+"px";
+        ov.style.margin="0";
+        ov.style.transform="none";
+        ov.style.pointerEvents="none";
+        ov.style.zIndex="4";
+        ov.style.opacity=past?"0":String(p);
+      }
+    };
+    const sched=()=>{if(!gMorphRaf)gMorphRaf=requestAnimationFrame(update);};
+    window.addEventListener("scroll",sched,{passive:true});
+    window.addEventListener("resize",()=>{restore();gMorphSrc=null;sched();},{passive:true});
+    window.addEventListener("g:pldone",()=>{restore();gMorphSrc=null;sched();});
+    window.addEventListener("g:route",()=>{restore();gMorphSrc=null;sched();});
+    setTimeout(sched,150);
+  }
+  initHeroPlayreelMorph();
   patchHistory();
   if(document.readyState==="loading"){
     document.addEventListener("DOMContentLoaded",onRouteChange,{once:true});
   }else{
     onRouteChange();
   }
-  const rootTarget=document.body||document.documentElement;
+  const rootTarget=document.getElementById("main")||document.body||document.documentElement;
   if(window.MutationObserver&&rootTarget){
-    let gRaf=0;
+    let gTimer=0;
     new MutationObserver(()=>{
-      if(gRaf)return;
-      gRaf=requestAnimationFrame(()=>{gRaf=0;onRouteChange();});
+      if(gTimer)return;
+      gTimer=setTimeout(()=>{gTimer=0;onRouteChange();},280);
     }).observe(rootTarget,{childList:true,subtree:true});
   }
 })();
