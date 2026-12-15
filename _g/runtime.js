@@ -1,4 +1,4 @@
-/* Shared route-aware runtime for Gurdharam Enterprise (v=gurdharam53) */
+/* Shared route-aware runtime for Gurdharam Enterprise (v=gurdharam55) */
 (()=>{
   if(window.__gRuntimeLoaded)return;
   window.__gRuntimeLoaded=true;
@@ -218,13 +218,46 @@
     signal.addEventListener("abort",()=>mo.disconnect());
   }
 
+  let vidObs=null;
+  function isNodeShown(el){
+    const bp=el.closest(".ssr-variant")||el;
+    try{return getComputedStyle(bp).display!=="none"&&getComputedStyle(el).display!=="none";}catch{return true;}
+  }
+  function syncVideoPlayback(){
+    const vids=document.querySelectorAll("video");
+    if(!vids.length)return;
+    if(!vidObs&&"IntersectionObserver" in window){
+      vidObs=new IntersectionObserver((entries)=>{
+        for(const ent of entries){
+          const v=ent.target;
+          if(v.closest("#gd-video-dlg")||!isNodeShown(v))continue;
+          if(ent.isIntersecting){
+            if(v.preload==="none")v.preload="auto";
+            if((v.autoplay||v.dataset.gWantPlay==="1")&&v.paused){v.play().catch(()=>{});}
+          }else{
+            if(!v.paused){v.dataset.gWantPlay="1";v.pause();}
+          }
+        }
+      },{rootMargin:"900px 0px",threshold:0.01});
+    }
+    vids.forEach((v)=>{
+      if(v.dataset.gVidObs==="1"||v.closest("#gd-video-dlg"))return;
+      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;try{v.pause();}catch{}return;}
+      v.dataset.gVidObs="1";
+      v.disablePictureInPicture=true;
+      if(vidObs)vidObs.observe(v);
+    });
+  }
+
   function onRouteChange(){
     document.querySelectorAll('#hero-video video,#hero-video-1 video').forEach((v)=>{
+      if(!isNodeShown(v)){v.preload="none";v.autoplay=false;try{v.pause();}catch{}return;}
       if(v.dataset.gHeroVid==="1")return;
       v.dataset.gHeroVid="1";v.preload="auto";v.autoplay=true;v.loop=true;v.muted=true;
-      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam53";
+      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam55";
       v.play().catch(()=>{});
     });
+    syncVideoPlayback();
     const cur=detectRoute();
     if(cur.key===lastRouteKey)return;
     lastRouteKey=cur.key;
