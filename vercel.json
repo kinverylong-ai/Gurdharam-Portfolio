@@ -431,6 +431,11 @@
       "source": "/services/web-developer-firozpur-punjab",
       "destination": "/blog/web-developer-firozpur-punjab",
       "permanent": true
+    },
+    {
+      "source": "/services/facebook-page-automation-india",
+      "destination": "/products/intelly",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -537,7 +542,12 @@
     },
     {
       "source": "/(waba-.*)",
-      "headers": [{"key": "X-Robots-Tag", "value": "noindex, follow"}]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
     },
     {
       "source": "/(google.*|docs/.*|whatsapp-bot.*)",
