@@ -29,9 +29,9 @@ module.exports = function handler(req, res) {
     <nav>
       <ul>
         <li><a href="https://www.gurdharam.com/">Return to Portfolio Home</a></li>
-        <li><a href="https://www.gurdharam.com/services">Explore Engineering Services</a></li>
-        <li><a href="https://www.gurdharam.com/about">Meet Founders Gurdharam &amp; Manveer</a></li>
-        <li><a href="https://www.gurdharam.com/websites">Browse Live Client Websites Showcase</a></li>
+        <li><a href="https://www.gurdharam.com/products">Explore Engineering Services</a></li>
+        <li><a href="https://www.gurdharam.com/blog/founders-identities-gurdharam-manveer">Meet Founders Gurdharam &amp; Manveer</a></li>
+        <li><a href="https://www.gurdharam.com/products/orionix">Browse Live Client Websites Showcase</a></li>
         <li><a href="https://www.gurdharam.com/blog">Read Technical Engineering Articles</a></li>
       </ul>
     </nav>
