@@ -98,7 +98,7 @@
     const subj = "Project Inquiry" + (g("Name") ? " from " + g("Name") : "") + (g("Scope of Works") ? " - " + g("Scope of Works") : "");
     return {
       lead: Object.fromEntries(fd.entries()),
-      waUrl: "https://wa.me/918699691011?text=" + encodeURIComponent(lines),
+      waUrl: "https://api.whatsapp.com/send/?phone=918699691011&text=" + encodeURIComponent(lines),
       gmailUrl: "https://mail.google.com/mail/?view=cm&fs=1&to=gurination1@gmail.com&su=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(lines),
     };
   }
