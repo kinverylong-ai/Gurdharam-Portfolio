@@ -1,4 +1,4 @@
-/* Shared route-aware runtime for Gurdharam Enterprise (v=gurdharam74) */
+/* Shared route-aware runtime for Gurdharam Enterprise (v=gurdharam75) */
 (()=>{
   if(window.__gRuntimeLoaded)return;
   window.__gRuntimeLoaded=true;
@@ -148,7 +148,7 @@
           }
           return;
         }
-        const info=HASH_SITE[file]||slotMap[sel]||fallback;
+        const basePng=file.replace(/\.webp$/i,".png"),baseJpg=file.replace(/\.webp$/i,".jpg"),baseJpeg=file.replace(/\.webp$/i,".jpeg");const info=HASH_SITE[file]||HASH_SITE[basePng]||HASH_SITE[baseJpg]||HASH_SITE[baseJpeg]||slotMap[sel]||fallback;
         const kind=info[2]||"link";
         const ytUrl=info[3]||"";
         const existing=box.querySelector(":scope > .gd-card-link");
@@ -227,6 +227,12 @@
       });
       const thumbAnchors=Array.from(document.querySelectorAll(".framer-7PFuL .framer-zfDHL"));
       thumbAnchors.forEach((t,idx)=>t.classList.toggle("is-active",idx===activeIdx));
+      document.querySelectorAll(".framer-uhhgop-container a.framer-y203a").forEach((pill)=>{
+        pill.setAttribute("href",activeHref);
+        pill.setAttribute("aria-label","Open "+activeLabel);
+        if(activeKind==="video"){pill.removeAttribute("target");}
+        else{pill.setAttribute("target","_blank");pill.setAttribute("rel","noopener noreferrer");}
+      });
       const topBar=document.querySelector(".framer-7PFuL .framer-omi516");
       if(topBar){
         const links=Array.from(topBar.querySelectorAll("a"));
@@ -467,6 +473,87 @@
     });
   }
 
+
+  function syncSeoA11y(){
+    const isDetail=location.pathname.indexOf("/products/")===0;
+    document.querySelectorAll("h1.framer-text").forEach((h1)=>{
+      if(h1.dataset.gSpaced==="1")return;
+      h1.querySelectorAll("br").forEach((br)=>{
+        const prev=br.previousSibling;
+        if(!prev||(prev.nodeType===3&&!/\s$/.test(prev.nodeValue||""))||prev.nodeType!==3){
+          br.parentNode.insertBefore(document.createTextNode(" "),br);
+        }
+      });
+      h1.dataset.gSpaced="1";
+    });
+    document.querySelectorAll("a").forEach((a)=>{
+      const rawHref=a.getAttribute("href");
+      const txt=(a.textContent||"").trim();
+      if(a.classList.contains("framer-y203a")){
+        if(a.closest(".framer-ewrdrr-container")){
+          a.setAttribute("href","#top");
+          a.setAttribute("aria-label","Back to top");
+          return;
+        }
+        if(a.closest(".framer-wbded5-container")){
+          if(!rawHref)a.setAttribute("href","#service");
+          a.setAttribute("aria-label","Previous service");
+          a.dataset.gHrefKeepClick="1";
+          return;
+        }
+        if(a.closest(".framer-2o6hhq-container")){
+          if(!rawHref)a.setAttribute("href","#service");
+          a.setAttribute("aria-label","Next service");
+          a.dataset.gHrefKeepClick="1";
+          return;
+        }
+        if(!rawHref){
+          a.setAttribute("href",isDetail?"#showcase":"/products");
+          if(!a.getAttribute("aria-label")&&!txt)a.setAttribute("aria-label","View service details");
+          a.dataset.gHrefKeepClick="1";
+        }else if(!a.getAttribute("aria-label")&&!txt){
+          a.setAttribute("aria-label","Open link");
+        }
+        return;
+      }
+      if(a.classList.contains("framer-zfDHL")&&!a.getAttribute("aria-label")&&!txt){
+        const h=rawHref||"";
+        const m=h.match(/#(top|image-(\d+))/i);
+        a.setAttribute("aria-label",m?(m[1].toLowerCase()==="top"?"Product overview":"Showcase "+m[2]):"Product gallery item");
+      }
+      if(!rawHref||rawHref===""){
+        if(/system info/i.test(txt))a.setAttribute("href","#system-info");
+        else if(/let.?s start|start a project|ask a question|contact/i.test(txt))a.setAttribute("href","#contact");
+        else a.setAttribute("href","/products");
+        a.dataset.gHrefKeepClick="1";
+      }
+    });
+    document.querySelectorAll("img").forEach((im)=>{
+      if(!im.hasAttribute("alt"))im.setAttribute("alt","");
+      if(!im.getAttribute("width")||!im.getAttribute("height")){
+        const s=im.getAttribute("src")||"";
+        if(s.indexOf("emblem_india_white.png")!==-1){
+          im.setAttribute("width","96");
+          im.setAttribute("height","152");
+        }else{
+          const qm=s.match(/[?&]width=(\d+)&height=(\d+)/i);
+          if(qm){im.setAttribute("width",qm[1]);im.setAttribute("height",qm[2]);}
+          else if(im.naturalWidth>0&&im.naturalHeight>0){
+            im.setAttribute("width",String(im.naturalWidth));
+            im.setAttribute("height",String(im.naturalHeight));
+          }
+        }
+      }
+    });
+  }
+  if(!window.__gSeoClickBound){
+    window.__gSeoClickBound=true;
+    window.addEventListener("click",(e)=>{
+      const a=e.target&&e.target.closest?e.target.closest('a[data-g-href-keep-click="1"]'):null;
+      if(a)e.preventDefault();
+    });
+  }
+
   function onRouteChange(){
     document.querySelectorAll('#hero-video video,#hero-video-1 video').forEach((v)=>{
       if(!isNodeShown(v)){
@@ -485,10 +572,11 @@
       v.muted=true;
       v.playsInline=true;
       v.disablePictureInPicture=true;
-      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam74";
+      if(!v.poster)v.poster="/_g/hero_pill_poster.jpg?v=gurdharam75";
       forcePlay(v,false);
     });
     syncVideoPlayback();
+    syncSeoA11y();
     const cur=detectRoute();
     if(cur.key===lastRouteKey)return;
     lastRouteKey=cur.key;
