@@ -377,3 +377,25 @@ html[data-g-route="home"] .framer-5NgEW .framer-1783olw-container .framer-1hor3c
   color:rgb(4,45,180)!important;
   -webkit-text-fill-color:rgb(4,45,180)!important;
 }
+
+/* gd-entity-strip Answer-First band (bodyEnd, outside #main) */
+#def-summary.gd-entity-strip{
+  background:#000;color:#e5e7eb;border-top:1px solid rgba(255,255,255,.12);
+  padding:40px clamp(20px,5vw,64px) 52px;box-sizing:border-box;width:100%;max-width:100%;
+  font-family:"Aspekta 400","Aspekta",system-ui,-apple-system,sans-serif;font-size:14px;line-height:1.55;
+  overflow-x:clip;position:relative;z-index:2;
+}
+#def-summary.gd-entity-strip .gd-es-inner{max-width:1240px;margin:0 auto;display:grid;gap:22px;}
+#def-summary.gd-entity-strip .gd-es-title{margin:0 0 8px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#9ca3af;font-weight:500;}
+#def-summary.gd-entity-strip .gd-es-summary{margin:0;color:#f3f4f6;max-width:96ch;font-size:14px;}
+#def-summary.gd-entity-strip .gd-es-dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 24px;padding:14px 0;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);}
+#def-summary.gd-entity-strip .gd-es-dl div{margin:0;}
+#def-summary.gd-entity-strip .gd-es-dl dt{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#9ca3af;margin:0 0 3px;}
+#def-summary.gd-entity-strip .gd-es-dl dd{margin:0;color:#fff;font-size:13px;}
+#def-summary.gd-entity-strip .gd-es-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+#def-summary.gd-entity-strip .gd-es-lbl{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#9ca3af;margin-right:4px;}
+#def-summary.gd-entity-strip a{
+  display:inline-block;padding:5px 11px;border-radius:999px;font-size:12px;line-height:1.25;
+  color:#e5e7eb;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);text-decoration:none;
+}
+#def-summary.gd-entity-strip a:hover{color:#fff;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);}
