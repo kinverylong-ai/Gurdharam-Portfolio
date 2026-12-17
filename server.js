@@ -32,7 +32,7 @@ const REDIRECTS_301 = {
   '/blog/automated-1080p60-videogen-pipeline': '/blog/github-actions-1080p60-video-pipeline',
   '/blog/high-ticket-webgl-3d-spatial-digital-twin': '/blog/neovrit-webgl-digital-twin',
   '/blog/offline-ai-crop-disease-scanner-flutter': '/blog/fasal-doctor-offline-crop-disease-app',
-  '/blog/affordable-business-website-development-india': '/blog/affordable-business-website-development-india',
+  '/blog/static-prerendered-react-edge-cdn': '/blog/affordable-business-website-development-india',
   '/blog/threejs-webgl-performance-mobile-optimization': '/blog/threejs-mobile-dpr-optimization',
   '/blog/meta-whatsapp-cloud-api-webhook-architecture': '/blog/whatsapp-cloud-api-hmac-webhook',
   '/blog/flutter-escpos-bluetooth-thermal-printer-offline': '/blog/doodhisaab-offline-dairy-ledger',
@@ -102,6 +102,11 @@ const REDIRECTS_301 = {
   '/services/web-developer-panchkula-punjab': '/blog/web-developer-panchkula-punjab',
   '/services/web-developer-abohar-punjab': '/blog/web-developer-abohar-punjab',
   '/services/web-developer-firozpur-punjab': '/blog/web-developer-firozpur-punjab',
+  '/services/Marketing': '/products/fizens',
+  '/services/marketing': '/products/fizens',
+  '/services/reels-automation-service-india': '/products/intelly',
+  '/services/facebook-page-automation-india': '/products/intelly',
+  '/contact': '/products',
 };
 
 function isDeniedPath(pathname) {
