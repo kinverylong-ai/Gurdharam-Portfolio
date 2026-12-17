@@ -83,8 +83,8 @@
       "permanent": true
     },
     {
-      "source": "/blog/affordable-business-website-development-india",
-      "destination": "/blog/static-prerendered-react-edge-cdn",
+      "source": "/blog/static-prerendered-react-edge-cdn",
+      "destination": "/blog/affordable-business-website-development-india",
       "permanent": true
     },
     {
