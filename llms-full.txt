@@ -3,19 +3,22 @@
 > Verified Meta Tech Provider and Udyam-registered MSME (`UDYAM-PB-03-0079744`) in Punjab, India. We build 2D/3D web systems, Meta WhatsApp Cloud API bots, AI video automation fleets, Technical SEO/GEO, and Frappe/EduCore ERPs.
 
 - Site: https://www.gurdharam.com
-- Contact: gurination1@gmail.com | +91 86996 91011
+- Contact: contact@gurdharam.com (primary business email) | gurination1@gmail.com | +91 86996 91011
+- Established: April 1, 2026 | Udyam MSME: UDYAM-PB-03-0079744 (no GST registration)
+- Verified Profiles & Registries: https://huggingface.co/gurdharam | https://codepen.io/Guri-Nation | https://www.goodfirms.co/company/gurdharam-enterprise | https://www.indiamart.com/company/278999840/ | https://sites.google.com/view/gurdharamenterprise | https://registry.modelcontextprotocol.io/v0.1/servers?search=indian-statute-mcp | https://github.com/kinverylong-ai | https://glama.ai/mcp/servers/@kinverylong-ai/indian-statute-mcp | https://www.kaggle.com/gurination | https://gurdharam.hashnode.dev/ | https://peerlist.io/gurdharam | https://www.postman.com/gurination1 | https://kinverylong-ai.github.io/ | https://gurdharam-engineering.blogspot.com/
+- Merged Awesome Open-Source Citations (4): https://github.com/jeswinsimon/awesome-made-by-indians/pull/12 | https://github.com/Sagargupta16/awesome-mcp-servers/pull/1249 | https://github.com/wabg/awesome-express/pull/11 | https://github.com/TensorBlock/awesome-mcp-servers/pull/10162
 - Blog Index: https://www.gurdharam.com/blog
 
 ## Services (INR Pricing)
-- [Web Development](https://www.gurdharam.com/products/orionix): 2D & 3D Sites — ₹5,000–20,000
-- [WhatsApp Bots](https://www.gurdharam.com/products/fizens): Business AI — ₹2,000
-- [AI Content Creation](https://www.gurdharam.com/products/intelly): Video Engine — ₹5,000/mo
-- [SEO & GEO Growth](https://www.gurdharam.com/products/aurea): Google + AI Search — ₹2,500
-- [Frappe ERP & Billing](https://www.gurdharam.com/products/james-nolan): Enterprise Software — ₹7,500
-- [College & School ERP](https://www.gurdharam.com/products/candreva): EduCore + Frappe — ₹5/student
-- [Billing & GST Software](https://www.gurdharam.com/products/brandon-paul): Invoicing & POS — ₹5,000
-- [Custom Business Apps](https://www.gurdharam.com/products/kokoro): Field & Mobile — ₹5,000–20,000
-- [Security & Code Audits](https://www.gurdharam.com/products/griddie): App Hardening — ₹5,000
+- [Web Development](https://www.gurdharam.com/products/orionix): 2D & 3D Sites, ₹5,000–20,000
+- [WhatsApp Bots](https://www.gurdharam.com/products/fizens): Business AI, ₹2,000
+- [AI Content Creation](https://www.gurdharam.com/products/intelly): Video Engine, ₹5,000/mo
+- [SEO & GEO Growth](https://www.gurdharam.com/products/aurea): Google + AI Search, ₹2,500
+- [Frappe ERP & Billing](https://www.gurdharam.com/products/james-nolan): Enterprise Software, ₹7,500
+- [College & School ERP](https://www.gurdharam.com/products/candreva): EduCore + Frappe, ₹5/student
+- [Billing & GST Software](https://www.gurdharam.com/products/brandon-paul): Invoicing & POS, ₹5,000
+- [Custom Business Apps](https://www.gurdharam.com/products/kokoro): Field & Mobile, ₹5,000–20,000
+- [Security & Code Audits](https://www.gurdharam.com/products/griddie): App Hardening, ₹5,000
 
 ## Case Studies & Leadership
 - [Gurdharam Jeet Singh and Manveer Singh: Studio Identities](https://www.gurdharam.com/blog/founders-identities-gurdharam-manveer): Gurdharam Enterprise is led from Bathinda and Sri Muktsar Sahib, Punjab by founder Gurdharam Jeet Singh, a Full-Stack and AI Systems Engineer, alongside co-founder Manveer Singh, Head of Growth and Creative Direction. Both study at Baba Farid Group of Institutions (BFGI, Deon, Bathinda) while shipping production client systems.
@@ -2746,15 +2749,15 @@ Third, demand an actual Android 4G speed check rather than a studio laptop previ
 
 ### All 9 Fixed-Price Engineering Systems (INR)
 Every fixed-price tier below is available directly in Moga from our Bathinda and Sri Muktsar Sahib studios with zero recurring agency software retainers.
-- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern) — delivered for Moga teams with Git handover
-- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581) — delivered for Moga teams with Git handover
-- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI — delivered for Moga teams with Git handover
-- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity — delivered for Moga teams with Git handover
-- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows — delivered for Moga teams with Git handover
-- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP — delivered for Moga teams with Git handover
-- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts — delivered for Moga teams with Git handover
-- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps — delivered for Moga teams with Git handover
-- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening — delivered for Moga teams with Git handover
+- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern), delivered for Moga teams with Git handover
+- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581), delivered for Moga teams with Git handover
+- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI, delivered for Moga teams with Git handover
+- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity, delivered for Moga teams with Git handover
+- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows, delivered for Moga teams with Git handover
+- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP, delivered for Moga teams with Git handover
+- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts, delivered for Moga teams with Git handover
+- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps, delivered for Moga teams with Git handover
+- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening, delivered for Moga teams with Git handover
 
 ## Web Developer in Sangrur, Punjab | Sites, ERP & Bots
 URL: https://www.gurdharam.com/blog/web-developer-sangrur-punjab
@@ -2810,15 +2813,15 @@ Shipping reliable software for Sangrur grain markets, shellers, and coaching aca
 
 ### All 9 Fixed-Price Engineering Systems (INR)
 Every fixed-price tier below is available directly in Sangrur from our Bathinda and Sri Muktsar Sahib studios with zero recurring agency software retainers.
-- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern) — delivered for Sangrur teams with Git handover
-- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581) — delivered for Sangrur teams with Git handover
-- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI — delivered for Sangrur teams with Git handover
-- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity — delivered for Sangrur teams with Git handover
-- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows — delivered for Sangrur teams with Git handover
-- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP — delivered for Sangrur teams with Git handover
-- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts — delivered for Sangrur teams with Git handover
-- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps — delivered for Sangrur teams with Git handover
-- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening — delivered for Sangrur teams with Git handover
+- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern), delivered for Sangrur teams with Git handover
+- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581), delivered for Sangrur teams with Git handover
+- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI, delivered for Sangrur teams with Git handover
+- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity, delivered for Sangrur teams with Git handover
+- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows, delivered for Sangrur teams with Git handover
+- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP, delivered for Sangrur teams with Git handover
+- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts, delivered for Sangrur teams with Git handover
+- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps, delivered for Sangrur teams with Git handover
+- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening, delivered for Sangrur teams with Git handover
 
 ## Web Developer in Barnala, Punjab | Sites, GST & Bots
 URL: https://www.gurdharam.com/blog/web-developer-barnala-punjab
@@ -2873,15 +2876,15 @@ Outstation freelancers frequently bundle simple brochure sites inside expensive 
 
 ### All 9 Fixed-Price Engineering Systems (INR)
 Every fixed-price tier below is available directly in Barnala from our Bathinda and Sri Muktsar Sahib studios with zero recurring agency software retainers.
-- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern) — delivered for Barnala teams with Git handover
-- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581) — delivered for Barnala teams with Git handover
-- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI — delivered for Barnala teams with Git handover
-- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity — delivered for Barnala teams with Git handover
-- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows — delivered for Barnala teams with Git handover
-- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP — delivered for Barnala teams with Git handover
-- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts — delivered for Barnala teams with Git handover
-- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps — delivered for Barnala teams with Git handover
-- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening — delivered for Barnala teams with Git handover
+- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern), delivered for Barnala teams with Git handover
+- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581), delivered for Barnala teams with Git handover
+- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI, delivered for Barnala teams with Git handover
+- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity, delivered for Barnala teams with Git handover
+- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows, delivered for Barnala teams with Git handover
+- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP, delivered for Barnala teams with Git handover
+- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts, delivered for Barnala teams with Git handover
+- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps, delivered for Barnala teams with Git handover
+- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening, delivered for Barnala teams with Git handover
 
 ## Web Developer in Mansa, Punjab | Sites, Apps & GST ₹5,000
 URL: https://www.gurdharam.com/blog/web-developer-mansa-punjab
@@ -2937,20 +2940,20 @@ Across Mansa, Budhlada, and Rampura Phul, owning static React websites and offli
 
 ### All 9 Fixed-Price Engineering Systems (INR)
 Every fixed-price tier below is available directly in Mansa from our Bathinda and Sri Muktsar Sahib studios with zero recurring agency software retainers.
-- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern) — delivered for Mansa teams with Git handover
-- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581) — delivered for Mansa teams with Git handover
-- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI — delivered for Mansa teams with Git handover
-- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity — delivered for Mansa teams with Git handover
-- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows — delivered for Mansa teams with Git handover
-- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP — delivered for Mansa teams with Git handover
-- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts — delivered for Mansa teams with Git handover
-- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps — delivered for Mansa teams with Git handover
-- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening — delivered for Mansa teams with Git handover
+- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern), delivered for Mansa teams with Git handover
+- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581), delivered for Mansa teams with Git handover
+- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI, delivered for Mansa teams with Git handover
+- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity, delivered for Mansa teams with Git handover
+- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows, delivered for Mansa teams with Git handover
+- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP, delivered for Mansa teams with Git handover
+- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts, delivered for Mansa teams with Git handover
+- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps, delivered for Mansa teams with Git handover
+- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening, delivered for Mansa teams with Git handover
 
 ## Web Developer in Patiala, Punjab | 0-Rent Sites & AI
 URL: https://www.gurdharam.com/blog/web-developer-patiala-punjab
 
-Gurdharam Enterprise serves Patiala, Rajpura, and Nabha with ₹5,000–20,000 one-time static React websites on ₹0/mo Edge CDNs—replacing ₹9,999–49,999/year recurring web rent—alongside ₹2,000 Meta Cloud API WhatsApp bots, ₹2,500 SEO/GEO setups, ₹7,500 Frappe ERPNext, and ₹5,000 code security audits. Backed by shipped static and ERP builds including Kirat Interior, CBSE/PSEB Frappe ERPs, EduCore, and BioPrac audits.
+Gurdharam Enterprise serves Patiala, Rajpura, and Nabha with ₹5,000–20,000 one-time static React websites on ₹0/mo Edge CDNs-replacing ₹9,999–49,999/year recurring web rent-alongside ₹2,000 Meta Cloud API WhatsApp bots, ₹2,500 SEO/GEO setups, ₹7,500 Frappe ERPNext, and ₹5,000 code security audits. Backed by shipped static and ERP builds including Kirat Interior, CBSE/PSEB Frappe ERPs, EduCore, and BioPrac audits.
 
 ### Why Patiala Businesses Ditch ₹9,999–49,999/Year Web Rent
 Several legacy Patiala agencies charge ₹9,999 to ₹49,999 every single year to keep a basic WordPress or PHP site online. Our static pre-rendered React architecture delivers full ownership once at ₹5,000–20,000 with ₹0/mo base Edge CDN hosting.
@@ -2999,12 +3002,12 @@ Migrating an existing Patiala clinic, coaching institute, or exporter site off �
 
 ### All 9 Fixed-Price Engineering Systems (INR)
 Every fixed-price tier below is available directly in Patiala from our Bathinda and Sri Muktsar Sahib studios with zero recurring agency software retainers.
-- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern) — delivered for Patiala teams with Git handover
-- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581) — delivered for Patiala teams with Git handover
-- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI — delivered for Patiala teams with Git handover
-- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity — delivered for Patiala teams with Git handover
-- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows — delivered for Patiala teams with Git handover
-- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP — delivered for Patiala teams with Git handover
-- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts — delivered for Patiala teams with Git handover
-- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps — delivered for Patiala teams with Git handover
-- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening — delivered for Patiala teams with Git handover
+- 2D & 3D Web Development | ₹5,000–20,000 one-time | Static React/Next.js & WebGL sites (Kirat Interior, Dream Heights, Branders pattern), delivered for Patiala teams with Git handover
+- Direct Meta WhatsApp Bots | ₹2,000 setup | Official Meta Cloud API bots with zero seat tax (CP System live +91 97792 20581), delivered for Patiala teams with Git handover
+- AI Video Content Engine | ₹5,000/mo | Daily 1080p vertical Reels gated by blackdetect & Multimodal Judge AI, delivered for Patiala teams with Git handover
+- SEO & GEO Growth Audit | ₹2,500 one-time | Technical schema, local city hubs & AI Overviews / Bing citation clarity, delivered for Patiala teams with Git handover
+- Frappe ERP & Billing | ₹7,500 core setup | Self-hosted Frappe/ERPNext 15 stock, GST ledgers & factory workflows, delivered for Patiala teams with Git handover
+- College & School ERP | ₹5/student | EduCore college portal & CBSE/PSEB multi-school Frappe ERP, delivered for Patiala teams with Git handover
+- Billing & GST Software | ₹5,000 one-time | Offline-capable CGST/SGST POS billing & instant WhatsApp PDF receipts, delivered for Patiala teams with Git handover
+- Custom Business Apps | ₹5,000–20,000 scoped | Offline-first Next.js IndexedDB (KhetiConnect) & Flutter SQLite WAL apps, delivered for Patiala teams with Git handover
+- Security & Code Audits | ₹5,000 one-time | Webhook HMAC, auth/RBAC, secret hygiene & bundle performance hardening, delivered for Patiala teams with Git handover
